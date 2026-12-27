@@ -497,6 +497,7 @@ if !h.Drawn() {
 ```
 
 Take each answer from a flag as well, and leave out the steps it answers with `Step.If`: then every flow can be run by a script.
+`Run` returns nil where it draws nothing. Print then what it would have shown: `ui.Table` writes the same columns as lines, by `Append`.
 
 ## Commands, and what they refuse
 
@@ -594,7 +595,7 @@ func TestSize(t *testing.T) {
 	if s.Result != ui.Finished || w.Chosen() != 1 {
 		t.Errorf("chose %d:\n%s", w.Chosen(), s.Text())
 	}
-	s.Golden(t, "testdata/size.golden") // GOLDEN=update go test writes it
+	s.Golden(t, "testdata/size.golden") // GOLDEN=update go test writes it, into a testdata that is there
 }
 ```
 

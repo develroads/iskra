@@ -123,7 +123,7 @@ machine with an earlier iskra, at load 7 to 23.
   iskra is new and has hardly any users.
 - **Platforms**: both are used on Windows. iskra's tests pass there and its programs draw on its console
   (`platforms.md`), but a question is asked line by line and the colours are the console's 16.
-- **Docs**: both have a site or guides, examples and answers to be found. iskra has its package docs and four example programs.
+- **Docs**: both have a site or guides, examples and answers to be found. iskra has its package docs, a guide and four example programs.
 - **Stability**: Bubble Tea's API is at version 2; iskra's is v0 and promises nothing.
 - iskra's own side of it: no dependencies, against 21 modules and some 80 crates in these programs.
 

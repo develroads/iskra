@@ -40,8 +40,9 @@ func main() {
 ╰  ↑↓ move · enter select · / filter · esc cancel
 ```
 
-Answered, it takes two rows and stays above what the command prints next. In a pipe or in CI nobody can answer, and the program says
-so instead of waiting: `Which size?: no terminal to ask on: give --size`.
+Answered, it takes two rows and stays above what the command prints next. Where its input is no terminal, as in most CI, nobody can
+answer, and the program says so instead of waiting: `Which size?: no terminal to ask on: give --size`. Where a person can
+answer and it may not draw, the menu is a numbered list. A program's own `--no-input` sets `Mode.NoInput`: then nothing is asked.
 
 ## A program on the full screen
 
