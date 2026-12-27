@@ -41,7 +41,7 @@ Begin with `go run github.com/develroads/iskra/examples/hello@v0.1.0`.
 ### Not there yet
 
 - Tried only in part: in tmux on macOS, and in Windows' pseudoconsole on arm64, driven by a program and not by a person. On Windows questions are asked line by line. On amd64
-  it is built and vetted, not run.
+  the tests pass on Linux and Windows, on GitHub's machines, and nobody has used it there by hand.
 - It draws on macOS, Linux and Windows only. On the BSDs it is always plain, and for illumos and Solaris it does not build.
 - A full screen has at most 512 columns by 128 rows, what is drawn in place 48 rows, and commands nest 6 levels deep, the program's name counted.
 - No screen reader and no input method was tried by hand.

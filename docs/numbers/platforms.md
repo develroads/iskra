@@ -12,6 +12,9 @@
 | the held lists (`escape`, `bce`, `hotcheck`, `api`) | as committed, after the fix below | not run |
 | `TestRealConsole` and its two others | do not apply | pass, on a console of its own |
 
+**amd64, 2026-12-27**, on GitHub's own machines (`ubuntu-latest`, `windows-latest`), Go 1.27.5: on Linux `check-full` passes, with the race detector, 0 allocations and the held
+lists as committed, in 23 minutes; on Windows `go vet` and `go test` pass, in 4. `macos-latest` is arm64: on amd64 macOS it is built and vetted alone.
+
 **Found and fixed**
 
 - `scripts/escape` sorted by the machine's language, so on Linux the list differed in its order alone. All that sort do it as `LC_ALL=C` now. CI would have failed on it.
@@ -24,5 +27,5 @@
 - `procs --demo`: the full screen in 16 colours with lines for panels, wide letters in their columns, `q` without Enter ends it and the screen before is back, exit 0.
 - `gallery`: all of it.
 
-**Not covered**: a person at Windows Terminal or on a Linux desktop; amd64 on either, which is built and vetted only; the mouse on Windows. On Windows the terminal
+**Not covered**: a person at Windows Terminal or on a Linux desktop; amd64 on either by hand; the mouse on Windows. On Windows the terminal
 is not asked for its background, so it has the 16 colours and none of the surfaces of [look.md](look.md).

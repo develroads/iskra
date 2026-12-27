@@ -127,8 +127,8 @@ fair, and what was left out: [docs/numbers/compare.md](docs/numbers/compare.md);
 - **Other systems**: it draws on macOS, Linux and Windows. On the BSDs it is always plain, and for illumos and Solaris it does not build.
 - **Windows**: its tests pass, and its programs run in Windows' pseudoconsole, driven by a program and not by a person (arm64). Questions there are asked line by line, and
   the colours are the console's 16.
-- **amd64**: built and vetted, not run. The tests pass on macOS, where it is developed, on Linux and on Windows, all arm64:
-  [docs/numbers/platforms.md](docs/numbers/platforms.md).
+- **amd64**: the tests pass on Linux and Windows, on GitHub's machines, and nobody has used it there by hand. On macOS, where it is developed, it runs on arm64, and for
+  amd64 it is built and vetted alone: [docs/numbers/platforms.md](docs/numbers/platforms.md).
 - **Size**: a full screen is drawn up to 512 columns by 128 rows, a question or a board in place up to 48 rows, and commands nest 6 levels deep, the program's name counted.
 - **Every end**: the terminal is put back after an answer, Ctrl-C, SIGTERM, Ctrl-Z and a panic in iskra's own goroutines. A goroutine of the program's needs `Guard` or
   `Restore` for its panics, and `os.Exit` cannot be caught: call `Stop` or `Restore` before it.
@@ -138,8 +138,7 @@ fair, and what was left out: [docs/numbers/compare.md](docs/numbers/compare.md);
 
     go get github.com/develroads/iskra@latest
 
-It needs Go 1.27, and nothing else. What changed from one version to the next is in [CHANGELOG.md](CHANGELOG.md). `@latest` is the newest version, or the newest commit while
-there is no version.
+It needs Go 1.27, and nothing else. What changed from one version to the next is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Working on it
 
