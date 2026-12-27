@@ -1,0 +1,6 @@
+#!/bin/sh
+# tools: build the dev tools pinned in tools/go.mod (its tool directives) into .bin/.
+set -eu
+cd "$(dirname "$0")/.."
+go -C tools build -o "$PWD/.bin/" $(sed -n '/^tool (/,/^)/{/^tool (/d;/^)/d;s/^[[:space:]]*//;p;}' tools/go.mod)
+ls .bin

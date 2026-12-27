@@ -1,0 +1,151 @@
+===== bash
+# my-app completion for bash (iskra; cobra's __complete protocol): source <(my-app completion bash)
+# (bash 3.2, macOS's own, does not source a process substitution: my-app completion bash > f, then source f)
+_my_app_complete() {
+	local cur=${COMP_WORDS[COMP_CWORD]} words=() out=() w dir pre c line=${COMP_LINE:0:COMP_POINT}; local i=${#cur}
+	while ((i > 0)) && [[ $line != *"${cur:0:i}" ]]; do ((i--)); done; cur=${cur:0:i}
+	for ((i = 1; i <= COMP_CWORD; i++)); do
+		((i == COMP_CWORD)) && w=$cur || w=${COMP_WORDS[i]}
+		if ((i > 1)) && [[ $w == [=:] || ${COMP_WORDS[i-1]} == [=:] ]]; then
+			words[${#words[@]}-1]+=$w
+		else
+			words+=("$w")
+		fi
+	done
+	while IFS= read -r c; do out+=("$c"); done < <(command my-app __complete "${words[@]}" 2>/dev/null)
+	COMPREPLY=()
+	((${#out[@]})) || return 0
+	dir=${out[${#out[@]}-1]}
+	[[ $dir =~ ^:[0-9]+$ ]] || return 0
+	dir=${dir#:}
+	unset 'out[${#out[@]}-1]'
+	((dir & 1)) && return 0
+	pre=${words[${#words[@]}-1]}
+	pre=${pre%"$cur"}
+	for c in "${out[@]}"; do
+		c=${c%%$'\t'*}
+		[[ $c == "$pre"* ]] && COMPREPLY+=("${c#"$pre"}")
+	done
+	if ((dir & 2)) && type compopt >/dev/null 2>&1; then
+		compopt -o nospace
+	fi
+	if ((${#COMPREPLY[@]} == 0 && (dir & 4) == 0)); then
+		if type compopt >/dev/null 2>&1; then
+			compopt -o default
+		else
+			while IFS= read -r c; do COMPREPLY+=("$c"); done < <(compgen -f -- "$cur")
+		fi
+	fi
+	return 0
+}
+complete -F _my_app_complete my-app
+===== zsh
+#compdef my-app
+# my-app completion for zsh (iskra; cobra's __complete protocol): source <(my-app completion zsh), after compinit
+_my_app() {
+	local -a out cands
+	local dir line v d
+	out=("${(@f)$(command my-app __complete "${(@Q)words[2,CURRENT-1]}" "${(Q)PREFIX}" 2>/dev/null)}")
+	dir=${out[-1]}
+	[[ $dir == :<-> ]] || return 1
+	dir=${dir#:}
+	out=("${(@)out[1,-2]}")
+	(( dir & 1 )) && return 1
+	for line in "${out[@]}"; do
+		[[ -n $line ]] || continue
+		v=${line%%$'\t'*}
+		d=
+		[[ $line == *$'\t'* ]] && d=${line#*$'\t'}
+		cands+=("${v//:/\\:}${d:+:$d}")
+	done
+	if (( ${#cands} )); then
+		if (( dir & 2 )); then
+			_describe -V -t values value cands -S ''
+		else
+			_describe -V -t values value cands
+		fi
+	elif (( (dir & 4) == 0 )); then
+		_files
+	fi
+}
+if [[ $funcstack[1] == _my_app ]]; then
+	_my_app "$@"
+else
+	compdef _my_app my-app
+fi
+===== fish
+# my-app completion for fish (iskra; cobra's __complete protocol): my-app completion fish | source
+function __my_app_complete
+	set -l words (commandline -xpc 2>/dev/null; or commandline -opc)
+	set -l out (command my-app __complete $words[2..] (commandline -ct) 2>/dev/null)
+	set -q out[1]; or return
+	set -l dir (string replace -r '^:' '' -- $out[-1])
+	string match -qr '^[0-9]+$' -- $dir; or return
+	set -e out[-1]
+	test (math "bitand($dir, 1)") -eq 0; or return
+	printf '%s\n' $out
+	if not set -q out[1]; and test (math "bitand($dir, 4)") -eq 0
+		__fish_complete_path (commandline -ct)
+	end
+end
+complete -c my-app -f -k -a '(__my_app_complete)'
+===== powershell
+# my-app completion for PowerShell 7 (iskra; cobra's __complete protocol): my-app completion powershell > my-app.ps1, then
+# . my-app.ps1 in $PROFILE
+Register-ArgumentCompleter -Native -CommandName 'my-app' -ScriptBlock {
+	param($wordToComplete, $commandAst, $cursorPosition)
+	$words = [System.Collections.Generic.List[string]]::new()
+	foreach ($e in ($commandAst.CommandElements | Select-Object -Skip 1)) {
+		if ($e.Extent.StartOffset -ge $cursorPosition) { break }
+		if ($e -is [System.Management.Automation.Language.StringConstantExpressionAst] -and $e.Extent.EndOffset -le $cursorPosition) {
+			$words.Add($e.Value)
+		} else {
+			$words.Add($e.Extent.Text.Substring(0, [Math]::Min($e.Extent.Text.Length, $cursorPosition - $e.Extent.StartOffset)))
+		}
+	}
+	if ($wordToComplete -eq '') { $words.Add('') }
+	$out = @(& 'my-app' __complete @words 2>$null)
+	if ($out.Count -eq 0 -or $out[-1] -notmatch '^:(\d+)$') { return }
+	$dir = [int]$Matches[1]
+	if ($dir -band 1) { return }
+	$n = 0
+	foreach ($line in ($out | Select-Object -SkipLast 1)) {
+		if ($line -eq '') { continue }
+		$v, $d = $line -split "`t", 2
+		if (-not $d) { $d = $v }
+		$n++
+		$t = if ($v -match '[\s''"$;,(){}@|&<>#]') { "'" + ($v -replace "'", "''") + "'" } else { $v }
+		[System.Management.Automation.CompletionResult]::new($t, $v, 'ParameterValue', $d)
+	}
+	if ($n -eq 0 -and ($dir -band 4)) {
+		# no candidate and no files: the word as it is (PowerShell's file names otherwise; an empty text throws)
+		$w = if ($wordToComplete) { $wordToComplete } else { ' ' }
+		[System.Management.Automation.CompletionResult]::new($w, $w, 'ParameterValue', $w)
+	}
+}
+===== nushell
+# my-app completion for nushell (iskra; cobra's __complete protocol): my-app completion nushell | save -f my-app.nu, then
+# source my-app.nu in config.nu
+let __my_app_iskra = {|spans: list<string>|
+    let r = (do { ^($spans | first) __complete ...($spans | skip 1) } | complete)
+    let out = ($r.stdout | lines)
+    if ($out | is-empty) or not (($out | last) =~ '^:[0-9]+$') { return null }
+    let dir = ($out | last | str substring 1.. | into int)
+    if ($dir bit-and 1) != 0 { return null }
+    let cands = ($out | drop 1 | where {|l| $l != '' } | each {|l|
+        let p = ($l | split row -n 2 (char tab))
+        if ($p | length) > 1 { {value: $p.0, description: $p.1} } else { {value: $p.0} }
+    })
+    if ($cands | is-empty) and ($dir bit-and 4) == 0 { return null }
+    $cands
+}
+let __my_app_iskra_next = ($env.config.completions.external.completer? | default null)
+$env.config.completions.external.completer = {|spans: list<string>|
+    if ($spans | first | path basename) == 'my-app' {
+        do $__my_app_iskra $spans
+    } else if $__my_app_iskra_next != null {
+        do $__my_app_iskra_next $spans
+    } else {
+        null
+    }
+}

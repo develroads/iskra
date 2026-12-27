@@ -1,0 +1,839 @@
+17 ./complete.go: append escapes to heap
+1 ./complete.go: append(b, "--"...) escapes to heap in Complete:
+2 ./complete.go: append(b, byte(10)) escapes to heap in (*Ctx).values:
+3 ./complete.go: append(b, byte(10)) escapes to heap in Complete:
+1 ./complete.go: append(b, byte(58)) escapes to heap in Complete:
+2 ./complete.go: append(b, byte(9)) escapes to heap in Complete:
+1 ./complete.go: append(b, e...) escapes to heap in (*Ctx).values:
+1 ./complete.go: append(b, f.Help...) escapes to heap in Complete:
+1 ./complete.go: append(b, f.Name...) escapes to heap in Complete:
+1 ./complete.go: append(b, got[s:e]...) escapes to heap in (*Ctx).values:
+2 ./complete.go: append(b, pre...) escapes to heap in (*Ctx).values:
+1 ./complete.go: append(b, s.Help...) escapes to heap in Complete:
+1 ./complete.go: append(b, s.Name...) escapes to heap in Complete:
+89 ./error.go: append escapes to heap
+1 ./error.go: append(append(b, m...), "? "...) escapes to heap in AppendErrorJSON:
+1 ./error.go: append(b, "  did you mean "...) escapes to heap in AppendError:
+1 ./error.go: append(b, "  did you mean "...) escapes to heap in AppendHint:
+1 ./error.go: append(b, "  try: "...) escapes to heap in (*Ctx).appendTry:
+1 ./error.go: append(b, "  try: "...) escapes to heap in AppendError:
+1 ./error.go: append(b, "  try: "...) escapes to heap in AppendHint:
+1 ./error.go: append(b, "  wants: "...) escapes to heap in AppendError:
+1 ./error.go: append(b, " --help\n"...) escapes to heap in (*Ctx).appendTry:
+1 ./error.go: append(b, " --help\n"...) escapes to heap in AppendError:
+1 ./error.go: append(b, " --help\n"...) escapes to heap in AppendHint:
+1 ./error.go: append(b, " bytes"...) escapes to heap in (*Ctx).want:
+1 ./error.go: append(b, " is needed"...) escapes to heap in (*Ctx).message:
+1 ./error.go: append(b, " of them"...) escapes to heap in (*Ctx).want:
+1 ./error.go: append(b, " to "...) escapes to heap in (*Ctx).want:
+2 ./error.go: append(b, ", "...) escapes to heap in (*Ctx).want:
+1 ./error.go: append(b, ", "...) escapes to heap in appendEnumWords:
+1 ./error.go: append(b, ",\"at\":"...) escapes to heap in AppendErrorJSON:
+1 ./error.go: append(b, ",\"fix\":"...) escapes to heap in AppendErrorJSON:
+1 ./error.go: append(b, ",\"hint\":"...) escapes to heap in AppendErrorJSON:
+1 ./error.go: append(b, ",\"message\":"...) escapes to heap in AppendErrorJSON:
+1 ./error.go: append(b, ",\"retryable\":false}}\n"...) escapes to heap in AppendErrorJSON:
+1 ./error.go: append(b, "--"...) escapes to heap in (*Ctx).message:
+1 ./error.go: append(b, "--"...) escapes to heap in AppendError:
+1 ./error.go: append(b, "--"...) escapes to heap in AppendErrorJSON:
+1 ./error.go: append(b, "--"...) escapes to heap in AppendHint:
+1 ./error.go: append(b, ": "...) escapes to heap in (*Ctx).message:
+1 ./error.go: append(b, ": "...) escapes to heap in AppendError:
+1 ./error.go: append(b, ": refused (a secret: not shown)"...) escapes to heap in (*Ctx).message:
+1 ./error.go: append(b, ": refused"...) escapes to heap in (*Ctx).message:
+1 ./error.go: append(b, ": refused: "...) escapes to heap in (*Ctx).message:
+1 ./error.go: append(b, "> is needed"...) escapes to heap in (*Ctx).message:
+1 ./error.go: append(b, ">: refused: "...) escapes to heap in (*Ctx).message:
+1 ./error.go: append(b, "?\n"...) escapes to heap in AppendError:
+1 ./error.go: append(b, "?\n"...) escapes to heap in AppendHint:
+1 ./error.go: append(b, "a whole number from "...) escapes to heap in (*Ctx).want:
+1 ./error.go: append(b, "a whole number"...) escapes to heap in (*Ctx).want:
+2 ./error.go: append(b, "at most "...) escapes to heap in (*Ctx).want:
+1 ./error.go: append(b, "did you mean "...) escapes to heap in AppendErrorJSON:
+2 ./error.go: append(b, "one of "...) escapes to heap in (*Ctx).want:
+1 ./error.go: append(b, "one of "...) escapes to heap in appendEnumWords:
+1 ./error.go: append(b, "refused"...) escapes to heap in (*Ctx).message:
+1 ./error.go: append(b, "true or false"...) escapes to heap in (*Ctx).want:
+1 ./error.go: append(b, "{\"error\":{\"code\":"...) escapes to heap in AppendErrorJSON:
+1 ./error.go: append(b, "�"...) escapes to heap in appendQ:
+1 ./error.go: append(b, byte(10)) escapes to heap in AppendError:
+1 ./error.go: append(b, byte(32)) escapes to heap in (*Ctx).AppendPath:
+1 ./error.go: append(b, byte(32)) escapes to heap in (*Ctx).appendTry:
+1 ./error.go: append(b, byte(32)) escapes to heap in (*Ctx).message:
+2 ./error.go: append(b, byte(32)) escapes to heap in AppendError:
+2 ./error.go: append(b, byte(32)) escapes to heap in AppendErrorJSON:
+1 ./error.go: append(b, byte(32)) escapes to heap in AppendHint:
+2 ./error.go: append(b, byte(34)) escapes to heap in appendQ:
+1 ./error.go: append(b, byte(45)) escapes to heap in (*Ctx).appendAt:
+4 ./error.go: append(b, byte(45)) escapes to heap in (*Ctx).message:
+1 ./error.go: append(b, byte(45)) escapes to heap in AppendErrorJSON:
+2 ./error.go: append(b, byte(60)) escapes to heap in (*Ctx).message:
+1 ./error.go: append(b, byte(63)) escapes to heap in appendSafe:
+1 ./error.go: append(b, byte(92), byte(110)) escapes to heap in appendQ:
+1 ./error.go: append(b, byte(92), byte(116)) escapes to heap in appendQ:
+1 ./error.go: append(b, byte(92), byte(117), "0123456789abcdef"[u >> uint(12) & uint32(15)], "0123456789abcdef"[u >> uint(8) & uint32(15)], "0123456789abcdef"[u >> uint(4) & uint32(15)], "0123456789abcdef"[u & uint32(15)]) escapes to heap in appendQ:
+1 ./error.go: append(b, byte(92), byte(117), byte(48), byte(48), "0123456789abcdef"[ch >> uint(4)], "0123456789abcdef"[ch & byte(15)]) escapes to heap in appendQ:
+1 ./error.go: append(b, byte(92), ch) escapes to heap in appendQ:
+1 ./error.go: append(b, c.Err.At...) escapes to heap in AppendErrorJSON:
+1 ./error.go: append(b, c.Path[d].Name...) escapes to heap in (*Ctx).AppendPath:
+1 ./error.go: append(b, c.Path[d].Name...) escapes to heap in (*Ctx).appendTry:
+2 ./error.go: append(b, c.Path[d].Name...) escapes to heap in AppendError:
+2 ./error.go: append(b, c.Path[d].Name...) escapes to heap in AppendErrorJSON:
+1 ./error.go: append(b, c.Path[d].Name...) escapes to heap in AppendHint:
+1 ./error.go: append(b, ch) escapes to heap in appendQ:
+1 ./error.go: append(b, codeText[Code(2)]...) escapes to heap in (*Ctx).message:
+2 ./error.go: append(b, codeText[e.Code]...) escapes to heap in (*Ctx).message:
+1 ./error.go: append(b, e.Arg.Help...) escapes to heap in (*Ctx).want:
+2 ./error.go: append(b, e.Arg.Name...) escapes to heap in (*Ctx).message:
+1 ./error.go: append(b, e.Arg.Why...) escapes to heap in (*Ctx).want:
+1 ./error.go: append(b, e.Flag.Name...) escapes to heap in (*Ctx).message:
+1 ./error.go: append(b, e.Flag.Why...) escapes to heap in (*Ctx).message:
+1 ./error.go: append(b, f.Value...) escapes to heap in (*Ctx).want:
+1 ./error.go: append(b, f.Why...) escapes to heap in (*Ctx).want:
+1 ./error.go: append(b, m...) escapes to heap in AppendErrorJSON:
+1 ./error.go: append(b, n...) escapes to heap in AppendError:
+1 ./error.go: append(b, n...) escapes to heap in AppendHint:
+1 ./error.go: append(b, s[i:i + n]...) escapes to heap in appendQ:
+1 ./error.go: append(b, s[i:i + n]...) escapes to heap in appendSafe:
+2 ./error.go: append(b, v...) escapes to heap in (*Ctx).want:
+1 ./error.go: append(b, v...) escapes to heap in appendEnumWords:
+1 ./error.go: append(w, byte(10)) escapes to heap in AppendError:
+1 ./error.go: append(~r0, " --help"...) escapes to heap in AppendErrorJSON:
+1 ./error.go: append(~r0, ": "...) escapes to heap in AppendErrorJSON:
+47 ./fault.go: append escapes to heap
+1 ./fault.go: append(append(~r0, ": "...), w.Message...) escapes to heap in AppendFault:
+1 ./fault.go: append(appendLines(b, f.Fix), byte(10)) escapes to heap in AppendFindings:
+1 ./fault.go: append(appendLines(b, f.What), byte(10)) escapes to heap in AppendFindings:
+1 ./fault.go: append(appendLines(b, w.Fix), byte(10)) escapes to heap in AppendFault:
+1 ./fault.go: append(appendLines(b, w.Hint), byte(10)) escapes to heap in AppendFault:
+1 ./fault.go: append(appendLines(b, w.Message), byte(10)) escapes to heap in AppendFault:
+1 ./fault.go: append(appendQ(b, w.Code), ",\"message\":"...) escapes to heap in AppendFault:
+1 ./fault.go: append(appendQ(o.B, k), byte(58)) escapes to heap in (*Object).key:
+1 ./fault.go: append(appendSafe(b, f.File), byte(58)) escapes to heap in AppendFindings:
+1 ./fault.go: append(b, "    "...) escapes to heap in AppendFindings:
+2 ./fault.go: append(b, "  try: "...) escapes to heap in AppendFault:
+1 ./fault.go: append(b, "  wants: "...) escapes to heap in AppendFault:
+1 ./fault.go: append(b, " --help\n"...) escapes to heap in AppendFault:
+1 ./fault.go: append(b, ",\"fix\":"...) escapes to heap in AppendFault:
+1 ./fault.go: append(b, ",\"hint\":"...) escapes to heap in AppendFault:
+1 ./fault.go: append(b, ",\"retryable\":"...) escapes to heap in AppendFault:
+1 ./fault.go: append(b, "\n    "...) escapes to heap in appendLines:
+1 ./fault.go: append(b, "line "...) escapes to heap in AppendFindings:
+1 ./fault.go: append(b, "{\"error\":{\"code\":"...) escapes to heap in AppendFault:
+1 ./fault.go: append(b, "}}\n"...) escapes to heap in AppendFault:
+1 ./fault.go: append(b, byte(123)) escapes to heap in AppendFindings:
+1 ./fault.go: append(b, byte(123)) escapes to heap in NewObject:
+4 ./fault.go: append(b, byte(32)) escapes to heap in AppendFault:
+1 ./fault.go: append(b, byte(32)) escapes to heap in AppendFindings:
+1 ./fault.go: append(b, byte(63)) escapes to heap in appendLines:
+1 ./fault.go: append(b, byte(63)) escapes to heap in instead:
+1 ./fault.go: append(b, byte(9)) escapes to heap in appendLines:
+4 ./fault.go: append(b, c.Path[d].Name...) escapes to heap in AppendFault:
+1 ./fault.go: append(b, s[i:i + n]...) escapes to heap in appendLines:
+1 ./fault.go: append(o.B, byte(10)) escapes to heap in (*Object).End:
+2 ./fault.go: append(o.B, byte(10)) escapes to heap in (*Object).Findings:
+1 ./fault.go: append(o.B, byte(10)) escapes to heap in AppendFindings:
+1 ./fault.go: append(o.B, byte(123)) escapes to heap in (*Object).Findings:
+1 ./fault.go: append(o.B, byte(123)) escapes to heap in (*Object).Object:
+1 ./fault.go: append(o.B, byte(125)) escapes to heap in (*Object).End:
+2 ./fault.go: append(o.B, byte(125)) escapes to heap in (*Object).Findings:
+1 ./fault.go: append(o.B, byte(125)) escapes to heap in AppendFindings:
+1 ./fault.go: append(o.B, byte(44)) escapes to heap in (*Object).key:
+1 ./fault.go: append(o.B, byte(91)) escapes to heap in (*Object).Array:
+1 ./fault.go: append(o.B, byte(91)) escapes to heap in (*Object).Findings:
+1 ./fault.go: append(o.B, byte(93)) escapes to heap in (*Object).End:
+2 ./fault.go: append(o.B, byte(93)) escapes to heap in (*Object).Findings:
+1 ./fault.go: append(o.B, byte(93)) escapes to heap in AppendFindings:
+1 ./fault.go: append(strconv.dst, "false"...) escapes to heap in (*Object).Bool:
+1 ./fault.go: append(strconv.dst, "false"...) escapes to heap in AppendFault:
+1 ./fault.go: append(strconv.dst, "true"...) escapes to heap in (*Object).Bool:
+1 ./fault.go: append(strconv.dst, "true"...) escapes to heap in AppendFault:
+1 ./fault.go: append(~r0, " --help"...) escapes to heap in AppendFault:
+2 ./fault.go: append(~r0, ": "...) escapes to heap in AppendFault:
+1 ./fault.go: append(~r0, byte(58)) escapes to heap in AppendFindings:
+83 ./help.go: append escapes to heap
+1 ./help.go: append(b, "      "...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, "    "...) escapes to heap in flagSpec:
+4 ./help.go: append(b, "  "...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, "  "...) escapes to heap in flagLine:
+1 ./help.go: append(b, "  <"...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, " (default "...) escapes to heap in flagLine:
+1 ./help.go: append(b, " (one of "...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, " (one of "...) escapes to heap in appendOneOf:
+1 ./help.go: append(b, " (repeatable, at most "...) escapes to heap in flagLine:
+1 ./help.go: append(b, " (required)"...) escapes to heap in flagLine:
+1 ./help.go: append(b, " <command>"...) escapes to heap in AppendUsage:
+1 ./help.go: append(b, " [<command>]"...) escapes to heap in AppendUsage:
+1 ./help.go: append(b, " [flags]"...) escapes to heap in AppendUsage:
+1 ./help.go: append(b, ", "...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, ", "...) escapes to heap in appendOneOf:
+1 ./help.go: append(b, "--"...) escapes to heap in flagSpec:
+1 ./help.go: append(b, "..."...) escapes to heap in AppendUsage:
+1 ./help.go: append(b, ": "...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, ":\n"...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, "<n>"...) escapes to heap in flagSpec:
+1 ./help.go: append(b, "<n>"...) escapes to heap in placeholder:
+1 ./help.go: append(b, "<value>"...) escapes to heap in flagSpec:
+1 ./help.go: append(b, "<value>"...) escapes to heap in placeholder:
+1 ./help.go: append(b, "\nArguments:\n"...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, "\nCommands:\n"...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, "\nExamples:\n"...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, "\nExit codes:\n"...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, "\nFlags of "...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, "\nFlags:\n"...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, "\n\nUsage: "...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, "or: "...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, a.Help...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, a.Name...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, a.Name...) escapes to heap in AppendUsage:
+8 ./help.go: append(b, byte(10)) escapes to heap in AppendHelp:
+1 ./help.go: append(b, byte(10)) escapes to heap in flagLine:
+1 ./help.go: append(b, byte(124)) escapes to heap in flagSpec:
+1 ./help.go: append(b, byte(124)) escapes to heap in placeholder:
+6 ./help.go: append(b, byte(32)) escapes to heap in AppendHelp:
+3 ./help.go: append(b, byte(32)) escapes to heap in AppendUsage:
+1 ./help.go: append(b, byte(32)) escapes to heap in flagLine:
+1 ./help.go: append(b, byte(32)) escapes to heap in flagSpec:
+1 ./help.go: append(b, byte(41)) escapes to heap in AppendHelp:
+1 ./help.go: append(b, byte(41)) escapes to heap in appendOneOf:
+2 ./help.go: append(b, byte(41)) escapes to heap in flagLine:
+1 ./help.go: append(b, byte(45), f.Short, byte(44), byte(32)) escapes to heap in flagSpec:
+1 ./help.go: append(b, byte(60)) escapes to heap in AppendUsage:
+1 ./help.go: append(b, byte(60)) escapes to heap in flagSpec:
+1 ./help.go: append(b, byte(60)) escapes to heap in placeholder:
+1 ./help.go: append(b, byte(62)) escapes to heap in AppendHelp:
+1 ./help.go: append(b, byte(62)) escapes to heap in AppendUsage:
+1 ./help.go: append(b, byte(62)) escapes to heap in flagSpec:
+1 ./help.go: append(b, byte(62)) escapes to heap in placeholder:
+1 ./help.go: append(b, byte(91)) escapes to heap in AppendUsage:
+1 ./help.go: append(b, byte(93)) escapes to heap in AppendUsage:
+1 ./help.go: append(b, c.Path[0].Name...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, c.Path[d].Name...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, c.Path[d].Name...) escapes to heap in AppendUsage:
+1 ./help.go: append(b, c.Path[k].Name...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, cmd.Help...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, cmd.Usage...) escapes to heap in AppendUsage:
+1 ./help.go: append(b, e...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, e...) escapes to heap in appendOneOf:
+1 ./help.go: append(b, e...) escapes to heap in flagSpec:
+1 ./help.go: append(b, e...) escapes to heap in placeholder:
+1 ./help.go: append(b, e.Help...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, e.Line...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, e.Means...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, f.Default...) escapes to heap in flagLine:
+1 ./help.go: append(b, f.Help...) escapes to heap in flagLine:
+1 ./help.go: append(b, f.Name...) escapes to heap in flagSpec:
+1 ./help.go: append(b, f.Value...) escapes to heap in flagSpec:
+1 ./help.go: append(b, f.Value...) escapes to heap in placeholder:
+1 ./help.go: append(b, l...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, s.Help...) escapes to heap in AppendHelp:
+1 ./help.go: append(b, s.Name...) escapes to heap in AppendHelp:
+84 ./json.go: append escapes to heap
+1 ./json.go: append(b, ",\"default\":"...) escapes to heap in appendFlag:
+2 ./json.go: append(b, ",\"description\":"...) escapes to heap in appendSchema:
+1 ./json.go: append(b, ",\"effect\":"...) escapes to heap in appendCmd:
+1 ./json.go: append(b, ",\"enum\":["...) escapes to heap in appendEnum:
+1 ./json.go: append(b, ",\"eventSchema\":"...) escapes to heap in appendCmd:
+1 ./json.go: append(b, ",\"faults\":["...) escapes to heap in AppendTable:
+1 ./json.go: append(b, ",\"flags\":["...) escapes to heap in appendCmd:
+1 ./json.go: append(b, ",\"grammar\":"...) escapes to heap in AppendTable:
+1 ./json.go: append(b, ",\"grammar\":"...) escapes to heap in appendCmd:
+3 ./json.go: append(b, ",\"help\":"...) escapes to heap in appendCmd:
+1 ./json.go: append(b, ",\"help\":"...) escapes to heap in appendFlag:
+1 ./json.go: append(b, ",\"inherited\":true"...) escapes to heap in appendFlag:
+1 ./json.go: append(b, ",\"items\":{\"type\":\"string\"},\"maxItems\":"...) escapes to heap in appendLimits:
+1 ./json.go: append(b, ",\"long\":"...) escapes to heap in appendCmd:
+1 ./json.go: append(b, ",\"maxLength\":"...) escapes to heap in appendLimits:
+1 ./json.go: append(b, ",\"maximum\":"...) escapes to heap in appendLimits:
+1 ./json.go: append(b, ",\"means\":"...) escapes to heap in appendCmd:
+1 ./json.go: append(b, ",\"means\":"...) escapes to heap in appendFault:
+1 ./json.go: append(b, ",\"minItems\":1"...) escapes to heap in appendSchema:
+1 ./json.go: append(b, ",\"minimum\":"...) escapes to heap in appendLimits:
+1 ./json.go: append(b, ",\"name\":"...) escapes to heap in AppendTable:
+1 ./json.go: append(b, ",\"noTool\":true"...) escapes to heap in appendCmd:
+1 ./json.go: append(b, ",\"once\":true"...) escapes to heap in appendFlag:
+1 ./json.go: append(b, ",\"outputSchema\":"...) escapes to heap in appendCmd:
+1 ./json.go: append(b, ",\"required\":"...) escapes to heap in appendCmd:
+1 ./json.go: append(b, ",\"required\":true"...) escapes to heap in appendFlag:
+1 ./json.go: append(b, ",\"retryable\":"...) escapes to heap in appendFault:
+1 ./json.go: append(b, ",\"role\":"...) escapes to heap in appendFlag:
+1 ./json.go: append(b, ",\"runs\":"...) escapes to heap in appendCmd:
+1 ./json.go: append(b, ",\"secret\":true"...) escapes to heap in appendFlag:
+1 ./json.go: append(b, ",\"short\":\""...) escapes to heap in appendFlag:
+1 ./json.go: append(b, ",\"type\":"...) escapes to heap in appendFlag:
+1 ./json.go: append(b, ",\"usage\":"...) escapes to heap in appendCmd:
+1 ./json.go: append(b, ",\"value\":"...) escapes to heap in appendFlag:
+1 ./json.go: append(b, ",\"variadic\":true,\"max\":"...) escapes to heap in appendCmd:
+1 ./json.go: append(b, ":{\"type\":"...) escapes to heap in appendSchema:
+1 ./json.go: append(b, ":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"maxItems\":"...) escapes to heap in appendSchema:
+1 ./json.go: append(b, ":{\"type\":\"string\""...) escapes to heap in appendSchema:
+1 ./json.go: append(b, "],\"additionalProperties\":false}"...) escapes to heap in appendSchema:
+1 ./json.go: append(b, "],\"args\":["...) escapes to heap in appendCmd:
+1 ./json.go: append(b, "],\"commands\":["...) escapes to heap in AppendTable:
+1 ./json.go: append(b, "],\"examples\":["...) escapes to heap in appendCmd:
+1 ./json.go: append(b, "],\"exits\":["...) escapes to heap in appendCmd:
+1 ./json.go: append(b, "],\"inputSchema\":"...) escapes to heap in appendCmd:
+1 ./json.go: append(b, "]}\n"...) escapes to heap in AppendTable:
+1 ./json.go: append(b, "{\"code\":"...) escapes to heap in appendCmd:
+1 ./json.go: append(b, "{\"code\":"...) escapes to heap in appendFault:
+1 ./json.go: append(b, "{\"iskra\":"...) escapes to heap in AppendTable:
+1 ./json.go: append(b, "{\"line\":"...) escapes to heap in appendCmd:
+1 ./json.go: append(b, "{\"name\":"...) escapes to heap in appendCmd:
+1 ./json.go: append(b, "{\"name\":"...) escapes to heap in appendFlag:
+1 ./json.go: append(b, "{\"path\":"...) escapes to heap in appendCmd:
+1 ./json.go: append(b, "{\"type\":\"object\",\"properties\":{"...) escapes to heap in appendSchema:
+1 ./json.go: append(b, "},\"required\":["...) escapes to heap in appendSchema:
+4 ./json.go: append(b, byte(125)) escapes to heap in appendCmd:
+1 ./json.go: append(b, byte(125)) escapes to heap in appendFault:
+1 ./json.go: append(b, byte(125)) escapes to heap in appendLimits:
+1 ./json.go: append(b, byte(125)) escapes to heap in appendSchema:
+1 ./json.go: append(b, byte(34)) escapes to heap in appendFlag:
+2 ./json.go: append(b, byte(44)) escapes to heap in AppendTable:
+4 ./json.go: append(b, byte(44)) escapes to heap in appendCmd:
+1 ./json.go: append(b, byte(44)) escapes to heap in appendCmds:
+1 ./json.go: append(b, byte(44)) escapes to heap in appendEnum:
+4 ./json.go: append(b, byte(44)) escapes to heap in appendSchema:
+1 ./json.go: append(b, byte(93)) escapes to heap in appendEnum:
+1 ./json.go: append(b, cmd.Events...) escapes to heap in appendCmd:
+1 ./json.go: append(b, cmd.Output...) escapes to heap in appendCmd:
+1 ./json.go: append(b, f.Short) escapes to heap in appendFlag:
+2 ./json.go: append(strconv.dst, "false"...) escapes to heap in appendCmd:
+1 ./json.go: append(strconv.dst, "false"...) escapes to heap in appendFault:
+2 ./json.go: append(strconv.dst, "true"...) escapes to heap in appendCmd:
+1 ./json.go: append(strconv.dst, "true"...) escapes to heap in appendFault:
+6 ./line.go: append escapes to heap
+1 ./line.go: append(b, byte(45)) escapes to heap in (*Ctx).appendBundle:
+1 ./line.go: append(b, byte(58)) escapes to heap in appendWord:
+1 ./line.go: append(b, kind) escapes to heap in appendWord:
+1 ./line.go: append(b, w...) escapes to heap in appendWord:
+1 ./line.go: append(b, w[k + 1:]...) escapes to heap in (*Ctx).appendBundle:
+1 ./line.go: append(b, w[k]) escapes to heap in (*Ctx).appendBundle:
+67 ./lint.go: append escapes to heap
+1 ./lint.go: append(l.out, string(~r0) + ": " + what) escapes to heap in (*linter).add:
+12 ./lint.go: append(l.out, string(~r0) + ": " + what) escapes to heap in (*linter).args:
+22 ./lint.go: append(l.out, string(~r0) + ": " + what) escapes to heap in (*linter).cmd:
+2 ./lint.go: append(l.out, string(~r0) + ": " + what) escapes to heap in (*linter).example:
+29 ./lint.go: append(l.out, string(~r0) + ": " + what) escapes to heap in (*linter).flag:
+1 ./lint.go: append(words, e.Line[i:j]) escapes to heap in (*linter).example:
+66 ./lint.go: string(~r0) + ": " + what escapes to heap
+1 ./lint.go: string(~r0) + ": " + what escapes to heap in (*linter).add:
+12 ./lint.go: string(~r0) + ": " + what escapes to heap in (*linter).args:
+22 ./lint.go: string(~r0) + ": " + what escapes to heap in (*linter).cmd:
+2 ./lint.go: string(~r0) + ": " + what escapes to heap in (*linter).example:
+29 ./lint.go: string(~r0) + ": " + what escapes to heap in (*linter).flag:
+52 ./man.go: append escapes to heap
+1 ./man.go: append(b, " (one of "...) escapes to heap in mdCmd:
+1 ./man.go: append(b, " \" \""...) escapes to heap in manCmd:
+1 ./man.go: append(b, " \""...) escapes to heap in manCmd:
+1 ./man.go: append(b, ", "...) escapes to heap in mdCmd:
+1 ./man.go: append(b, ".SS \""...) escapes to heap in manCmd:
+2 ./man.go: append(b, "\"\n"...) escapes to heap in manCmd:
+1 ./man.go: append(b, byte(10)) escapes to heap in manCmd:
+7 ./man.go: append(b, byte(10)) escapes to heap in mdCmd:
+1 ./man.go: append(b, byte(10)) escapes to heap in roffLine:
+1 ./man.go: append(b, byte(32)) escapes to heap in AppendMan:
+4 ./man.go: append(b, byte(32)) escapes to heap in mdCmd:
+2 ./man.go: append(b, byte(41)) escapes to heap in flagNotes:
+1 ./man.go: append(b, byte(41)) escapes to heap in mdCmd:
+1 ./man.go: append(b, byte(45), f.Short, byte(96), byte(44), byte(32), byte(96)) escapes to heap in mdCmd:
+1 ./man.go: append(b, byte(73)) escapes to heap in manCmd:
+1 ./man.go: append(b, byte(92)) escapes to heap in mdCell:
+2 ./man.go: append(b, byte(92)) escapes to heap in mdCmd:
+2 ./man.go: append(b, byte(92), byte(101)) escapes to heap in AppendMan:
+4 ./man.go: append(b, byte(92), byte(101)) escapes to heap in manCmd:
+1 ./man.go: append(b, byte(92), byte(101)) escapes to heap in roff:
+1 ./man.go: append(b, byte(92), byte(101)) escapes to heap in roffLine:
+1 ./man.go: append(b, byte(92), byte(38)) escapes to heap in roffLine:
+2 ./man.go: append(b, byte(92), byte(40), byte(100), byte(113)) escapes to heap in AppendMan:
+4 ./man.go: append(b, byte(92), byte(40), byte(100), byte(113)) escapes to heap in manCmd:
+1 ./man.go: append(b, byte(92), byte(40), byte(100), byte(113)) escapes to heap in roff:
+1 ./man.go: append(b, byte(92), byte(40), byte(100), byte(113)) escapes to heap in roffLine:
+2 ./man.go: append(b, byte(92), byte(45)) escapes to heap in AppendMan:
+4 ./man.go: append(b, byte(92), byte(45)) escapes to heap in manCmd:
+1 ./man.go: append(b, byte(92), byte(45)) escapes to heap in roff:
+1 ./man.go: append(b, byte(92), byte(45)) escapes to heap in roffLine:
+1 ./man.go: append(b, byte(92), byte(45), f.Short, byte(44), byte(32)) escapes to heap in manCmd:
+5 ./man.go: append(b, byte(92), ch) escapes to heap in mdCmd:
+1 ./man.go: append(b, byte(92), ch) escapes to heap in mdText:
+2 ./man.go: append(b, byte(96)) escapes to heap in mdCmd:
+2 ./man.go: append(b, c.Path[d].Name...) escapes to heap in mdCmd:
+3 ./man.go: append(b, ch) escapes to heap in AppendMan:
+4 ./man.go: append(b, ch) escapes to heap in manCmd:
+5 ./man.go: append(b, ch) escapes to heap in mdCmd:
+1 ./man.go: append(b, ch) escapes to heap in mdText:
+1 ./man.go: append(b, ch) escapes to heap in roff:
+1 ./man.go: append(b, ch) escapes to heap in roffLine:
+1 ./man.go: append(b, e...) escapes to heap in mdCmd:
+1 ./man.go: append(b, s...) escapes to heap in put:
+1 ./man.go: append(b, s[i]) escapes to heap in mdCell:
+2 ./man.go: append(b, s[i]) escapes to heap in mdCmd:
+1 ./man.go: c escapes to heap in AppendMan:
+1 ./man.go: c escapes to heap in AppendMarkdown:
+2 ./man.go: moved to heap: c
+3 ./parse.go: append escapes to heap
+1 ./parse.go: append(*a.List, w) escapes to heap in (*Ctx).arg:
+1 ./parse.go: append(*a.List, w) escapes to heap in (*Ctx).positional:
+1 ./parse.go: append(*f.List, v) escapes to heap in (*Ctx).set:
+4 ./stub.go: append escapes to heap
+1 ./stub.go: append(b, byte(95)) escapes to heap in AppendStub:
+1 ./stub.go: append(b, ch) escapes to heap in AppendStub:
+1 ./stub.go: append(b, prog...) escapes to heap in AppendStub:
+1 ./stub.go: append(b, t[i]) escapes to heap in AppendStub:
+1 ./util.go: append escapes to heap
+1 ./util.go: append(b, byte(32)) escapes to heap in pad:
+2 GOROOT/src/slices/slices.go: append escapes to heap
+1 GOROOT/src/slices/slices.go: append(slices.s, slices.v...) escapes to heap in Insert[go.shape.[]github.com/develroads/iskra/ui.Binding,go.shape.struct { Keys [4]github.com/develroads/iskra/ui.Stroke; Act int; Hint github.com/develroads/iskra/ui.Hint; More bool; Text bool; github.com/develroads/iskra/ui.all bool }]:
+1 GOROOT/src/slices/slices.go: append(slices.s[:slices.i], make(go.shape.[]github.com/develroads/iskra/ui.Binding, slices.n + slices.m - slices.i)...) escapes to heap in Insert[go.shape.[]github.com/develroads/iskra/ui.Binding,go.shape.struct { Keys [4]github.com/develroads/iskra/ui.Stroke; Act int; Hint github.com/develroads/iskra/ui.Hint; More bool; Text bool; github.com/develroads/iskra/ui.all bool }]:
+2 draw/cell.go: append escapes to heap
+1 draw/cell.go: append(dst, c) escapes to heap in AppendText:
+1 draw/cell.go: append(dst, cl...) escapes to heap in AppendText:
+1 draw/full.go: &Full{...} escapes to heap
+1 draw/full.go: &Full{...} escapes to heap in NewFull:
+2 draw/full.go: append escapes to heap
+1 draw/full.go: append(b, c.t[:c.n]...) escapes to heap in (*Screen).AppendRow:
+1 draw/full.go: append(b, c.t[:c.n]...) escapes to heap in (*Screen).AppendStyled:
+1 draw/full.go: append(b, s.pool.b[k][:s.pool.l[k]]...) escapes to heap in (*Screen).AppendRow:
+1 draw/full.go: append(b, s.pool.b[k][:s.pool.l[k]]...) escapes to heap in (*Screen).AppendStyled:
+1 draw/region.go: &Region{...} escapes to heap
+1 draw/region.go: &Region{...} escapes to heap in NewRegion:
+11 draw/region.go: append escapes to heap
+1 draw/region.go: append(b, "\r\x1b[K\x1b[C\x1b[J\r"...) escapes to heap in (*Region).Print:
+1 draw/region.go: append(b, "\r\x1b[K\x1b[C\x1b[J\r"...) escapes to heap in (*Region).restart:
+1 draw/region.go: append(b, "\r\x1b[K\x1b[C\x1b[J\r"...) escapes to heap in (*Region).stopLocked:
+1 draw/region.go: append(b, "\x1b[?2026h"...) escapes to heap in (*Region).Print:
+1 draw/region.go: append(b, "\x1b[?25l"...) escapes to heap in (*Region).Print:
+1 draw/region.go: append(b, "\x1b[?25l"...) escapes to heap in (*Region).restart:
+1 draw/region.go: append(b, "\x1b[?25l"...) escapes to heap in (*Region).stopLocked:
+1 draw/region.go: append(b, byte(10)) escapes to heap in (*Region).stopLocked:
+1 draw/region.go: append(w, byte(0)) escapes to heap in (*Region).writeSafe:
+1 draw/region.go: append(w, byte(0)) escapes to heap in returns:
+1 draw/region.go: append(w, byte(10)) escapes to heap in (*Region).writeSafe:
+1 draw/region.go: make([]byte, 0, 8192) escapes to heap
+1 draw/region.go: make([]byte, 0, 8192) escapes to heap in NewRegion:
+1 draw/screen.go: &Screen{...} escapes to heap
+1 draw/screen.go: &Screen{...} escapes to heap in NewScreen:
+41 draw/screen.go: append escapes to heap
+1 draw/screen.go: append(b, "\r\x1b[K\x1b[C\x1b[J\r"...) escapes to heap in (*Screen).reshape:
+1 draw/screen.go: append(b, "\r\x1b[K\x1b[C\x1b[J\r"...) escapes to heap in eraseDown:
+1 draw/screen.go: append(b, "\x1b[2K"...) escapes to heap in (*Screen).render:
+1 draw/screen.go: append(b, "\x1b[?2026h"...) escapes to heap in (*Screen).render:
+1 draw/screen.go: append(b, "\x1b[?2026l"...) escapes to heap in (*Screen).render:
+1 draw/screen.go: append(b, "\x1b[?25h"...) escapes to heap in (*Screen).render:
+1 draw/screen.go: append(b, "\x1b[?25l"...) escapes to heap in (*Screen).hide:
+1 draw/screen.go: append(b, "\x1b[?25l"...) escapes to heap in (*Screen).render:
+1 draw/screen.go: append(b, "\x1b[J"...) escapes to heap in (*Screen).reshape:
+1 draw/screen.go: append(b, "\x1b[K"...) escapes to heap in (*Screen).render:
+1 draw/screen.go: append(b, "\x1b[K"...) escapes to heap in (*Screen).row:
+1 draw/screen.go: append(b, base, byte(48 + n)) escapes to heap in color:
+1 draw/screen.go: append(b, base, byte(56), byte(59), byte(50), byte(59)) escapes to heap in color:
+1 draw/screen.go: append(b, base, byte(56), byte(59), byte(53), byte(59)) escapes to heap in color:
+1 draw/screen.go: append(b, base, byte(57)) escapes to heap in color:
+1 draw/screen.go: append(b, byte(10)) escapes to heap in (*Screen).reshape:
+1 draw/screen.go: append(b, byte(109)) escapes to heap in (*Screen).sgr:
+2 draw/screen.go: append(b, byte(13)) escapes to heap in (*Screen).along:
+1 draw/screen.go: append(b, byte(27), byte(68)) escapes to heap in (*Screen).move:
+1 draw/screen.go: append(b, byte(27), byte(91)) escapes to heap in (*Screen).move:
+1 draw/screen.go: append(b, byte(27), byte(91)) escapes to heap in (*Screen).sgr:
+1 draw/screen.go: append(b, byte(27), byte(91)) escapes to heap in csi:
+1 draw/screen.go: append(b, byte(49), byte(48), byte(48 + n - 8)) escapes to heap in color:
+1 draw/screen.go: append(b, byte(57), byte(48 + n - 8)) escapes to heap in color:
+1 draw/screen.go: append(b, byte(59)) escapes to heap in (*Screen).move:
+3 draw/screen.go: append(b, byte(59)) escapes to heap in (*Screen).sgr:
+3 draw/screen.go: append(b, byte(59)) escapes to heap in color:
+1 draw/screen.go: append(b, byte(59)) escapes to heap in param:
+1 draw/screen.go: append(b, byte(72)) escapes to heap in (*Screen).move:
+1 draw/screen.go: append(b, c.t[:c.n]...) escapes to heap in (*Screen).emit:
+1 draw/screen.go: append(b, c.t[:c.n]...) escapes to heap in (*Screen).glyph:
+1 draw/screen.go: append(b, f) escapes to heap in csi:
+1 draw/screen.go: append(b, row[k].t[0]) escapes to heap in (*Screen).along:
+1 draw/screen.go: append(b, s.pool.b[k][:s.pool.l[k]]...) escapes to heap in (*Screen).emit:
+1 draw/screen.go: append(b, s.pool.b[k][:s.pool.l[k]]...) escapes to heap in (*Screen).glyph:
+1 draw/screen.go: append(b[:start], rb...) escapes to heap in (*Screen).sgr:
+1 draw/screen.go: append(chg, k) escapes to heap in (*Screen).render:
+1 draw/screen.go: make([]Cell, 2 * n) escapes to heap
+1 draw/screen.go: make([]Cell, 2 * n) escapes to heap in NewScreen:
+1 draw/screen.go: make([]bool, maxRows) escapes to heap
+1 draw/screen.go: make([]bool, maxRows) escapes to heap in NewScreen:
+1 draw/screen.go: make([]byte, 0, 32768) escapes to heap
+1 draw/screen.go: make([]byte, 0, 32768) escapes to heap in NewScreen:
+1 draw/screen.go: make([]int32, 0, n) escapes to heap
+1 draw/screen.go: make([]int32, 0, n) escapes to heap in NewScreen:
+2 draw/screen.go: make([]int32, maxRows) escapes to heap
+2 draw/screen.go: make([]int32, maxRows) escapes to heap in NewScreen:
+1 draw/screen.go: new(pool) escapes to heap
+1 draw/screen.go: new(pool) escapes to heap in NewScreen:
+1 layout/layout.go: append escapes to heap
+1 layout/layout.go: append(dst, Rect{...}) escapes to heap in Flex.solve:
+1 term/console.go: error(Error("not a terminal")) escapes to heap
+1 term/console.go: error(Error("not a terminal")) escapes to heap in consoleState:
+1 term/probe.go: Error("not a terminal") escapes to heap
+1 term/probe.go: Error("not a terminal") escapes to heap in (*Term).Read:
+1 term/probe.go: buf escapes to heap in (*Term).readReplies:
+1 term/probe.go: moved to heap: buf
+1 term/prompt.go: &NoInputError{...} escapes to heap
+1 term/prompt.go: &NoInputError{...} escapes to heap in (*Term).canAsk:
+3 term/prompt.go: Error("cancelled: the input ended") escapes to heap
+2 term/prompt.go: Error("cancelled: the input ended") escapes to heap in (*Term).pendingLine:
+1 term/prompt.go: Error("cancelled: the input ended") escapes to heap in (*Term).readLine:
+3 term/prompt.go: Error("no answer it could take") escapes to heap
+1 term/prompt.go: Error("no answer it could take") escapes to heap in (*Term).Confirm:
+2 term/prompt.go: Error("no answer it could take") escapes to heap in (*Term).Select:
+1 term/prompt.go: Error("the line is too long") escapes to heap
+1 term/prompt.go: Error("the line is too long") escapes to heap in (*Term).readLine:
+1 term/prompt.go: Error("the program is ending: the terminal was put back") escapes to heap
+1 term/prompt.go: Error("the program is ending: the terminal was put back") escapes to heap in (*Term).canAsk:
+1 term/prompt.go: append escapes to heap
+1 term/prompt.go: append(w, raw...) escapes to heap in (*Term).say:
+1 term/prompt.go: b escapes to heap in (*Term).say:
+1 term/prompt.go: buf escapes to heap in (*Term).Confirm:
+1 term/prompt.go: buf escapes to heap in (*Term).Select:
+1 term/prompt.go: e.Question + ": " + why + ": give " + e.Flag escapes to heap
+1 term/prompt.go: e.Question + ": " + why + ": give " + e.Flag escapes to heap in (*NoInputError).Error:
+1 term/prompt.go: e.Question + ": " + why escapes to heap
+1 term/prompt.go: e.Question + ": " + why escapes to heap in (*NoInputError).Error:
+1 term/prompt.go: moved to heap: b
+2 term/prompt.go: moved to heap: buf
+1 term/prompt.go: string(b) escapes to heap
+1 term/prompt.go: string(b) escapes to heap in lower:
+5 term/sanitize.go: append escapes to heap
+2 term/sanitize.go: append(b, byte(63)) escapes to heap in AppendSafeString:
+1 term/sanitize.go: append(b, c) escapes to heap in AppendSafeString:
+1 term/sanitize.go: append(b, rest[:j]...) escapes to heap in AppendSafeString:
+1 term/sanitize.go: append(b, s[from:i]...) escapes to heap in AppendSafeString:
+1 term/signal_unix.go: "time: Stop called on uninitialized Timer" escapes to heap
+1 term/signal_unix.go: "time: Stop called on uninitialized Timer" escapes to heap in stopSelf.deferwrap2:
+1 term/signal_unix.go: func literal escapes to heap
+1 term/signal_unix.go: func literal escapes to heap in watchStop.func1:
+1 term/term.go: &Term{...} escapes to heap
+1 term/term.go: &Term{...} escapes to heap in Open:
+1 term/term.go: ([]byte)("\n") escapes to heap
+1 term/term.go: ([]byte)("\n") escapes to heap in (*Term).watch:
+2 term/term.go: Error("not a terminal") escapes to heap
+1 term/term.go: Error("not a terminal") escapes to heap in (*Term).Size:
+1 term/term.go: Error("not a terminal") escapes to heap in (*Term).apply:
+1 term/term.go: Error("the program is ending: the terminal was put back") escapes to heap
+1 term/term.go: Error("the program is ending: the terminal was put back") escapes to heap in (*Term).apply:
+11 term/term.go: append escapes to heap
+1 term/term.go: append(b[:0], "\x1b[m\r"...) escapes to heap in (*Term).leaveLocked:
+1 term/term.go: append(w, "\x1b["...) escapes to heap in (*Term).leaveLocked:
+1 term/term.go: append(w, "\x1b[?2026l"...) escapes to heap in (*Term).undoLocked:
+1 term/term.go: append(w, "\x1b[K\x1b[C\x1b[J\r"...) escapes to heap in (*Term).leaveLocked:
+1 term/term.go: append(w, "\x1b[m"...) escapes to heap in (*Term).undoLocked:
+1 term/term.go: append(w, byte(10)) escapes to heap in (*Term).leaveLocked:
+1 term/term.go: append(w, byte(66)) escapes to heap in (*Term).leaveLocked:
+1 term/term.go: append(w, modeOff[i]...) escapes to heap in (*Term).Disable:
+1 term/term.go: append(w, modeOff[i]...) escapes to heap in (*Term).undoLocked:
+1 term/term.go: append(w, modeOn[i]...) escapes to heap in (*Term).Enable:
+1 term/term.go: append(w, modeOn[i]...) escapes to heap in (*Term).redoLocked:
+1 term/term.go: b escapes to heap in (*Term).Disable:
+1 term/term.go: b escapes to heap in (*Term).Enable:
+1 term/term.go: b escapes to heap in (*Term).leaveLocked:
+1 term/term.go: b escapes to heap in (*Term).redoLocked:
+1 term/term.go: b escapes to heap in (*Term).undoLocked:
+1 term/term.go: func literal escapes to heap in (*Term).guardLocked:
+5 term/term.go: moved to heap: b
+4 term/tty_unix.go: e escapes to heap
+1 term/tty_unix.go: e escapes to heap in getState:
+1 term/tty_unix.go: e escapes to heap in ioctl:
+1 term/tty_unix.go: e escapes to heap in setState:
+1 term/tty_unix.go: e escapes to heap in size:
+1 term/tty_windows.go: &syscall.LazyDLL{...} escapes to heap
+1 term/tty_windows.go: &syscall.LazyDLL{...} escapes to heap in procs.func1:
+2 term/tty_windows.go: &syscall.LazyProc{...} escapes to heap
+2 term/tty_windows.go: &syscall.LazyProc{...} escapes to heap in procs.func1:
+2 term/tty_windows.go: e escapes to heap
+1 term/tty_windows.go: e escapes to heap in setConsoleMode:
+1 term/tty_windows.go: e escapes to heap in size:
+1 term/wake.go: Error("not a terminal") escapes to heap
+1 term/wake.go: Error("not a terminal") escapes to heap in (*Term).Wait:
+1 term/wake_unix.go: &Waker{...} escapes to heap
+1 term/wake_unix.go: &Waker{...} escapes to heap in newPipe:
+1 term/wake_unix.go: Error("not a terminal") escapes to heap
+1 term/wake_unix.go: Error("not a terminal") escapes to heap in (*Term).wait:
+1 ui/ask.go: &Inline{...} escapes to heap
+1 ui/ask.go: &Inline{...} escapes to heap in NewInline:
+3 ui/ask.go: &errors.joinError{...} escapes to heap
+1 ui/ask.go: &errors.joinError{...} escapes to heap in (*Inline).deaf:
+1 ui/ask.go: &errors.joinError{...} escapes to heap in (*Inline).run:
+1 ui/ask.go: &errors.joinError{...} escapes to heap in (*work).with:
+1 ui/ask.go: &work{...} escapes to heap
+1 ui/ask.go: &work{...} escapes to heap in (*Inline).While:
+4 ui/ask.go: append escapes to heap
+1 ui/ask.go: append(b, byte(10)) escapes to heap in (*Inline).Print:
+1 ui/ask.go: append(errors.e.errs, errors.err) escapes to heap in (*Inline).deaf:
+1 ui/ask.go: append(errors.e.errs, errors.err) escapes to heap in (*Inline).run:
+1 ui/ask.go: append(errors.e.errs, errors.err) escapes to heap in (*work).with:
+1 ui/ask.go: context.backgroundCtx{} escapes to heap
+1 ui/ask.go: context.backgroundCtx{} escapes to heap in (*Inline).While:
+2 ui/ask.go: func literal escapes to heap
+1 ui/ask.go: func literal escapes to heap in (*Inline).While:
+1 ui/ask.go: func literal escapes to heap in (*Inline).show:
+3 ui/ask.go: make([]error, 0, errors.n) escapes to heap
+1 ui/ask.go: make([]error, 0, errors.n) escapes to heap in (*Inline).deaf:
+1 ui/ask.go: make([]error, 0, errors.n) escapes to heap in (*Inline).run:
+1 ui/ask.go: make([]error, 0, errors.n) escapes to heap in (*work).with:
+2 ui/ask.go: term.Error("a widget is shown already") escapes to heap
+1 ui/ask.go: term.Error("a widget is shown already") escapes to heap in (*Inline).While:
+1 ui/ask.go: term.Error("a widget is shown already") escapes to heap in (*Inline).show:
+1 ui/ask.go: term.Error("cancelled") escapes to heap
+1 ui/ask.go: term.Error("cancelled") escapes to heap in (*Inline).event:
+1 ui/ask.go: term.Error("cancelled: the input ended") escapes to heap
+1 ui/ask.go: term.Error("cancelled: the input ended") escapes to heap in (*Inline).run:
+1 ui/ask.go: term.Error("interrupted") escapes to heap
+1 ui/ask.go: term.Error("interrupted") escapes to heap in (*Inline).event:
+1 ui/ask.go: term.Error("the work did not return") escapes to heap
+1 ui/ask.go: term.Error("the work did not return") escapes to heap in (*Inline).While:
+2 ui/bound.go: append escapes to heap
+1 ui/bound.go: append(dst, anyKey[:]...) escapes to heap in (*Bound).Keys:
+1 ui/bound.go: append(~r0, b.Bind...) escapes to heap in (*Bound).Keys:
+1 ui/bound.go: term.Error("it can only be asked on a terminal that is drawn on") escapes to heap
+1 ui/bound.go: term.Error("it can only be asked on a terminal that is drawn on") escapes to heap in (*Bound).Line:
+1 ui/choose.go: ", and " + ~r0 + " more" escapes to heap
+1 ui/choose.go: ", and " + ~r0 + " more" escapes to heap in more:
+2 ui/choose.go: "Choose at least " + ~r0 escapes to heap
+1 ui/choose.go: "Choose at least " + ~r0 escapes to heap in (*MultiSelect).Event:
+1 ui/choose.go: "Choose at least " + ~r0 escapes to heap in (*MultiSelect).few:
+1 ui/choose.go: "only " + ~r0 + " can be chosen, " + ~r0 + " are needed" escapes to heap
+1 ui/choose.go: "only " + ~r0 + " can be chosen, " + ~r0 + " are needed" escapes to heap in (*MultiSelect).Event:
+7 ui/choose.go: append escapes to heap
+1 ui/choose.go: append(b, ", "...) escapes to heap in (*list).where:
+1 ui/choose.go: append(b, byte(47)) escapes to heap in (*list).where:
+1 ui/choose.go: append(c, i) escapes to heap in (*MultiSelect).Chosen:
+1 ui/choose.go: append(dst, anyKey[:]...) escapes to heap in (*MultiSelect).Keys:
+1 ui/choose.go: append(dst, anyKey[:]...) escapes to heap in (*Select).Keys:
+1 ui/choose.go: append(dst, b...) escapes to heap in (*MultiSelect).Keys:
+1 ui/choose.go: append(dst, b...) escapes to heap in (*Select).Keys:
+1 ui/choose.go: append(l.shown, int32(i)) escapes to heap in (*list).sift:
+1 ui/choose.go: append(~r0, " chosen"...) escapes to heap in (*list).where:
+1 ui/choose.go: make([]bool, len(m.Options)) escapes to heap
+1 ui/choose.go: make([]bool, len(m.Options)) escapes to heap in (*MultiSelect).begin:
+1 ui/choose.go: make([]int32, 0, len(opts)) escapes to heap
+1 ui/choose.go: make([]int32, 0, len(opts)) escapes to heap in (*list).begin:
+1 ui/choose.go: new(edit) escapes to heap
+1 ui/choose.go: new(edit) escapes to heap in (*list).filterKey:
+1 ui/choose.go: said + ", " + next escapes to heap
+1 ui/choose.go: said + ", " + next escapes to heap in (*MultiSelect).names:
+1 ui/choose.go: said + ~r0 escapes to heap
+1 ui/choose.go: said + ~r0 escapes to heap in (*MultiSelect).names:
+2 ui/choose.go: term.Error("no answer it could take") escapes to heap
+1 ui/choose.go: term.Error("no answer it could take") escapes to heap in (*MultiSelect).Open:
+1 ui/choose.go: term.Error("no answer it could take") escapes to heap in (*Select).Open:
+1 ui/choose.go: ~r0 + " chosen" escapes to heap
+1 ui/choose.go: ~r0 + " chosen" escapes to heap in (*MultiSelect).names:
+1 ui/chooseline.go: "Choose at least " + ~r0 escapes to heap
+1 ui/chooseline.go: "Choose at least " + ~r0 escapes to heap in (*MultiSelect).Line.func1:
+1 ui/chooseline.go: "answer 1 to " + ~r0 + ", or a name above" escapes to heap
+1 ui/chooseline.go: "answer 1 to " + ~r0 + ", or a name above" escapes to heap in (*Select).Line.func1:
+1 ui/chooseline.go: "no " + w + " above: give 1 to " + ~r0 + ", or names" escapes to heap
+1 ui/chooseline.go: "no " + w + " above: give 1 to " + ~r0 + ", or names" escapes to heap in (*MultiSelect).parse:
+1 ui/chooseline.go: ([]byte)("  ") escapes to heap
+1 ui/chooseline.go: ([]byte)("  ") escapes to heap in askLine:
+7 ui/chooseline.go: append escapes to heap
+1 ui/chooseline.go: append(b, "  "...) escapes to heap in askLine:
+1 ui/chooseline.go: append(b, " (chosen)"...) escapes to heap in askLine:
+1 ui/chooseline.go: append(b, " (not available)"...) escapes to heap in askLine:
+1 ui/chooseline.go: append(b, ") "...) escapes to heap in askLine:
+1 ui/chooseline.go: append(b, ", "...) escapes to heap in askLine:
+1 ui/chooseline.go: append(b, byte(10)) escapes to heap in askLine:
+1 ui/chooseline.go: append(term.AppendSafeString(([]byte)("  "), why, term.Keep(0)), byte(10)) escapes to heap in askLine:
+1 ui/chooseline.go: buf escapes to heap in askLine:
+1 ui/chooseline.go: m.Options[k].Name + " is not available" escapes to heap
+1 ui/chooseline.go: m.Options[k].Name + " is not available" escapes to heap in (*MultiSelect).parse:
+1 ui/chooseline.go: make([]bool, len(m.on)) escapes to heap
+1 ui/chooseline.go: make([]bool, len(m.on)) escapes to heap in (*MultiSelect).Line.func1:
+1 ui/chooseline.go: moved to heap: buf
+1 ui/chooseline.go: q + how + ": " escapes to heap
+1 ui/chooseline.go: q + how + ": " escapes to heap in askLine:
+1 ui/chooseline.go: s.Options[k].Name + " is not available" escapes to heap
+1 ui/chooseline.go: s.Options[k].Name + " is not available" escapes to heap in (*Select).Line.func1:
+1 ui/chooseline.go: string(buf[:n]) escapes to heap
+1 ui/chooseline.go: string(buf[:n]) escapes to heap in askLine:
+1 ui/chooseline.go: term.Error("no answer it could take") escapes to heap
+1 ui/chooseline.go: term.Error("no answer it could take") escapes to heap in askLine:
+1 ui/confirm.go: append escapes to heap
+1 ui/confirm.go: append(dst, anyKey[:]...) escapes to heap in (*Confirm).Keys:
+1 ui/confirm.go: append(dst, b...) escapes to heap in (*Confirm).Keys:
+2 ui/dash.go: append escapes to heap
+1 ui/dash.go: append(dst, dashKeys...) escapes to heap in (*Dash).Keys:
+1 ui/dash.go: append(dst, dashKeys[1:]...) escapes to heap in (*Dash).Keys:
+3 ui/dialog.go: append escapes to heap
+1 ui/dialog.go: append(dst, anyKey[:]...) escapes to heap in (*Dialog).Keys:
+1 ui/dialog.go: append(dst, yesNoKeys...) escapes to heap in (*YesNo).Keys:
+1 ui/dialog.go: append(~r0, dialogKeys...) escapes to heap in (*Dialog).Keys:
+1 ui/flow.go: []byte{...} escapes to heap
+1 ui/flow.go: []byte{...} escapes to heap in (*Flow).Line:
+5 ui/flow.go: append escapes to heap
+2 ui/flow.go: append(dst, anyKey[:]...) escapes to heap in (*Flow).Keys:
+1 ui/flow.go: append(term.AppendSafeString([]byte{...}, w.Title, term.Keep(0)), "\n\n"...) escapes to heap in (*Flow).Line:
+1 ui/flow.go: append(w.path, passed{...}) escapes to heap in (*Flow).back:
+1 ui/flow.go: append(w.path, passed{...}) escapes to heap in (*Flow).next:
+1 ui/flow.go: make([]passed, 0, len(w.Steps)) escapes to heap
+1 ui/flow.go: make([]passed, 0, len(w.Steps)) escapes to heap in (*Flow).Open:
+1 ui/flow.go: term.Error("a Flow is no step of a Flow: list its steps instead") escapes to heap
+1 ui/flow.go: term.Error("a Flow is no step of a Flow: list its steps instead") escapes to heap in (*Flow).Open:
+1 ui/flow_work.go: []string{...} escapes to heap
+1 ui/flow_work.go: []string{...} escapes to heap in (*Work).over:
+1 ui/flow_work.go: term.Error("cancelled") escapes to heap
+1 ui/flow_work.go: term.Error("cancelled") escapes to heap in (*Work).over:
+1 ui/flow_work.go: term.Error("interrupted") escapes to heap
+1 ui/flow_work.go: term.Error("interrupted") escapes to heap in (*Work).over:
+13 ui/format.go: append escapes to heap
+1 ui/format.go: append(b, " B"...) escapes to heap in AppendBytes:
+1 ui/format.go: append(b, " ms"...) escapes to heap in AppendDuration:
+2 ui/format.go: append(b, " s"...) escapes to heap in AppendDuration:
+1 ui/format.go: append(b, byte(100), byte(int64(48) + h / int64(10)), byte(int64(48) + h % int64(10)), byte(104)) escapes to heap in AppendDuration:
+1 ui/format.go: append(b, byte(104), byte(int64(48) + m / int64(10)), byte(int64(48) + m % int64(10)), byte(109)) escapes to heap in AppendDuration:
+1 ui/format.go: append(b, byte(109), byte(int64(48) + s % int64(60) / int64(10)), byte(int64(48) + s % int64(10)), byte(115)) escapes to heap in AppendDuration:
+1 ui/format.go: append(b, byte(32)) escapes to heap in AppendCount:
+1 ui/format.go: append(b, byte(32), "KMGTPE"[u], byte(105), byte(66)) escapes to heap in AppendBytes:
+1 ui/format.go: append(b, byte(45)) escapes to heap in AppendCount:
+1 ui/format.go: append(b, byte(46), byte(int64(48) + ms / int64(100) % int64(10))) escapes to heap in AppendDuration:
+1 ui/format.go: append(b, byte(46), byte(int64(48) + t % int64(10))) escapes to heap in AppendBytes:
+1 ui/format.go: append(b, c) escapes to heap in AppendCount:
+3 ui/full.go: "time: Stop called on uninitialized Timer" escapes to heap
+1 ui/full.go: "time: Stop called on uninitialized Timer" escapes to heap in (*Full).Stop:
+2 ui/full.go: "time: Stop called on uninitialized Timer" escapes to heap in (*Full).run:
+1 ui/full.go: &Full{...} escapes to heap
+1 ui/full.go: &Full{...} escapes to heap in Run:
+2 ui/full.go: func literal escapes to heap in Run:
+1 ui/group.go: &Group{...} escapes to heap
+1 ui/group.go: &Group{...} escapes to heap in NewGroup:
+6 ui/group.go: append escapes to heap
+1 ui/group.go: append(b, h.Bind...) escapes to heap in (*Stack).behind:
+1 ui/group.go: append(dst, anyKey[:]...) escapes to heap in (*Group).Keys:
+2 ui/group.go: append(dst, anyKey[:]...) escapes to heap in (*Stack).Keys:
+1 ui/group.go: append(dst, helpKeys[:]...) escapes to heap in (*Stack).Keys:
+1 ui/group.go: append(dst, tabs...) escapes to heap in (*Group).Keys:
+1 ui/group.go: make([]place, len(w)) escapes to heap
+1 ui/group.go: make([]place, len(w)) escapes to heap in NewGroup:
+4 ui/help.go: append escapes to heap
+1 ui/help.go: append(dst, anyKey[:]...) escapes to heap in keysIn:
+1 ui/help.go: append(dst, anyKey[:]...) escapes to heap in keysOf:
+1 ui/help.go: append(dst, helpListKeys...) escapes to heap in (*keyList).Keys:
+1 ui/help.go: append(dst, helpListKeys[2]) escapes to heap in (*keyList).Keys:
+1 ui/list.go: append escapes to heap
+1 ui/list.go: append(dst, ~r0...) escapes to heap in (*List).Keys:
+1 ui/live.go: "time: Stop called on uninitialized Timer" escapes to heap
+1 ui/live.go: "time: Stop called on uninitialized Timer" escapes to heap in (*Live).run:
+1 ui/live.go: &Live{...} escapes to heap
+1 ui/live.go: &Live{...} escapes to heap in Start:
+1 ui/live.go: func literal escapes to heap in Start:
+1 ui/live.go: r.End escapes to heap
+1 ui/live.go: r.End escapes to heap in Start:
+1 ui/logview.go: &LogView{...} escapes to heap
+1 ui/logview.go: &LogView{...} escapes to heap in NewLogView:
+8 ui/logview.go: append escapes to heap
+1 ui/logview.go: append(AppendCount(append(t, ", "...), int64(v.drop)), " dropped"...) escapes to heap in (*LogView).lineCount:
+1 ui/logview.go: append(AppendCount(t, int64(v.n)), " lines"...) escapes to heap in (*LogView).lineCount:
+1 ui/logview.go: append(dst, byte(32)) escapes to heap in sanitizeLog:
+1 ui/logview.go: append(dst, dst[i:i + n]...) escapes to heap in sanitizeLog:
+1 ui/logview.go: append(dst, logKeys...) escapes to heap in (*LogView).Keys:
+1 ui/logview.go: append(dst, logKeys[1:]...) escapes to heap in (*LogView).Keys:
+1 ui/logview.go: append(dst, searchKeys...) escapes to heap in (*LogView).Keys:
+1 ui/logview.go: append(t, ", "...) escapes to heap in (*LogView).lineCount:
+1 ui/logview.go: make([]byte, 0, 66560) escapes to heap
+1 ui/logview.go: make([]byte, 0, 66560) escapes to heap in NewLogView:
+1 ui/logview.go: make([]byte, bytes) escapes to heap
+1 ui/logview.go: make([]byte, bytes) escapes to heap in NewLogView:
+1 ui/logview.go: make([]logLine, lines) escapes to heap
+1 ui/logview.go: make([]logLine, lines) escapes to heap in NewLogView:
+1 ui/progress.go: &Multi{} escapes to heap
+1 ui/progress.go: &Multi{} escapes to heap in NewMulti:
+6 ui/progress.go: append escapes to heap
+1 ui/progress.go: append((*Progress).amount(p, b, perSecond(cur, d)), "/s avg  "...) escapes to heap in (*Progress).rest:
+1 ui/progress.go: append((*Progress).amount(p, b, r), "/s"...) escapes to heap in (*Progress).rest:
+1 ui/progress.go: append(b, "  "...) escapes to heap in (*Progress).rest:
+1 ui/progress.go: append(b, "ETA "...) escapes to heap in (*Progress).rest:
+1 ui/progress.go: append(b, "stalled"...) escapes to heap in (*Progress).rest:
+1 ui/progress.go: append(b, "waiting"...) escapes to heap in (*Progress).rest:
+9 ui/rows.go: append escapes to heap
+1 ui/rows.go: append(l, int32(k)) escapes to heap in (*rowset).add:
+1 ui/rows.go: append(make([]int32, 0, n + n / 4 + 16), l...) escapes to heap in (*rowset).add:
+2 ui/rows.go: append(make([]int32, 0, n + n / 4 + 16), l...) escapes to heap in (*rowset).settle:
+1 ui/rows.go: append(make([]int32, 0, n + n / 4 + 16), l...) escapes to heap in grow:
+1 ui/rows.go: append(r.drawn, int32(~r0)) escapes to heap in (*rowset).show:
+1 ui/rows.go: append(r.seen, identOf(src, ~r0)) escapes to heap in (*rowset).show:
+1 ui/rows.go: append(r.shown, k) escapes to heap in (*rowset).settle:
+1 ui/rows.go: append(to, k) escapes to heap in (*rowset).settle:
+4 ui/rows.go: make([]int32, 0, n + n / 4 + 16) escapes to heap
+1 ui/rows.go: make([]int32, 0, n + n / 4 + 16) escapes to heap in (*rowset).add:
+2 ui/rows.go: make([]int32, 0, n + n / 4 + 16) escapes to heap in (*rowset).settle:
+1 ui/rows.go: make([]int32, 0, n + n / 4 + 16) escapes to heap in grow:
+1 ui/rows.go: new(edit) escapes to heap
+1 ui/rows.go: new(edit) escapes to heap in (*rowset).event:
+1 ui/split.go: &Split{...} escapes to heap
+1 ui/split.go: &Split{...} escapes to heap in NewSplit:
+13 ui/split.go: append escapes to heap
+1 ui/split.go: append(dst, allKeys...) escapes to heap in (*Split).Keys:
+1 ui/split.go: append(dst, colArrows...) escapes to heap in (*Split).Keys:
+1 ui/split.go: append(dst, heightKeys...) escapes to heap in (*Split).Keys:
+1 ui/split.go: append(dst, rowArrows...) escapes to heap in (*Split).Keys:
+1 ui/split.go: append(dst, widthKeys...) escapes to heap in (*Split).Keys:
+1 ui/split.go: append(dst, zoomKeys...) escapes to heap in (*Split).Keys:
+1 ui/split.go: append(n.fixed[:0], n.tracks...) escapes to heap in (*Split).place:
+1 ui/split.go: append(n.kids, k) escapes to heap in (*Split).add:
+1 ui/split.go: append(n.tracks, t) escapes to heap in (*Split).add:
+1 ui/split.go: append(s.bars, bar{...}) escapes to heap in (*Split).Draw:
+1 ui/split.go: append(s.g.w, p.W) escapes to heap in (*Split).add:
+1 ui/split.go: append(s.leaf, at) escapes to heap in (*Split).add:
+1 ui/split.go: append(s.n, node{...}) escapes to heap in (*Split).add:
+1 ui/split.go: make([]bar, 0, len(s.n)) escapes to heap
+1 ui/split.go: make([]bar, 0, len(s.n)) escapes to heap in NewSplit:
+1 ui/split.go: make([]layout.Rect, 0, len(p.Panes)) escapes to heap
+1 ui/split.go: make([]layout.Rect, 0, len(p.Panes)) escapes to heap in (*Split).add:
+1 ui/split.go: make([]layout.Track, 0, len(p.Panes)) escapes to heap
+1 ui/split.go: make([]layout.Track, 0, len(p.Panes)) escapes to heap in (*Split).add:
+1 ui/split.go: make([]place, len(s.g.w)) escapes to heap
+1 ui/split.go: make([]place, len(s.g.w)) escapes to heap in NewSplit:
+2 ui/step.go: append escapes to heap
+1 ui/step.go: append(dst, anyKey[:]...) escapes to heap in (*question).keys:
+1 ui/step.go: append(dst, b...) escapes to heap in (*question).keys:
+5 ui/table.go: append escapes to heap
+1 ui/table.go: append(dst, byte(10)) escapes to heap in (*Table).line:
+1 ui/table.go: append(dst, byte(32)) escapes to heap in (*Table).line:
+1 ui/table.go: append(dst, k.Glyphs.More...) escapes to heap in (*Table).line:
+1 ui/table.go: append(t.cells, cell{}) escapes to heap in (*Table).Row:
+1 ui/table.go: append(t.text, s...) escapes to heap in (*Table).SetStyled:
+1 ui/table.go: make([]int, len(t.Cols)) escapes to heap
+1 ui/table.go: make([]int, len(t.Cols)) escapes to heap in (*Table).widths:
+1 ui/tableview.go: append escapes to heap
+1 ui/tableview.go: append(dst, (*TableView).keys(t)...) escapes to heap in (*TableView).Keys:
+3 ui/tableview.go: make([]int, 2 * n) escapes to heap
+1 ui/tableview.go: make([]int, 2 * n) escapes to heap in (*TableView).fit:
+1 ui/tableview.go: make([]int, 2 * n) escapes to heap in (*TableView).keys:
+1 ui/tableview.go: make([]int, 2 * n) escapes to heap in (*TableView).settle:
+3 ui/tabs.go: append escapes to heap
+1 ui/tabs.go: append(append(dst, tabKeys[:n]...), tabKeys[9:]...) escapes to heap in (*Tabs).Keys:
+1 ui/tabs.go: append(dst, anyKey[:]...) escapes to heap in (*Tabs).Keys:
+1 ui/tabs.go: append(dst, tabKeys[:n]...) escapes to heap in (*Tabs).Keys:
+1 ui/text.go: " [" + v + "]" escapes to heap
+1 ui/text.go: " [" + v + "]" escapes to heap in (*Text).Line:
+1 ui/text.go: ([]byte)("  ") escapes to heap
+1 ui/text.go: ([]byte)("  ") escapes to heap in (*Text).Line:
+2 ui/text.go: append escapes to heap
+1 ui/text.go: append(dst, anyKey[:]...) escapes to heap in (*Text).Keys:
+1 ui/text.go: append(dst, b...) escapes to heap in (*Text).Keys:
+1 ui/text.go: append(term.AppendSafeString(([]byte)("  "), w.step.said, term.Keep(0)), byte(10)) escapes to heap in (*Text).Line:
+1 ui/text.go: b escapes to heap in (*Text).Line:
+1 ui/text.go: moved to heap: b
+5 ui/text.go: string(~r0) escapes to heap
+1 ui/text.go: string(~r0) escapes to heap in (*Text).Set:
+1 ui/text.go: string(~r0) escapes to heap in (*Text).Value:
+1 ui/text.go: string(~r0) escapes to heap in (*Text).answer:
+1 ui/text.go: string(~r0) escapes to heap in (*Text).changed:
+1 ui/text.go: string(~r0) escapes to heap in (*Text).check:
+1 ui/text.go: term.Error("no answer it could take") escapes to heap
+1 ui/text.go: term.Error("no answer it could take") escapes to heap in (*Text).Line:
+1 ui/toast.go: append escapes to heap
+1 ui/toast.go: append(dst, anyKey[:]...) escapes to heap in (*Toast).Keys:
+1 ui/tone.go: moved to heap: th
+1 ui/tone.go: th escapes to heap in themeOn:
+2 ui/viewport.go: "strings: illegal use of non-zero Builder copied by value" escapes to heap
+2 ui/viewport.go: "strings: illegal use of non-zero Builder copied by value" escapes to heap in (*Viewport).SetText-range1:
+6 ui/viewport.go: append escapes to heap
+1 ui/viewport.go: append(dst, ~r0...) escapes to heap in (*Viewport).Keys:
+1 ui/viewport.go: append(strings.b.buf, strings.c) escapes to heap in (*Viewport).SetText-range1:
+1 ui/viewport.go: append(strings.b.buf, strings.s...) escapes to heap in (*Viewport).SetText-range1:
+1 ui/viewport.go: append(v.broken, piece{...}) escapes to heap in (*Viewport).lay:
+1 ui/viewport.go: append(v.lines, ~r0) escapes to heap in (*Viewport).SetText-range1:
+1 ui/viewport.go: append(v.lines[:0], 0) escapes to heap in (*Viewport).SetText:

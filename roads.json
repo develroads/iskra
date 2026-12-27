@@ -1,0 +1,10 @@
+{
+  "module": "github.com/develroads/iskra",
+  "scopes": ["repo", "core", "agent", "term", "draw", "layout", "ui", "testkit", "demo", "tools", "ci", "docs", "numbers"],
+  "gates": [
+    {"name": "check-full", "command": ["moon", "run", "iskra:check-full"]},
+    {"name": "fuzz", "campaign": "10m"}
+  ],
+  "land": ["check-full"],
+  "program": {"package": "examples/hello", "prints": "hello, 火花: 4 cells wide"}
+}

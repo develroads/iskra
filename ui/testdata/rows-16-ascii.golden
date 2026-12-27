@@ -1,0 +1,336 @@
+== list
+   api      [2mup[m                         [2m#[m
+   worker   [2mdown[m                       [2m#[m
+[7m > [1mweb[22m      up                         [2m#[m
+   cron     [2mup[m
+   データ   [2mup[m
+   mail     [2mpaused[m
+ [2m3/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m
+== list
+   api      [2mup[m                                                                 [2m#[m
+   worker   [2mdown[m                                                               [2m#[m
+[7m > [1mweb[22m      up                                                                 [2m#[m
+   cron     [2mup[m
+   データ   [2mup[m
+   mail     [2mpaused[m
+ [2m3/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m
+== list
+   api      [2mup[m                                                                                                         [2m#[m
+   worker   [2mdown[m                                                                                                       [2m#[m
+[7m > [1mweb[22m      up                                                                                                         [2m#[m
+   cron     [2mup[m
+   データ   [2mup[m
+   mail     [2mpaused[m
+ [2m3/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m
+== list, first
+[7m > [1mapi[22m      up                         [2m#[m
+   worker   [2mdown[m                       [2m#[m
+   web      [2mup[m                         [2m#[m
+   cron     [2mup[m
+   データ   [2mup[m
+   mail     [2mpaused[m
+ [2m1/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m
+== list, first
+[7m > [1mapi[22m      up                                                                 [2m#[m
+   worker   [2mdown[m                                                               [2m#[m
+   web      [2mup[m                                                                 [2m#[m
+   cron     [2mup[m
+   データ   [2mup[m
+   mail     [2mpaused[m
+ [2m1/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m
+== list, first
+[7m > [1mapi[22m      up                                                                                                         [2m#[m
+   worker   [2mdown[m                                                                                                       [2m#[m
+   web      [2mup[m                                                                                                         [2m#[m
+   cron     [2mup[m
+   データ   [2mup[m
+   mail     [2mpaused[m
+ [2m1/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m
+== list, filter typed
+[7m > [1mapi[22m      up                         [2m#[m
+   web      [2mup[m                         [2m#[m
+   cron     [2mup[m                         [2m#[m
+   データ   [2mup[m                         [2m#[m
+   search   [2mup[m                         [2m#[m
+   billing  [2mup[m
+ [36m/[m up                           [2m7 of 10[m
+== list, filter typed
+[7m > [1mapi[22m      up                                                                 [2m#[m
+   web      [2mup[m                                                                 [2m#[m
+   cron     [2mup[m                                                                 [2m#[m
+   データ   [2mup[m                                                                 [2m#[m
+   search   [2mup[m                                                                 [2m#[m
+   billing  [2mup[m
+ [36m/[m up                                                                   [2m7 of 10[m
+== list, filter typed
+[7m > [1mapi[22m      up                                                                                                         [2m#[m
+   web      [2mup[m                                                                                                         [2m#[m
+   cron     [2mup[m                                                                                                         [2m#[m
+   データ   [2mup[m                                                                                                         [2m#[m
+   search   [2mup[m                                                                                                         [2m#[m
+   billing  [2mup[m
+ [36m/[m up                                                                                                           [2m7 of 10[m
+== list, filter kept
+   api      [2mup[m                         [2m#[m
+[7m > [1mweb[22m      up                         [2m#[m
+   cron     [2mup[m                         [2m#[m
+   データ   [2mup[m                         [2m#[m
+   search   [2mup[m                         [2m#[m
+   billing  [2mup[m
+ [36m/[mup [2m-[m [2m2/7[m [2m-[m esc [2mno filter[m
+== list, filter kept
+   api      [2mup[m                                                                 [2m#[m
+[7m > [1mweb[22m      up                                                                 [2m#[m
+   cron     [2mup[m                                                                 [2m#[m
+   データ   [2mup[m                                                                 [2m#[m
+   search   [2mup[m                                                                 [2m#[m
+   billing  [2mup[m
+ [36m/[mup [2m-[m [2m2/7[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m esc [2mno filter[m
+== list, filter kept
+   api      [2mup[m                                                                                                         [2m#[m
+[7m > [1mweb[22m      up                                                                                                         [2m#[m
+   cron     [2mup[m                                                                                                         [2m#[m
+   データ   [2mup[m                                                                                                         [2m#[m
+   search   [2mup[m                                                                                                         [2m#[m
+   billing  [2mup[m
+ [36m/[mup [2m-[m [2m2/7[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m esc [2mno filter[m
+== list, no match
+   [2mno match[m
+
+
+
+
+
+ [36m/[m zz                           [2m0 of 10[m
+== list, no match
+   [2mno match[m
+
+
+
+
+
+ [36m/[m zz                                                                   [2m0 of 10[m
+== list, no match
+   [2mno match[m
+
+
+
+
+
+ [36m/[m zz                                                                                                           [2m0 of 10[m
+== list, empty
+   [2mnothing to show[m
+
+
+
+
+
+
+== list, empty
+   [2mnothing to show[m
+
+
+
+
+
+
+== list, empty
+   [2mnothing to show[m
+
+
+
+
+
+
+== list, no focus
+   api      [2mup[m                         [2m#[m
+   worker   [2mdown[m                       [2m#[m
+ [2m>[m [1mweb[m      [2mup[m                         [2m#[m
+   cron     [2mup[m
+   データ   [2mup[m
+   mail     [2mpaused[m
+ [2m3/10[m
+== list, no focus
+   api      [2mup[m                                                                 [2m#[m
+   worker   [2mdown[m                                                               [2m#[m
+ [2m>[m [1mweb[m      [2mup[m                                                                 [2m#[m
+   cron     [2mup[m
+   データ   [2mup[m
+   mail     [2mpaused[m
+ [2m3/10[m
+== list, no focus
+   api      [2mup[m                                                                                                         [2m#[m
+   worker   [2mdown[m                                                                                                       [2m#[m
+ [2m>[m [1mweb[m      [2mup[m                                                                                                         [2m#[m
+   cron     [2mup[m
+   データ   [2mup[m
+   mail     [2mpaused[m
+ [2m3/10[m
+== table
+   [2mSERVICE[m        [2mSTATE[m          [2mCPU[m
+   api            up            12 %   [2m#[m
+[7m > [1mworker[22m         down           0 %   [2m#[m
+   web            up             7 %
+   cron           up             7 %
+   データ         up            31 %
+ [2m2/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m s [2msort[m
+== table
+   [2mSERVICE[m        [2mSTATE[m          [2mCPU[m
+   api            up            12 %                                           [2m#[m
+[7m > [1mworker[22m         down           0 %                                           [2m#[m
+   web            up             7 %
+   cron           up             7 %
+   データ         up            31 %
+ [2m2/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m s [2msort[m [2m-[m S [2mreverse[m
+== table
+   [2mSERVICE[m        [2mSTATE[m          [2mCPU[m
+   api            up            12 %                                                                                   [2m#[m
+[7m > [1mworker[22m         down           0 %                                                                                   [2m#[m
+   web            up             7 %
+   cron           up             7 %
+   データ         up            31 %
+ [2m2/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m s [2msort[m [2m-[m S [2mreverse[m
+== table, sorted
+   SERVICE ^      [2mSTATE[m          [2mCPU[m
+   api            up            12 %   [2m#[m
+[7m > [1mauth[22m           up             9 %   [2m#[m
+   billing        up             3 %
+   cdn            [31mdown[m           0 %
+   cron           up             7 %
+ [2m2/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m s [2msort[m
+== table, sorted
+   SERVICE ^      [2mSTATE[m          [2mCPU[m
+   api            up            12 %                                           [2m#[m
+[7m > [1mauth[22m           up             9 %                                           [2m#[m
+   billing        up             3 %
+   cdn            [31mdown[m           0 %
+   cron           up             7 %
+ [2m2/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m s [2msort[m [2m-[m S [2mreverse[m
+== table, sorted
+   SERVICE ^      [2mSTATE[m          [2mCPU[m
+   api            up            12 %                                                                                   [2m#[m
+[7m > [1mauth[22m           up             9 %                                                                                   [2m#[m
+   billing        up             3 %
+   cdn            [31mdown[m           0 %
+   cron           up             7 %
+ [2m2/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m s [2msort[m [2m-[m S [2mreverse[m
+== table, turned
+   SERVICE v      [2mSTATE[m          [2mCPU[m
+   cron           up             7 %
+   cdn            [31mdown[m           0 %
+   billing        up             3 %
+   auth           up             9 %   [2m#[m
+[7m > [1mapi[22m            up            12 %   [2m#[m
+ [2m10/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m
+== table, turned
+   SERVICE v      [2mSTATE[m          [2mCPU[m
+   cron           up             7 %
+   cdn            [31mdown[m           0 %
+   billing        up             3 %
+   auth           up             9 %                                           [2m#[m
+[7m > [1mapi[22m            up            12 %                                           [2m#[m
+ [2m10/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m s [2msort[m [2m-[m S [2mreverse[m
+== table, turned
+   SERVICE v      [2mSTATE[m          [2mCPU[m
+   cron           up             7 %
+   cdn            [31mdown[m           0 %
+   billing        up             3 %
+   auth           up             9 %                                                                                   [2m#[m
+[7m > [1mapi[22m            up            12 %                                                                                   [2m#[m
+ [2m10/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m s [2msort[m [2m-[m S [2mreverse[m
+== table, by a number
+   [2mSERVICE[m        [2mSTATE[m        ^ CPU
+   web            up             7 %
+   cron           up             7 %
+   auth           up             9 %   [2m#[m
+   api            up            12 %   [2m#[m
+[7m > [1mデータ[22m         up            31 %    [m
+ [2m9/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m s [2msort[m
+== table, by a number
+   [2mSERVICE[m        [2mSTATE[m        ^ CPU
+   web            up             7 %
+   cron           up             7 %
+   auth           up             9 %                                           [2m#[m
+   api            up            12 %                                           [2m#[m
+[7m > [1mデータ[22m         up            31 %                                            [m
+ [2m9/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m s [2msort[m [2m-[m S [2mreverse[m
+== table, by a number
+   [2mSERVICE[m        [2mSTATE[m        ^ CPU
+   web            up             7 %
+   cron           up             7 %
+   auth           up             9 %                                                                                   [2m#[m
+   api            up            12 %                                                                                   [2m#[m
+[7m > [1mデータ[22m         up            31 %                                                                                    [m
+ [2m9/10[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m s [2msort[m [2m-[m S [2mreverse[m
+== table, filtered
+   [2mSERVICE[m        [2mSTATE[m          [2mCPU[m
+[7m > [1mworker[22m         down           0 %    [m
+   cdn            [31mdown[m           0 %
+
+
+
+ [36m/[mdown [2m-[m [2m1/2[m [2m-[m esc [2mno filter[m
+== table, filtered
+   [2mSERVICE[m        [2mSTATE[m          [2mCPU[m
+[7m > [1mworker[22m         down           0 %                                            [m
+   cdn            [31mdown[m           0 %
+
+
+
+ [36m/[mdown [2m-[m [2m1/2[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m s [2msort[m [2m-[m S [2mreverse[m [2m-[m esc [2mno filter[m
+== table, filtered
+   [2mSERVICE[m        [2mSTATE[m          [2mCPU[m
+[7m > [1mworker[22m         down           0 %                                                                                    [m
+   cdn            [31mdown[m           0 %
+
+
+
+ [36m/[mdown [2m-[m [2m1/2[m [2m-[m up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m s [2msort[m [2m-[m S [2mreverse[m [2m-[m esc [2mno filter[m
+== viewport
+a line of text that is wider than its v~
+a line of text that is wider than its v~
+a line of text that is wider than its v~
+a line of text that is wider than its v~
+a line of text that is wider than its v~
+a line of text that is wider than its v~
+ [2m1-6 of 20[m [2m-[m up/down [2mscroll[m
+== viewport
+a line of text that is wider than its view
+a line of text that is wider than its view
+a line of text that is wider than its view
+a line of text that is wider than its view
+a line of text that is wider than its view
+a line of text that is wider than its view
+ [2m1-6 of 20[m [2m-[m up/down [2mscroll[m
+== viewport
+a line of text that is wider than its view
+a line of text that is wider than its view
+a line of text that is wider than its view
+a line of text that is wider than its view
+a line of text that is wider than its view
+a line of text that is wider than its view
+ [2m1-6 of 20[m [2m-[m up/down [2mscroll[m
+== viewport, scrolled
+line of text that is wider than its view
+line of text that is wider than its view
+line of text that is wider than its view
+line of text that is wider than its view
+line of text that is wider than its view
+line of text that is wider than its view
+ [2m3-8 of 20, column 3[m [2m-[m up/down [2mscroll[m
+== viewport, scrolled
+a line of text that is wider than its view
+a line of text that is wider than its view
+a line of text that is wider than its view
+a line of text that is wider than its view
+a line of text that is wider than its view
+a line of text that is wider than its view
+ [2m3-8 of 20[m [2m-[m up/down [2mscroll[m
+== viewport, scrolled
+a line of text that is wider than its view
+a line of text that is wider than its view
+a line of text that is wider than its view
+a line of text that is wider than its view
+a line of text that is wider than its view
+a line of text that is wider than its view
+ [2m3-8 of 20[m [2m-[m up/down [2mscroll[m

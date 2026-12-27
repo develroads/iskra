@@ -1,0 +1,32 @@
+ [1mprocs[m  [2m40 processes, 8 running, CPU 690.2 %[m
+
+─[1m› Processes [m────────────────────────────────────────────────────────────────────────────────[1m [0;2m4/40[0;1m [m─
+     [2mPID[m      [2mNAME[m              ↓ CPU %                 [2mMEMORY[m      [2mUSER[m          [2mSTATE[m
+     [2m454[m      go                  140.9 [2m━━━━━━━╸[m       180 MiB      [2mana[m           • [2mrunning[m        [2m┃[m
+     [2m427[m      zest                117.0 [2m━━━━━━[m        96.0 MiB      [2mana[m           • [2mrunning[m        [2m┃[m
+     [2m408[m      node                 73.4 [2m━━━━[m           420 MiB      [2mana[m           • [2mrunning[m        [2m┃[m
+[7m ›   [1m326[22m      go                   66.5 ━━━╸           180 MiB      ana           • running        [2m┃[m
+     [2m498[m      zest                 47.3 [2m━━╸[m           96.0 MiB      [2mana[m           • [2mrunning[m        [2m┃[m
+     [2m309[m      zest                 42.3 [2m━━╸[m           96.0 MiB      [2mana[m           • [2mrunning[m
+     [2m504[m      node                 39.3 [2m━━[m             420 MiB      [2mana[m           • [2mrunning[m
+     [2m476[m      node                 37.3 [2m━━[m             420 MiB      [2mana[m           • [2mrunning[m
+     [2m327[m      zest                 25.5 [2m━╸[m            96.0 MiB      [2mana[m           [2m•[m [2msleeping[m
+     [2m441[m      zest                 21.2 [2m━[m             96.1 MiB      [2mana[m           [2m•[m [2msleeping[m
+     [2m367[m      postgres             16.6 [2m━[m              210 MiB      [2mpostgres[m      [2m•[m [2msleeping[m
+     [2m357[m      node                 12.8 [2m╸[m              420 MiB      [2mana[m           [2m•[m [2msleeping[m
+     [2m316[m      バックアップ          6.8 [2m╸[m             64.1 MiB      [2mroot[m          [2m•[m [2msleeping[m
+     [2m344[m      バックアップ          5.9 [2m╸[m             64.0 MiB      [2mroot[m          [2m•[m [2msleeping[m
+     [2m353[m      バックアップ          4.6 [2m╸[m             64.1 MiB      [2mroot[m          [2m•[m [2msleeping[m
+[2m── Details ───────────────────────────────────────┬── History ──────────── came and went · 5 lines ─[m
+ [1mgo[m  [2m326, ana, running[m                            [2m│[m [2m12:00:04 [mended    cron (393), after 1d02h
+ [2mCPU[m     66.5 %      [2m▇▁▃▄[m                         [2m│[m [2m12:00:04 [mstarted  nginx (491), by init (1)
+ [2mmemory[m  180 MiB     [2m▄▄▄▄[m                         [2m│[m [2m12:00:06 [mended    zest (471), after 2h28m
+ [2mparent[m  init (1)                                 [2m│[m [2m12:00:06 [mstarted  zest (498), by init (1)
+ [2mstarted[m Dec 22 21:56:31, 14h03m ago              [2m│[m [2m12:00:08 [mended    go (426), after 4d17h
+ [2mcommand[m go test ./... # demo 326                 [2m│[m
+                                                  [2m│[m
+                                                  [2m│[m
+                                                  [2m│[m
+                                                  [2m│[m [2m◆[m [2mfollowing[m
+[2m──────────────────────────────────────────────────┴─────────────────────────────────────────────────[m
+ ↑↓ [2mmove[m [2m·[m / [2mfilter[m [2m·[m s [2msort[m [2m·[m x [2mstop it[m [2m·[m tab [2mpane[m [2m·[m q [2mquit[m                                 ? [2mhelp[m

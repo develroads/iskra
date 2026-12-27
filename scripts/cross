@@ -1,0 +1,12 @@
+#!/bin/sh
+# cross: the root module built (with its tests compiled, not run) for the targets
+# iskra supports or must at least build for: macOS, Linux, Windows, with the hand-check programs.
+set -eu
+cd "$(dirname "$0")/.."
+demos=$(find . -path '*/testdata/*' -name main.go -not -path './tools/*' -exec dirname {} \; | sort)
+for t in linux/amd64 linux/arm64 linux/386 windows/amd64 windows/arm64 darwin/arm64 darwin/amd64; do
+  os=${t%/*}; arch=${t#*/}
+  echo "== $t"
+  CGO_ENABLED=0 GOOS=$os GOARCH=$arch go build ./... $demos
+  CGO_ENABLED=0 GOOS=$os GOARCH=$arch go vet ./... $demos
+done

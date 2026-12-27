@@ -1,0 +1,32 @@
+#!/bin/sh
+# fuzz: every Fuzz* target of every module, one after another, each for $ISKRA_FUZZTIME (30s; a release's
+# campaign is 10m) at -parallel 4 (the Mac's cap: the default takes every core). Long
+# runs go under caffeinate -i -s where there is one. A target's seed corpus alone runs in plain
+# `go test`; this is the campaign.
+#   scripts/fuzz                    every target
+#   scripts/fuzz FuzzRender      the targets whose name matches (a grep -E pattern)
+set -eu
+cd "$(dirname "$0")/.."
+time=${ISKRA_FUZZTIME:-30s}
+pattern=${1:-.}
+# Each new interesting input is minimised for at most this (Go's default, 60s, spent most of a short
+# campaign minimising: 0 execs/s for 27 of 30 s).
+minimize=${ISKRA_FUZZMINIMIZE:-}
+caff=
+if [ -z "${ISKRA_NO_CAFFEINATE:-}" ] && command -v caffeinate >/dev/null 2>&1; then
+  caff="caffeinate -i -s"
+fi
+n=0
+for mod in . tools; do
+  for pkg in $(go -C "$mod" list ./...); do
+    # listed first: a package whose tests do not build fails here, never passes with no target
+    list=$(go -C "$mod" test -list '^Fuzz' "$pkg")
+    for target in $(printf '%s\n' "$list" | grep '^Fuzz' | grep -E "$pattern" || true); do
+      echo "== $pkg $target ($time, -parallel 4)"
+      $caff go -C "$mod" test -run '^$' -fuzz "^$target\$" -fuzztime "$time" -fuzzminimizetime "${minimize:-1000x}" -parallel 4 "$pkg"
+      n=$((n + 1))
+    done
+  done
+done
+[ "$n" -gt 0 ] || { echo "fuzz: no target matches $pattern" >&2; exit 1; }
+echo "fuzz: $n targets, $time each"

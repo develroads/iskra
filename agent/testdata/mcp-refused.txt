@@ -1,0 +1,30 @@
+# read-only; what a hostile or broken client sends
+> {"jsonrpc":"2.0","id":1,"method":"tools/list"}
+< {"jsonrpc":"2.0","id":1,"error":{"code":-32602,"message":"_meta: no io.modelcontextprotocol/protocolVersion (2026-07-28), and no initialize before (2025-11-25)"}}
+> not json
+< {"jsonrpc":"2.0","error":{"code":-32700,"message":"not one JSON value"}}
+> [{"jsonrpc":"2.0","id":1,"method":"ping"}]
+< {"jsonrpc":"2.0","error":{"code":-32600,"message":"a request is an object (no batches)"}}
+> {"jsonrpc":"2.0","id":2,"id":3,"method":"tools/list","params":{"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{},"io.modelcontextprotocol/clientInfo":{"name":"ExampleClient","version":"1.0.0"}}}}
+< {"jsonrpc":"2.0","error":{"code":-32600,"message":"a key given twice, or written with an escape"}}
+> {"jsonrpc":"1.0","id":4,"method":"tools/list","params":{"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{},"io.modelcontextprotocol/clientInfo":{"name":"ExampleClient","version":"1.0.0"}}}}
+< {"jsonrpc":"2.0","id":4,"error":{"code":-32600,"message":"not JSON-RPC \"2.0\""}}
+> {"jsonrpc":"2.0","id":{"a":1},"method":"tools/list","params":{"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{},"io.modelcontextprotocol/clientInfo":{"name":"ExampleClient","version":"1.0.0"}}}}
+< {"jsonrpc":"2.0","error":{"code":-32600,"message":"an id is a string or an integer (at most 128 bytes)"}}
+> {"jsonrpc":"2.0","id":5,"method":"tools/call","params":{"name":"put","arguments":{"key":"k"},"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{},"io.modelcontextprotocol/clientInfo":{"name":"ExampleClient","version":"1.0.0"}}}}
+< {"jsonrpc":"2.0","id":5,"error":{"code":-32602,"message":"unknown tool (tools/list names them)"}}
+> {"jsonrpc":"2.0","id":6,"method":"tools/call","params":{"name":"down","arguments":{"app":"web"},"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{},"io.modelcontextprotocol/clientInfo":{"name":"ExampleClient","version":"1.0.0"}}}}
+< {"jsonrpc":"2.0","id":6,"error":{"code":-32602,"message":"unknown tool (tools/list names them)"}}
+> {"jsonrpc":"2.0","id":7,"method":"tools/call","params":{"name":"ls","arguments":{"dir":"d","dir":"e"},"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{},"io.modelcontextprotocol/clientInfo":{"name":"ExampleClient","version":"1.0.0"}}}}
+< {"jsonrpc":"2.0","id":7,"result":{"resultType":"complete","content":[{"type":"text","text":"arguments: a key given twice, or written with an escape"}],"isError":true,"_meta":{"io.modelcontextprotocol/serverInfo":{"name":"demo","version":"1.0"}}}}
+> {"jsonrpc":"2.0","id":8,"method":"tools/call","params":{"name":"ls","arguments":["d"],"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{},"io.modelcontextprotocol/clientInfo":{"name":"ExampleClient","version":"1.0.0"}}}}
+< {"jsonrpc":"2.0","id":8,"result":{"resultType":"complete","content":[{"type":"text","text":"arguments: an object"}],"isError":true,"_meta":{"io.modelcontextprotocol/serverInfo":{"name":"demo","version":"1.0"}}}}
+> {"jsonrpc":"2.0","id":9,"method":"tools/call","params":{"name":"l\u0073","arguments":{},"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{},"io.modelcontextprotocol/clientInfo":{"name":"ExampleClient","version":"1.0.0"}}}}
+< {"jsonrpc":"2.0","id":9,"error":{"code":-32602,"message":"unknown tool (tools/list names them)"}}
+> {"jsonrpc":"2.0","id":10,"method":"tools/call","params":{"name":"ls","arguments":{"dir":"--help"},"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{},"io.modelcontextprotocol/clientInfo":{"name":"ExampleClient","version":"1.0.0"}}}}
+< {"jsonrpc":"2.0","id":10,"result":{"resultType":"complete","content":[{"type":"text","text":"{\"cmd\":\"demo ls\",\"agent\":true}\n"}],"structuredContent":{"cmd":"demo ls","agent":true},"isError":false,"_meta":{"io.modelcontextprotocol/serverInfo":{"name":"demo","version":"1.0"}}}}
+> {"jsonrpc":"2.0","id":11,"method":"tools/call","params":"x"}
+< {"jsonrpc":"2.0","id":11,"error":{"code":-32602,"message":"params: an object, no key twice or escaped"}}
+> {"jsonrpc":"2.0","id":12,"result":{}}
+> {"jsonrpc":"2.0","id":13,"method":"tools/list","params":{"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientCapabilities":{},"io.modelcontextprotocol/clientInfo":{"name":"ExampleClient","version":"1.0.0"}}}} trailing
+< {"jsonrpc":"2.0","error":{"code":-32700,"message":"not one JSON value"}}

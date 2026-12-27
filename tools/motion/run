@@ -1,0 +1,22 @@
+#!/bin/sh
+# OLD=COMMIT run OUT: the programs without motion (built with the library as of COMMIT, one before package ui had any) and with it, recorded on a pseudo-terminal, and OUT/motion.html,
+# one local page that plays them side by side. It needs python3; nothing is downloaded. About two minutes: the programs run in real time.
+set -eu
+[ $# = 1 ] && [ -n "${OLD:-}" ] || { echo "usage: OLD=COMMIT tools/motion/run OUT" >&2; exit 2; }
+mkdir -p "$1"
+out=$(cd "$1" && pwd)
+here=$(cd "$(dirname "$0")" && pwd)
+root=$(cd "$here/../.." && pwd)
+work=$(mktemp -d)
+trap 'git -C "$root" worktree remove --force "$work/tree" 2>/dev/null || true; rm -rf "$work"' EXIT
+git -C "$root" worktree add -q --detach "$work/tree" "$OLD"
+build() { # tree, to
+  mkdir -p "$2"
+  (cd "$1" && go build -trimpath -ldflags='-s -w' -o "$2/procs" ./ui/testdata/procs)
+  # today's two, on the tree's library: it may have neither
+  (cd "$1" && go build -trimpath -ldflags='-s -w' -o "$2/zestnew" "$root/ui/testdata/zestnew/main.go")
+  (cd "$1" && go build -trimpath -ldflags='-s -w' -o "$2/scenes" "$root/ui/testdata/motion/main.go")
+}
+build "$work/tree" "$work/old"
+build "$root" "$out"
+python3 "$here/record.py" "$work/old" "$out" "$out/motion.html"

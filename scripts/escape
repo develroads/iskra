@@ -1,0 +1,33 @@
+#!/bin/sh
+# escape: the hot packages (scripts/hot.txt) built with -gcflags=-m=2; every "escapes to heap" and
+# "moved to heap" is held to the committed list scripts/escape.list. A new one
+# fails; one gone fails too, until the list is brought down (scripts/escape -update).
+# Read as linux, darwin and windows/arm64 together on every machine, so that the list is one and no file goes unseen.
+set -eu
+export LC_ALL=C # one order of the list on every machine
+cd "$(dirname "$0")/.."
+pkgs=$(go list $(grep -v '^#' scripts/hot.txt))
+got=$(mktemp)
+trap 'rm -f "$got"' EXIT
+# "count file: message", lines and columns dropped (an edit above moves them), sorted. A generic function of the standard library
+# is compiled into ours: its file is told from GOROOT, the same in every checkout.
+# The build's output first: a build that fails is a failure, not an empty list.
+log=$(mktemp)
+trap 'rm -f "$got" "$log"' EXIT
+# The build cache can replay a compile without its diagnostics, and the list would come back
+# short: a -D (the local import directory, unused under modules) unique to this run keys the
+# named packages' compiles anew; their dependencies stay cached.
+nonce="/nonexistent/iskra-$$-$(date +%s)"
+for t in linux/arm64 darwin/arm64 windows/arm64; do
+  GOOS=${t%/*} GOARCH=${t#*/} CGO_ENABLED=0 go build -gcflags="-m=2 -D=$nonce" $pkgs >>"$log" 2>&1 || { cat "$log" >&2; echo "escape: the build failed" >&2; exit 1; }
+done
+# A line every target printed is one.
+sort -u -o "$log" "$log"
+grep -E 'escapes to heap|moved to heap' "$log" | grep -v '^#' |
+  sort -u | sed -E -e 's/^([^:]+):[0-9]+:[0-9]+: /\1: /' -e 's,^(\.\./|/)[^:]*/src/,GOROOT/src/,' | sort | uniq -c | sed -E 's/^ +//' >"$got"
+if [ "${1:-}" = -update ]; then cp "$got" scripts/escape.list; echo "escape: $(wc -l <"$got" | tr -d ' ') lines written"; exit 0; fi
+if ! diff -u scripts/escape.list "$got"; then
+  echo "escape: the heap escapes changed (above); fix the code, or scripts/escape -update with a reason in the commit" >&2
+  exit 1
+fi
+echo "escape: $(wc -l <"$got" | tr -d ' ') known escapes, none new"

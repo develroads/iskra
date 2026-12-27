@@ -1,0 +1,1028 @@
+# The exported API of the module, one line an identifier: written by scripts/api -update, held by moon run check.
+# After v1.0.0 lines are added, not changed or removed, with one exception. The values of the Error constants are here
+# so that a change of one is deliberate, and are no promise to callers, who compare with the constants (the
+# documentation of each Error type says so): such a value may change, with a line in the changelog.
+pkg github.com/develroads/iskra, const BadArg iskra.Code = 12
+pkg github.com/develroads/iskra, const BadValue iskra.Code = 6
+pkg github.com/develroads/iskra, const ByPlace iskra.Grammar = 1
+pkg github.com/develroads/iskra, const CompDefault untyped int = 0
+pkg github.com/develroads/iskra, const CompError untyped int = 1
+pkg github.com/develroads/iskra, const CompNoFileComp untyped int = 4
+pkg github.com/develroads/iskra, const CompNoSpace untyped int = 2
+pkg github.com/develroads/iskra, const Destructive iskra.Effect = 3
+pkg github.com/develroads/iskra, const ExtraArg iskra.Code = 13
+pkg github.com/develroads/iskra, const GNU iskra.Grammar = 0
+pkg github.com/develroads/iskra, const Help iskra.Code = 1
+pkg github.com/develroads/iskra, const JSON iskra.Mode = 2
+pkg github.com/develroads/iskra, const MaxDepth untyped int = 6
+pkg github.com/develroads/iskra, const MaxFlags untyped int = 128
+pkg github.com/develroads/iskra, const MaxPos untyped int = 32
+pkg github.com/develroads/iskra, const MissingArg iskra.Code = 11
+pkg github.com/develroads/iskra, const MissingFlag iskra.Code = 10
+pkg github.com/develroads/iskra, const NoCommand iskra.Code = 2
+pkg github.com/develroads/iskra, const NoRole iskra.Role = 0
+pkg github.com/develroads/iskra, const NoValue iskra.Code = 5
+pkg github.com/develroads/iskra, const OK iskra.Code = 0
+pkg github.com/develroads/iskra, const Plain iskra.Mode = 0
+pkg github.com/develroads/iskra, const Read iskra.Effect = 1
+pkg github.com/develroads/iskra, const Refused iskra.Code = 7
+pkg github.com/develroads/iskra, const Repeated iskra.Code = 8
+pkg github.com/develroads/iskra, const Rich iskra.Mode = 1
+pkg github.com/develroads/iskra, const RoleJSON iskra.Role = 1
+pkg github.com/develroads/iskra, const RoleNoInput iskra.Role = 3
+pkg github.com/develroads/iskra, const RolePlain iskra.Role = 2
+pkg github.com/develroads/iskra, const RolePlan iskra.Role = 5
+pkg github.com/develroads/iskra, const RoleToken iskra.Role = 6
+pkg github.com/develroads/iskra, const RoleYes iskra.Role = 4
+pkg github.com/develroads/iskra, const TableVersion untyped int = 1
+pkg github.com/develroads/iskra, const TooMany iskra.Code = 9
+pkg github.com/develroads/iskra, const Undeclared iskra.Effect = 0
+pkg github.com/develroads/iskra, const UnknownCommand iskra.Code = 3
+pkg github.com/develroads/iskra, const UnknownFlag iskra.Code = 4
+pkg github.com/develroads/iskra, const Write iskra.Effect = 2
+pkg github.com/develroads/iskra, func Answer(c *iskra.Ctx) int
+pkg github.com/develroads/iskra, func AppendError(b []byte, c *iskra.Ctx) []byte
+pkg github.com/develroads/iskra, func AppendErrorJSON(b []byte, c *iskra.Ctx) []byte
+pkg github.com/develroads/iskra, func AppendFault(b []byte, c *iskra.Ctx, w iskra.Why) []byte
+pkg github.com/develroads/iskra, func AppendFindings(b []byte, c *iskra.Ctx, fs []iskra.Finding) []byte
+pkg github.com/develroads/iskra, func AppendHelp(b []byte, c *iskra.Ctx) []byte
+pkg github.com/develroads/iskra, func AppendHint(b []byte, c *iskra.Ctx) []byte
+pkg github.com/develroads/iskra, func AppendJSONString(b []byte, s string) []byte
+pkg github.com/develroads/iskra, func AppendMan(b []byte, root *iskra.Cmd, section string) []byte
+pkg github.com/develroads/iskra, func AppendMarkdown(b []byte, root *iskra.Cmd) []byte
+pkg github.com/develroads/iskra, func AppendSchema(b []byte, c *iskra.Ctx, skip func(*iskra.Flag) bool) []byte
+pkg github.com/develroads/iskra, func AppendStub(b []byte, shell string, prog string) []byte
+pkg github.com/develroads/iskra, func AppendTable(b []byte, root *iskra.Cmd) []byte
+pkg github.com/develroads/iskra, func AppendUsage(b []byte, c *iskra.Ctx) []byte
+pkg github.com/develroads/iskra, func Complete(b []byte, root *iskra.Cmd, words []string) []byte
+pkg github.com/develroads/iskra, func Lint(root *iskra.Cmd) []string
+pkg github.com/develroads/iskra, func Lookup(root *iskra.Cmd, words []string, c *iskra.Ctx) bool
+pkg github.com/develroads/iskra, func Main(root *iskra.Cmd, args []string, c *iskra.Ctx) int
+pkg github.com/develroads/iskra, func Near(word string, of []string) string
+pkg github.com/develroads/iskra, func NewObject(b []byte) iskra.Object
+pkg github.com/develroads/iskra, func Parse(root *iskra.Cmd, args []string, c *iskra.Ctx) iskra.Code
+pkg github.com/develroads/iskra, method (*Ctx) AppendLine(b []byte, drop func(*iskra.Flag) bool) []byte
+pkg github.com/develroads/iskra, method (*Ctx) AppendPath(b []byte) []byte
+pkg github.com/develroads/iskra, method (*Ctx) Args() []string
+pkg github.com/develroads/iskra, method (*Ctx) CanAsk() bool
+pkg github.com/develroads/iskra, method (*Ctx) Given(f *iskra.Flag) bool
+pkg github.com/develroads/iskra, method (*Ctx) Has(r iskra.Role) bool
+pkg github.com/develroads/iskra, method (*Ctx) Mode() iskra.Mode
+pkg github.com/develroads/iskra, method (*Ctx) NextFlag(k *iskra.Cursor) (*iskra.Flag, string, bool)
+pkg github.com/develroads/iskra, method (*Ctx) Value(r iskra.Role) string
+pkg github.com/develroads/iskra, method (*Ctx) WordAt() int
+pkg github.com/develroads/iskra, method (*Object) Array(k string) *iskra.Object
+pkg github.com/develroads/iskra, method (*Object) Bool(k string, v bool) *iskra.Object
+pkg github.com/develroads/iskra, method (*Object) End() *iskra.Object
+pkg github.com/develroads/iskra, method (*Object) Findings(k string, fs []iskra.Finding) *iskra.Object
+pkg github.com/develroads/iskra, method (*Object) Int(k string, v int64) *iskra.Object
+pkg github.com/develroads/iskra, method (*Object) Object(k string) *iskra.Object
+pkg github.com/develroads/iskra, method (*Object) Str(k string, v string) *iskra.Object
+pkg github.com/develroads/iskra, method (Code) Name() string
+pkg github.com/develroads/iskra, method (Effect) Name() string
+pkg github.com/develroads/iskra, method (Mode) String() string
+pkg github.com/develroads/iskra, method (Partial) Value(name string) string
+pkg github.com/develroads/iskra, method (Partial) Words() []string
+pkg github.com/develroads/iskra, method (Role) Name() string
+pkg github.com/develroads/iskra, package iskra
+pkg github.com/develroads/iskra, type Arg struct, field 1, Name string
+pkg github.com/develroads/iskra, type Arg struct, field 2, Help string
+pkg github.com/develroads/iskra, type Arg struct, field 3, Str *string
+pkg github.com/develroads/iskra, type Arg struct, field 4, List *[]string
+pkg github.com/develroads/iskra, type Arg struct, field 5, Optional bool
+pkg github.com/develroads/iskra, type Arg struct, field 6, Check func(string) bool
+pkg github.com/develroads/iskra, type Arg struct, field 7, Why string
+pkg github.com/develroads/iskra, type Arg struct, field 8, Enum []string
+pkg github.com/develroads/iskra, type Arg struct, field 9, Complete iskra.Completer
+pkg github.com/develroads/iskra, type Arg struct, not comparable
+pkg github.com/develroads/iskra, type Cmd struct, field 1, Name string
+pkg github.com/develroads/iskra, type Cmd struct, field 10, Output string
+pkg github.com/develroads/iskra, type Cmd struct, field 11, Events string
+pkg github.com/develroads/iskra, type Cmd struct, field 12, Faults []iskra.Fault
+pkg github.com/develroads/iskra, type Cmd struct, field 13, Flags []iskra.Flag
+pkg github.com/develroads/iskra, type Cmd struct, field 14, Args []iskra.Arg
+pkg github.com/develroads/iskra, type Cmd struct, field 15, Subs []*iskra.Cmd
+pkg github.com/develroads/iskra, type Cmd struct, field 16, Run func(*iskra.Ctx) int
+pkg github.com/develroads/iskra, type Cmd struct, field 17, Pick func(args []string) (sub int, word int)
+pkg github.com/develroads/iskra, type Cmd struct, field 18, OnError func(*iskra.Ctx) int
+pkg github.com/develroads/iskra, type Cmd struct, field 19, Exits []iskra.Exit
+pkg github.com/develroads/iskra, type Cmd struct, field 2, Help string
+pkg github.com/develroads/iskra, type Cmd struct, field 20, Examples []iskra.Example
+pkg github.com/develroads/iskra, type Cmd struct, field 3, Long string
+pkg github.com/develroads/iskra, type Cmd struct, field 4, Term string
+pkg github.com/develroads/iskra, type Cmd struct, field 5, Usage string
+pkg github.com/develroads/iskra, type Cmd struct, field 6, Grammar iskra.Grammar
+pkg github.com/develroads/iskra, type Cmd struct, field 7, Effect iskra.Effect
+pkg github.com/develroads/iskra, type Cmd struct, field 8, Hidden bool
+pkg github.com/develroads/iskra, type Cmd struct, field 9, NoTool bool
+pkg github.com/develroads/iskra, type Cmd struct, not comparable
+pkg github.com/develroads/iskra, type Code uint8
+pkg github.com/develroads/iskra, type Completer func(p iskra.Partial, b []byte, prefix string) ([]byte, int)
+pkg github.com/develroads/iskra, type Ctx struct, field 1, In io.Reader
+pkg github.com/develroads/iskra, type Ctx struct, field 10, Word string
+pkg github.com/develroads/iskra, type Ctx struct, field 11, Err iskra.Error
+pkg github.com/develroads/iskra, type Ctx struct, field 12, Env iskra.Mode
+pkg github.com/develroads/iskra, type Ctx struct, field 13, Color bool
+pkg github.com/develroads/iskra, type Ctx struct, field 14, InTTY bool
+pkg github.com/develroads/iskra, type Ctx struct, field 15, Agent bool
+pkg github.com/develroads/iskra, type Ctx struct, field 2, Out io.Writer
+pkg github.com/develroads/iskra, type Ctx struct, field 3, ErrOut io.Writer
+pkg github.com/develroads/iskra, type Ctx struct, field 4, Root *iskra.Cmd
+pkg github.com/develroads/iskra, type Ctx struct, field 5, Cmd *iskra.Cmd
+pkg github.com/develroads/iskra, type Ctx struct, field 6, Path [6]*iskra.Cmd
+pkg github.com/develroads/iskra, type Ctx struct, field 7, Depth int
+pkg github.com/develroads/iskra, type Ctx struct, field 8, Pos [32]string
+pkg github.com/develroads/iskra, type Ctx struct, field 9, NPos int
+pkg github.com/develroads/iskra, type Ctx struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra, type Cursor struct, with unexported fields
+pkg github.com/develroads/iskra, type Effect uint8
+pkg github.com/develroads/iskra, type Error struct
+pkg github.com/develroads/iskra, type Error struct, field 1, Code iskra.Code
+pkg github.com/develroads/iskra, type Error struct, field 2, At string
+pkg github.com/develroads/iskra, type Error struct, field 3, V string
+pkg github.com/develroads/iskra, type Error struct, field 4, Flag *iskra.Flag
+pkg github.com/develroads/iskra, type Error struct, field 5, Arg *iskra.Arg
+pkg github.com/develroads/iskra, type Error struct, field 6, Short bool
+pkg github.com/develroads/iskra, type Example struct
+pkg github.com/develroads/iskra, type Example struct, field 1, Line string
+pkg github.com/develroads/iskra, type Example struct, field 2, Help string
+pkg github.com/develroads/iskra, type Exit struct
+pkg github.com/develroads/iskra, type Exit struct, field 1, Code int
+pkg github.com/develroads/iskra, type Exit struct, field 2, Means string
+pkg github.com/develroads/iskra, type Fault struct
+pkg github.com/develroads/iskra, type Fault struct, field 1, Code string
+pkg github.com/develroads/iskra, type Fault struct, field 2, Means string
+pkg github.com/develroads/iskra, type Fault struct, field 3, Retryable bool
+pkg github.com/develroads/iskra, type Finding struct
+pkg github.com/develroads/iskra, type Finding struct, field 1, File string
+pkg github.com/develroads/iskra, type Finding struct, field 2, Line int
+pkg github.com/develroads/iskra, type Finding struct, field 3, What string
+pkg github.com/develroads/iskra, type Finding struct, field 4, Fix string
+pkg github.com/develroads/iskra, type Flag struct, field 1, Name string
+pkg github.com/develroads/iskra, type Flag struct, field 10, Refuse bool
+pkg github.com/develroads/iskra, type Flag struct, field 11, Once bool
+pkg github.com/develroads/iskra, type Flag struct, field 12, Need bool
+pkg github.com/develroads/iskra, type Flag struct, field 13, Inherit bool
+pkg github.com/develroads/iskra, type Flag struct, field 14, Hidden bool
+pkg github.com/develroads/iskra, type Flag struct, field 15, Secret bool
+pkg github.com/develroads/iskra, type Flag struct, field 16, NoTool bool
+pkg github.com/develroads/iskra, type Flag struct, field 17, Role iskra.Role
+pkg github.com/develroads/iskra, type Flag struct, field 18, Default string
+pkg github.com/develroads/iskra, type Flag struct, field 19, Enum []string
+pkg github.com/develroads/iskra, type Flag struct, field 2, Help string
+pkg github.com/develroads/iskra, type Flag struct, field 20, Min int64
+pkg github.com/develroads/iskra, type Flag struct, field 21, Max int64
+pkg github.com/develroads/iskra, type Flag struct, field 22, MaxLen int
+pkg github.com/develroads/iskra, type Flag struct, field 23, Check func(string) bool
+pkg github.com/develroads/iskra, type Flag struct, field 24, Why string
+pkg github.com/develroads/iskra, type Flag struct, field 25, Complete iskra.Completer
+pkg github.com/develroads/iskra, type Flag struct, field 3, Value string
+pkg github.com/develroads/iskra, type Flag struct, field 4, Bool *bool
+pkg github.com/develroads/iskra, type Flag struct, field 5, Str *string
+pkg github.com/develroads/iskra, type Flag struct, field 6, Int *int64
+pkg github.com/develroads/iskra, type Flag struct, field 7, List *[]string
+pkg github.com/develroads/iskra, type Flag struct, field 8, Short byte
+pkg github.com/develroads/iskra, type Flag struct, field 9, Switch bool
+pkg github.com/develroads/iskra, type Flag struct, not comparable
+pkg github.com/develroads/iskra, type Grammar uint8
+pkg github.com/develroads/iskra, type Mode uint8
+pkg github.com/develroads/iskra, type Object struct, field 1, B []byte
+pkg github.com/develroads/iskra, type Object struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra, type Partial struct, field 1, Cmd *iskra.Cmd
+pkg github.com/develroads/iskra, type Partial struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra, type Role uint8
+pkg github.com/develroads/iskra, type Why struct
+pkg github.com/develroads/iskra, type Why struct, field 1, Code string
+pkg github.com/develroads/iskra, type Why struct, field 2, Message string
+pkg github.com/develroads/iskra, type Why struct, field 3, Hint string
+pkg github.com/develroads/iskra, type Why struct, field 4, Fix string
+pkg github.com/develroads/iskra, var CompletionCmd iskra.Cmd
+pkg github.com/develroads/iskra, var Shells []string
+pkg github.com/develroads/iskra/agent, const Ask agent.Verdict = 1
+pkg github.com/develroads/iskra/agent, const DefaultLimit untyped int = 1048576
+pkg github.com/develroads/iskra/agent, const DefaultTimeout time.Duration = 600000000000
+pkg github.com/develroads/iskra/agent, const MaxMessage untyped int = 1048576
+pkg github.com/develroads/iskra/agent, const ProtocolLegacy untyped string = "2025-11-25"
+pkg github.com/develroads/iskra/agent, const ProtocolModern untyped string = "2026-07-28"
+pkg github.com/develroads/iskra/agent, const Refuse agent.Verdict = 2
+pkg github.com/develroads/iskra/agent, const Run agent.Verdict = 0
+pkg github.com/develroads/iskra/agent, const StreamVersion untyped int = 1
+pkg github.com/develroads/iskra/agent, const TokenLife untyped int = 600
+pkg github.com/develroads/iskra/agent, func AppendCanon(b []byte, c *iskra.Ctx) []byte
+pkg github.com/develroads/iskra/agent, func AppendToken(b []byte, key *[32]byte, expires int64, c *iskra.Ctx) []byte
+pkg github.com/develroads/iskra/agent, func AppendTools(b []byte, root *iskra.Cmd, write bool, prepares func(*iskra.Cmd) bool) []byte
+pkg github.com/develroads/iskra/agent, func AppendUsageSpec(b []byte, root *iskra.Cmd, version string) []byte
+pkg github.com/develroads/iskra/agent, func CheckToken(tok string, key *[32]byte, now int64, c *iskra.Ctx) string
+pkg github.com/develroads/iskra/agent, func Confirm(c *iskra.Ctx) (agent.Verdict, iskra.Why)
+pkg github.com/develroads/iskra/agent, func Detect(c *iskra.Ctx, app term.App, in *os.File, out *os.File, ask *os.File) term.Mode
+pkg github.com/develroads/iskra/agent, func Gate(c *iskra.Ctx, key *[32]byte, now int64) (agent.Verdict, iskra.Why)
+pkg github.com/develroads/iskra/agent, func Tool(c *iskra.Ctx, write bool, prepares func(*iskra.Cmd) bool) bool
+pkg github.com/develroads/iskra/agent, func ToolName(b []byte, c *iskra.Ctx) []byte
+pkg github.com/develroads/iskra/agent, method (*Pace) Due(now int64) bool
+pkg github.com/develroads/iskra/agent, method (*Server) Halt()
+pkg github.com/develroads/iskra/agent, method (*Server) Message(dst []byte, msg []byte) []byte
+pkg github.com/develroads/iskra/agent, method (*Server) Serve(in io.Reader, out io.Writer) error
+pkg github.com/develroads/iskra/agent, method (*Stream) Begin(typ string) *agent.Stream
+pkg github.com/develroads/iskra/agent, method (*Stream) Bool(k string, v bool) *agent.Stream
+pkg github.com/develroads/iskra/agent, method (*Stream) Bytes(k string, v []byte) *agent.Stream
+pkg github.com/develroads/iskra/agent, method (*Stream) End() error
+pkg github.com/develroads/iskra/agent, method (*Stream) Int(k string, v int64) *agent.Stream
+pkg github.com/develroads/iskra/agent, method (*Stream) Raw(k string, json []byte) *agent.Stream
+pkg github.com/develroads/iskra/agent, method (*Stream) Str(k string, v string) *agent.Stream
+pkg github.com/develroads/iskra/agent, method (*Stream) Version(program string, command string) error
+pkg github.com/develroads/iskra/agent, package agent
+pkg github.com/develroads/iskra/agent, type Pace struct, field 1, Every int64
+pkg github.com/develroads/iskra/agent, type Pace struct, with unexported fields
+pkg github.com/develroads/iskra/agent, type Server struct, field 1, Root *iskra.Cmd
+pkg github.com/develroads/iskra/agent, type Server struct, field 2, Write bool
+pkg github.com/develroads/iskra/agent, type Server struct, field 3, Prepares func(cmd *iskra.Cmd) bool
+pkg github.com/develroads/iskra/agent, type Server struct, field 4, Name string
+pkg github.com/develroads/iskra/agent, type Server struct, field 5, Version string
+pkg github.com/develroads/iskra/agent, type Server struct, field 6, Instructions string
+pkg github.com/develroads/iskra/agent, type Server struct, field 7, Call func(ctx context.Context, c *iskra.Ctx, line []string) int
+pkg github.com/develroads/iskra/agent, type Server struct, field 8, Limit int
+pkg github.com/develroads/iskra/agent, type Server struct, field 9, Timeout time.Duration
+pkg github.com/develroads/iskra/agent, type Server struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/agent, type Stream struct, field 1, W io.Writer
+pkg github.com/develroads/iskra/agent, type Stream struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/agent, type Verdict uint8
+pkg github.com/develroads/iskra/draw, const Black draw.Color = 33554432
+pkg github.com/develroads/iskra/draw, const Blue draw.Color = 33554436
+pkg github.com/develroads/iskra/draw, const Bold draw.Attr = 1
+pkg github.com/develroads/iskra/draw, const Cyan draw.Color = 33554438
+pkg github.com/develroads/iskra/draw, const Dim draw.Attr = 2
+pkg github.com/develroads/iskra/draw, const Gray draw.Color = 33554440
+pkg github.com/develroads/iskra/draw, const Green draw.Color = 33554434
+pkg github.com/develroads/iskra/draw, const Italic draw.Attr = 4
+pkg github.com/develroads/iskra/draw, const Magenta draw.Color = 33554437
+pkg github.com/develroads/iskra/draw, const MaxFullCols untyped int = 512
+pkg github.com/develroads/iskra/draw, const MaxFullRows untyped int = 128
+pkg github.com/develroads/iskra/draw, const MaxRegionCols untyped int = 512
+pkg github.com/develroads/iskra/draw, const MaxRegionRows untyped int = 48
+pkg github.com/develroads/iskra/draw, const Red draw.Color = 33554433
+pkg github.com/develroads/iskra/draw, const Reverse draw.Attr = 16
+pkg github.com/develroads/iskra/draw, const Strike draw.Attr = 32
+pkg github.com/develroads/iskra/draw, const Underline draw.Attr = 8
+pkg github.com/develroads/iskra/draw, const UnicodeVersion untyped string = "17.0.0"
+pkg github.com/develroads/iskra/draw, const White draw.Color = 33554439
+pkg github.com/develroads/iskra/draw, const Yellow draw.Color = 33554435
+pkg github.com/develroads/iskra/draw, func AppendSGR(dst []byte, from draw.Style, to draw.Style) []byte
+pkg github.com/develroads/iskra/draw, func AppendText(dst []byte, s string, w int) ([]byte, int)
+pkg github.com/develroads/iskra/draw, func Fit(s string, w int) (n int, used int)
+pkg github.com/develroads/iskra/draw, func Mix(a draw.Color, b draw.Color, k float64) draw.Color
+pkg github.com/develroads/iskra/draw, func NewFull(t *term.Term) *draw.Full
+pkg github.com/develroads/iskra/draw, func NewRegion(t *term.Term) *draw.Region
+pkg github.com/develroads/iskra/draw, func NewScreen(maxCols int, maxRows int) *draw.Screen
+pkg github.com/develroads/iskra/draw, func Next(s string) (n int, w int, uncertain bool)
+pkg github.com/develroads/iskra/draw, func Palette(n uint8) draw.Color
+pkg github.com/develroads/iskra/draw, func RGB(r uint8, g uint8, b uint8) draw.Color
+pkg github.com/develroads/iskra/draw, func SafeFit(s string, w int) (n int, used int)
+pkg github.com/develroads/iskra/draw, func SafeWidth(s string) int
+pkg github.com/develroads/iskra/draw, func Width(s string) int
+pkg github.com/develroads/iskra/draw, func WidthBytes(b []byte) int
+pkg github.com/develroads/iskra/draw, method (*Full) Abort()
+pkg github.com/develroads/iskra/draw, method (*Full) Begin() *draw.Screen
+pkg github.com/develroads/iskra/draw, method (*Full) End() int
+pkg github.com/develroads/iskra/draw, method (*Full) Repaint()
+pkg github.com/develroads/iskra/draw, method (*Full) Start()
+pkg github.com/develroads/iskra/draw, method (*Full) Stats() draw.Stats
+pkg github.com/develroads/iskra/draw, method (*Full) Stop()
+pkg github.com/develroads/iskra/draw, method (*Region) Abort()
+pkg github.com/develroads/iskra/draw, method (*Region) Begin(h int) *draw.Screen
+pkg github.com/develroads/iskra/draw, method (*Region) End() int
+pkg github.com/develroads/iskra/draw, method (*Region) Print(text []byte)
+pkg github.com/develroads/iskra/draw, method (*Region) Room() (cols int, rows int)
+pkg github.com/develroads/iskra/draw, method (*Region) Rows() int
+pkg github.com/develroads/iskra/draw, method (*Region) Start()
+pkg github.com/develroads/iskra/draw, method (*Region) Stop(keep bool)
+pkg github.com/develroads/iskra/draw, method (*Region) Width() int
+pkg github.com/develroads/iskra/draw, method (*Screen) AppendRender(dst []byte) []byte
+pkg github.com/develroads/iskra/draw, method (*Screen) AppendRow(dst []byte, y int) []byte
+pkg github.com/develroads/iskra/draw, method (*Screen) AppendStyled(dst []byte, y int) []byte
+pkg github.com/develroads/iskra/draw, method (*Screen) Blend(r layout.Rect, to draw.Style, own draw.Style, k float64, keep [3]draw.Color)
+pkg github.com/develroads/iskra/draw, method (*Screen) Caret(x int, y int)
+pkg github.com/develroads/iskra/draw, method (*Screen) Clear()
+pkg github.com/develroads/iskra/draw, method (*Screen) ClearRow(y int)
+pkg github.com/develroads/iskra/draw, method (*Screen) Clip(r layout.Rect) (was layout.Rect)
+pkg github.com/develroads/iskra/draw, method (*Screen) Cursor() (x int, y int, ok bool)
+pkg github.com/develroads/iskra/draw, method (*Screen) Enter(r layout.Rect) (was draw.Place)
+pkg github.com/develroads/iskra/draw, method (*Screen) Fill(x int, y int, n int, g string, st draw.Style) int
+pkg github.com/develroads/iskra/draw, method (*Screen) FillOver(r layout.Rect, g string, st draw.Style)
+pkg github.com/develroads/iskra/draw, method (*Screen) FillRect(r layout.Rect, g string, st draw.Style)
+pkg github.com/develroads/iskra/draw, method (*Screen) Invalidate()
+pkg github.com/develroads/iskra/draw, method (*Screen) Leave(was draw.Place)
+pkg github.com/develroads/iskra/draw, method (*Screen) Rect() layout.Rect
+pkg github.com/develroads/iskra/draw, method (*Screen) Render(t *term.Term) int
+pkg github.com/develroads/iskra/draw, method (*Screen) Resize(cols int, rows int)
+pkg github.com/develroads/iskra/draw, method (*Screen) Restyle(r layout.Rect, st draw.Style)
+pkg github.com/develroads/iskra/draw, method (*Screen) SetClip(r layout.Rect)
+pkg github.com/develroads/iskra/draw, method (*Screen) Size() (cols int, rows int)
+pkg github.com/develroads/iskra/draw, method (*Screen) Text(x int, y int, t string, st draw.Style) int
+pkg github.com/develroads/iskra/draw, method (*Screen) TextBytes(x int, y int, b []byte, st draw.Style) int
+pkg github.com/develroads/iskra/draw, method (*Screen) Under(st draw.Style)
+pkg github.com/develroads/iskra/draw, method (*Screen) Whole(r layout.Rect)
+pkg github.com/develroads/iskra/draw, method (Style) NoColor() draw.Style
+pkg github.com/develroads/iskra/draw, package draw
+pkg github.com/develroads/iskra/draw, type Attr uint8
+pkg github.com/develroads/iskra/draw, type Cell struct, with unexported fields
+pkg github.com/develroads/iskra/draw, type Color uint32
+pkg github.com/develroads/iskra/draw, type Full struct, with unexported fields
+pkg github.com/develroads/iskra/draw, type Place struct, with unexported fields
+pkg github.com/develroads/iskra/draw, type Region struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/draw, type Screen struct, field 1, Sync bool
+pkg github.com/develroads/iskra/draw, type Screen struct, field 2, Color bool
+pkg github.com/develroads/iskra/draw, type Screen struct, field 3, Rows bool
+pkg github.com/develroads/iskra/draw, type Screen struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/draw, type Stats struct, field 1, Frames int
+pkg github.com/develroads/iskra/draw, type Stats struct, field 2, Idle int
+pkg github.com/develroads/iskra/draw, type Stats struct, field 3, Bytes int
+pkg github.com/develroads/iskra/draw, type Stats struct, with unexported fields
+pkg github.com/develroads/iskra/draw, type Style struct
+pkg github.com/develroads/iskra/draw, type Style struct, field 1, Fg draw.Color
+pkg github.com/develroads/iskra/draw, type Style struct, field 2, Bg draw.Color
+pkg github.com/develroads/iskra/draw, type Style struct, field 3, Attr draw.Attr
+pkg github.com/develroads/iskra/layout, const Between layout.Place = 3
+pkg github.com/develroads/iskra/layout, const Center layout.Place = 1
+pkg github.com/develroads/iskra/layout, const End layout.Place = 2
+pkg github.com/develroads/iskra/layout, const Start layout.Place = 0
+pkg github.com/develroads/iskra/layout, func Cells(n int) layout.Track
+pkg github.com/develroads/iskra/layout, func Column(dst []layout.Rect, r layout.Rect, gap int, tracks []layout.Track) []layout.Rect
+pkg github.com/develroads/iskra/layout, func Fr(n int) layout.Track
+pkg github.com/develroads/iskra/layout, func Row(dst []layout.Rect, r layout.Rect, gap int, tracks []layout.Track) []layout.Rect
+pkg github.com/develroads/iskra/layout, method (*Grid) Cell(c int, r int, cs int, rs int) layout.Rect
+pkg github.com/develroads/iskra/layout, method (*Grid) Solve(r layout.Rect, cols []layout.Track, rows []layout.Track)
+pkg github.com/develroads/iskra/layout, method (Flex) Column(dst []layout.Rect, r layout.Rect, tracks []layout.Track) []layout.Rect
+pkg github.com/develroads/iskra/layout, method (Flex) Row(dst []layout.Rect, r layout.Rect, tracks []layout.Track) []layout.Rect
+pkg github.com/develroads/iskra/layout, method (Rect) Center(w int, h int) layout.Rect
+pkg github.com/develroads/iskra/layout, method (Rect) Contains(x int, y int) bool
+pkg github.com/develroads/iskra/layout, method (Rect) Empty() bool
+pkg github.com/develroads/iskra/layout, method (Rect) Inset(x int, y int) layout.Rect
+pkg github.com/develroads/iskra/layout, method (Rect) Intersect(o layout.Rect) layout.Rect
+pkg github.com/develroads/iskra/layout, package layout
+pkg github.com/develroads/iskra/layout, type Flex struct
+pkg github.com/develroads/iskra/layout, type Flex struct, field 1, Gap int
+pkg github.com/develroads/iskra/layout, type Flex struct, field 2, Justify layout.Place
+pkg github.com/develroads/iskra/layout, type Flex struct, field 3, Align layout.Place
+pkg github.com/develroads/iskra/layout, type Grid struct, field 1, GapX int
+pkg github.com/develroads/iskra/layout, type Grid struct, field 2, GapY int
+pkg github.com/develroads/iskra/layout, type Grid struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/layout, type Place uint8
+pkg github.com/develroads/iskra/layout, type Rect struct
+pkg github.com/develroads/iskra/layout, type Rect struct, field 1, X int
+pkg github.com/develroads/iskra/layout, type Rect struct, field 2, Y int
+pkg github.com/develroads/iskra/layout, type Rect struct, field 3, W int
+pkg github.com/develroads/iskra/layout, type Rect struct, field 4, H int
+pkg github.com/develroads/iskra/layout, type Track struct
+pkg github.com/develroads/iskra/layout, type Track struct, field 1, Basis int
+pkg github.com/develroads/iskra/layout, type Track struct, field 2, Min int
+pkg github.com/develroads/iskra/layout, type Track struct, field 3, Max int
+pkg github.com/develroads/iskra/layout, type Track struct, field 4, Grow int
+pkg github.com/develroads/iskra/layout, type Track struct, field 5, Cross int
+pkg github.com/develroads/iskra/term, const ASCII term.Keep = 8
+pkg github.com/develroads/iskra/term, const AltScreen term.Features = 32
+pkg github.com/develroads/iskra/term, const ErrCancelled term.Error = "cancelled: the input ended"
+pkg github.com/develroads/iskra/term, const ErrEnded term.Error = "the program is ending: the terminal was put back"
+pkg github.com/develroads/iskra/term, const ErrNoAnswer term.Error = "no answer it could take"
+pkg github.com/develroads/iskra/term, const ErrNotTerminal term.Error = "not a terminal"
+pkg github.com/develroads/iskra/term, const ErrTooLong term.Error = "the line is too long"
+pkg github.com/develroads/iskra/term, const Focus term.Features = 2
+pkg github.com/develroads/iskra/term, const HideCursor term.Features = 16
+pkg github.com/develroads/iskra/term, const KeyBackspace term.Key = 1114115
+pkg github.com/develroads/iskra/term, const KeyDelete term.Key = 1114117
+pkg github.com/develroads/iskra/term, const KeyDown term.Key = 1114121
+pkg github.com/develroads/iskra/term, const KeyEnd term.Key = 1114125
+pkg github.com/develroads/iskra/term, const KeyEnter term.Key = 1114113
+pkg github.com/develroads/iskra/term, const KeyEscape term.Key = 1114112
+pkg github.com/develroads/iskra/term, const KeyF1 term.Key = 1114126
+pkg github.com/develroads/iskra/term, const KeyF10 term.Key = 1114135
+pkg github.com/develroads/iskra/term, const KeyF11 term.Key = 1114136
+pkg github.com/develroads/iskra/term, const KeyF12 term.Key = 1114137
+pkg github.com/develroads/iskra/term, const KeyF13 term.Key = 1114156
+pkg github.com/develroads/iskra/term, const KeyF2 term.Key = 1114127
+pkg github.com/develroads/iskra/term, const KeyF3 term.Key = 1114128
+pkg github.com/develroads/iskra/term, const KeyF4 term.Key = 1114129
+pkg github.com/develroads/iskra/term, const KeyF5 term.Key = 1114130
+pkg github.com/develroads/iskra/term, const KeyF6 term.Key = 1114131
+pkg github.com/develroads/iskra/term, const KeyF7 term.Key = 1114132
+pkg github.com/develroads/iskra/term, const KeyF8 term.Key = 1114133
+pkg github.com/develroads/iskra/term, const KeyF9 term.Key = 1114134
+pkg github.com/develroads/iskra/term, const KeyHome term.Key = 1114124
+pkg github.com/develroads/iskra/term, const KeyInsert term.Key = 1114116
+pkg github.com/develroads/iskra/term, const KeyKP0 term.Key = 1114179
+pkg github.com/develroads/iskra/term, const KeyKPAdd term.Key = 1114193
+pkg github.com/develroads/iskra/term, const KeyKPDecimal term.Key = 1114189
+pkg github.com/develroads/iskra/term, const KeyKPDivide term.Key = 1114190
+pkg github.com/develroads/iskra/term, const KeyKPEnter term.Key = 1114194
+pkg github.com/develroads/iskra/term, const KeyKPEqual term.Key = 1114195
+pkg github.com/develroads/iskra/term, const KeyKPMultiply term.Key = 1114191
+pkg github.com/develroads/iskra/term, const KeyKPSubtract term.Key = 1114192
+pkg github.com/develroads/iskra/term, const KeyLeft term.Key = 1114118
+pkg github.com/develroads/iskra/term, const KeyPageDown term.Key = 1114123
+pkg github.com/develroads/iskra/term, const KeyPageUp term.Key = 1114122
+pkg github.com/develroads/iskra/term, const KeyRight term.Key = 1114119
+pkg github.com/develroads/iskra/term, const KeyTab term.Key = 1114114
+pkg github.com/develroads/iskra/term, const KeyUp term.Key = 1114120
+pkg github.com/develroads/iskra/term, const KindBlur term.Kind = 7
+pkg github.com/develroads/iskra/term, const KindCap term.Kind = 12
+pkg github.com/develroads/iskra/term, const KindColor term.Kind = 13
+pkg github.com/develroads/iskra/term, const KindCursor term.Kind = 14
+pkg github.com/develroads/iskra/term, const KindDA1 term.Kind = 9
+pkg github.com/develroads/iskra/term, const KindFocus term.Kind = 6
+pkg github.com/develroads/iskra/term, const KindKey term.Kind = 1
+pkg github.com/develroads/iskra/term, const KindKittyFlags term.Kind = 11
+pkg github.com/develroads/iskra/term, const KindMode term.Kind = 10
+pkg github.com/develroads/iskra/term, const KindMouse term.Kind = 5
+pkg github.com/develroads/iskra/term, const KindNone term.Kind = 0
+pkg github.com/develroads/iskra/term, const KindPaste term.Kind = 3
+pkg github.com/develroads/iskra/term, const KindPasteEnd term.Kind = 4
+pkg github.com/develroads/iskra/term, const KindPasteStart term.Kind = 2
+pkg github.com/develroads/iskra/term, const KindResize term.Kind = 8
+pkg github.com/develroads/iskra/term, const KindUnknown term.Kind = 15
+pkg github.com/develroads/iskra/term, const Kitty term.Features = 8
+pkg github.com/develroads/iskra/term, const ModAlt term.Mod = 2
+pkg github.com/develroads/iskra/term, const ModCapsLock term.Mod = 64
+pkg github.com/develroads/iskra/term, const ModCtrl term.Mod = 4
+pkg github.com/develroads/iskra/term, const ModHyper term.Mod = 16
+pkg github.com/develroads/iskra/term, const ModMeta term.Mod = 32
+pkg github.com/develroads/iskra/term, const ModNumLock term.Mod = 128
+pkg github.com/develroads/iskra/term, const ModPrivate term.Mod = 32768
+pkg github.com/develroads/iskra/term, const ModShift term.Mod = 1
+pkg github.com/develroads/iskra/term, const ModSuper term.Mod = 8
+pkg github.com/develroads/iskra/term, const Motion term.Type = 3
+pkg github.com/develroads/iskra/term, const Mouse term.Features = 4
+pkg github.com/develroads/iskra/term, const Newline term.Keep = 2
+pkg github.com/develroads/iskra/term, const NoWrap term.Features = 64
+pkg github.com/develroads/iskra/term, const Paste term.Features = 1
+pkg github.com/develroads/iskra/term, const Plain term.Rung = 0
+pkg github.com/develroads/iskra/term, const Press term.Type = 0
+pkg github.com/develroads/iskra/term, const ProbeLimit time.Duration = 100000000
+pkg github.com/develroads/iskra/term, const Release term.Type = 2
+pkg github.com/develroads/iskra/term, const Repeat term.Type = 1
+pkg github.com/develroads/iskra/term, const Rich term.Rung = 1
+pkg github.com/develroads/iskra/term, const Strip term.Keep = 4
+pkg github.com/develroads/iskra/term, const Supported untyped bool = true
+pkg github.com/develroads/iskra/term, const Tab term.Keep = 1
+pkg github.com/develroads/iskra/term, func AppendSafe(b []byte, s []byte, k term.Keep) []byte
+pkg github.com/develroads/iskra/term, func AppendSafeString(b []byte, s string, k term.Keep) []byte
+pkg github.com/develroads/iskra/term, func CanWait() bool
+pkg github.com/develroads/iskra/term, func Detect(a term.App, plain bool, in *os.File, out *os.File) term.Mode
+pkg github.com/develroads/iskra/term, func IsTerminal(f *os.File) bool
+pkg github.com/develroads/iskra/term, func NewWaker() (*term.Waker, error)
+pkg github.com/develroads/iskra/term, func Open(in *os.File, out *os.File, m term.Mode) *term.Term
+pkg github.com/develroads/iskra/term, func Std(a term.App, plain bool) *term.Term
+pkg github.com/develroads/iskra/term, method (*Decoder) Decode(b []byte, final bool) (ev term.Event, n int)
+pkg github.com/develroads/iskra/term, method (*Decoder) Reset()
+pkg github.com/develroads/iskra/term, method (*NoInputError) Error() string
+pkg github.com/develroads/iskra/term, method (*Term) Caps() term.Caps
+pkg github.com/develroads/iskra/term, method (*Term) Confirm(q string, def bool, flag string) (bool, error)
+pkg github.com/develroads/iskra/term, method (*Term) Cooked() error
+pkg github.com/develroads/iskra/term, method (*Term) Disable(m term.Features)
+pkg github.com/develroads/iskra/term, method (*Term) Enable(m term.Features) term.Features
+pkg github.com/develroads/iskra/term, method (*Term) Exit(code int)
+pkg github.com/develroads/iskra/term, method (*Term) Late(ev term.Event) bool
+pkg github.com/develroads/iskra/term, method (*Term) Line(q string, buf []byte, flag string) (int, error)
+pkg github.com/develroads/iskra/term, method (*Term) NoEcho() error
+pkg github.com/develroads/iskra/term, method (*Term) Probe() term.Caps
+pkg github.com/develroads/iskra/term, method (*Term) Raw() error
+pkg github.com/develroads/iskra/term, method (*Term) Read(b []byte) (int, error)
+pkg github.com/develroads/iskra/term, method (*Term) Restore() error
+pkg github.com/develroads/iskra/term, method (*Term) Resumes() int
+pkg github.com/develroads/iskra/term, method (*Term) Secret(q string, buf []byte, flag string) (int, error)
+pkg github.com/develroads/iskra/term, method (*Term) Select(q string, items []string, def int, flag string) (int, error)
+pkg github.com/develroads/iskra/term, method (*Term) Size() (cols int, rows int, err error)
+pkg github.com/develroads/iskra/term, method (*Term) Suspend()
+pkg github.com/develroads/iskra/term, method (*Term) Unread(b []byte)
+pkg github.com/develroads/iskra/term, method (*Term) Wait(w *term.Waker, d time.Duration) (input bool, woken bool, err error)
+pkg github.com/develroads/iskra/term, method (*Term) Write(b []byte) (int, error)
+pkg github.com/develroads/iskra/term, method (*Term) WriteIn(b []byte, resumes int, rows int, wide int) bool
+pkg github.com/develroads/iskra/term, method (*Waker) Close()
+pkg github.com/develroads/iskra/term, method (*Waker) Wake()
+pkg github.com/develroads/iskra/term, method (Error) Error() string
+pkg github.com/develroads/iskra/term, package term
+pkg github.com/develroads/iskra/term, type App struct
+pkg github.com/develroads/iskra/term, type App struct, field 1, Plain string
+pkg github.com/develroads/iskra/term, type App struct, field 2, Term string
+pkg github.com/develroads/iskra/term, type Caps struct
+pkg github.com/develroads/iskra/term, type Caps struct, field 1, Answered bool
+pkg github.com/develroads/iskra/term, type Caps struct, field 10, Dark bool
+pkg github.com/develroads/iskra/term, type Caps struct, field 11, Took time.Duration
+pkg github.com/develroads/iskra/term, type Caps struct, field 2, Sync bool
+pkg github.com/develroads/iskra/term, type Caps struct, field 3, Clusters bool
+pkg github.com/develroads/iskra/term, type Caps struct, field 4, Resize bool
+pkg github.com/develroads/iskra/term, type Caps struct, field 5, Kitty bool
+pkg github.com/develroads/iskra/term, type Caps struct, field 6, KittyFlags int
+pkg github.com/develroads/iskra/term, type Caps struct, field 7, TrueColor bool
+pkg github.com/develroads/iskra/term, type Caps struct, field 8, Background [3]uint16
+pkg github.com/develroads/iskra/term, type Caps struct, field 9, HasBackground bool
+pkg github.com/develroads/iskra/term, type Decoder struct, with unexported fields
+pkg github.com/develroads/iskra/term, type Error string
+pkg github.com/develroads/iskra/term, type Event struct, field 1, Kind term.Kind
+pkg github.com/develroads/iskra/term, type Event struct, field 10, Data []byte
+pkg github.com/develroads/iskra/term, type Event struct, field 2, Type term.Type
+pkg github.com/develroads/iskra/term, type Event struct, field 3, Mod term.Mod
+pkg github.com/develroads/iskra/term, type Event struct, field 4, Button uint8
+pkg github.com/develroads/iskra/term, type Event struct, field 5, Key term.Key
+pkg github.com/develroads/iskra/term, type Event struct, field 6, Shifted rune
+pkg github.com/develroads/iskra/term, type Event struct, field 7, Base rune
+pkg github.com/develroads/iskra/term, type Event struct, field 8, X int
+pkg github.com/develroads/iskra/term, type Event struct, field 9, Y int
+pkg github.com/develroads/iskra/term, type Event struct, not comparable
+pkg github.com/develroads/iskra/term, type Features uint8
+pkg github.com/develroads/iskra/term, type Keep uint8
+pkg github.com/develroads/iskra/term, type Key uint32
+pkg github.com/develroads/iskra/term, type Kind uint8
+pkg github.com/develroads/iskra/term, type Mod uint16
+pkg github.com/develroads/iskra/term, type Mode struct
+pkg github.com/develroads/iskra/term, type Mode struct, field 1, Rung term.Rung
+pkg github.com/develroads/iskra/term, type Mode struct, field 2, Color bool
+pkg github.com/develroads/iskra/term, type Mode struct, field 3, Terminal bool
+pkg github.com/develroads/iskra/term, type Mode struct, field 4, Input bool
+pkg github.com/develroads/iskra/term, type Mode struct, field 5, NoInput bool
+pkg github.com/develroads/iskra/term, type Mode struct, field 6, Still bool
+pkg github.com/develroads/iskra/term, type Mode struct, field 7, Basic bool
+pkg github.com/develroads/iskra/term, type Mode struct, field 8, Rows bool
+pkg github.com/develroads/iskra/term, type Mode struct, field 9, Why string
+pkg github.com/develroads/iskra/term, type NoInputError struct
+pkg github.com/develroads/iskra/term, type NoInputError struct, field 1, Question string
+pkg github.com/develroads/iskra/term, type NoInputError struct, field 2, Flag string
+pkg github.com/develroads/iskra/term, type NoInputError struct, field 3, NoInput bool
+pkg github.com/develroads/iskra/term, type Rung uint8
+pkg github.com/develroads/iskra/term, type Term struct, field 1, In *os.File
+pkg github.com/develroads/iskra/term, type Term struct, field 2, Out *os.File
+pkg github.com/develroads/iskra/term, type Term struct, field 3, Mode term.Mode
+pkg github.com/develroads/iskra/term, type Term struct, field 4, OnSignal func(code int)
+pkg github.com/develroads/iskra/term, type Term struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/term, type Type uint8
+pkg github.com/develroads/iskra/term, type Waker struct, with unexported fields
+pkg github.com/develroads/iskra/testkit, func Full(w ui.Widget, cols int, rows int) *testkit.Stage
+pkg github.com/develroads/iskra/testkit, func InPlace(w ui.Widget, cols int, rows int) *testkit.Stage
+pkg github.com/develroads/iskra/testkit, method (*Stage) Caret() (x int, y int, ok bool)
+pkg github.com/develroads/iskra/testkit, method (*Stage) Click(x int, y int) ui.Result
+pkg github.com/develroads/iskra/testkit, method (*Stage) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/testkit, method (*Stage) Frames() func()
+pkg github.com/develroads/iskra/testkit, method (*Stage) Golden(t testkit.T, path string)
+pkg github.com/develroads/iskra/testkit, method (*Stage) Key(k term.Key, mod ...term.Mod) ui.Result
+pkg github.com/develroads/iskra/testkit, method (*Stage) Next() (int64, bool)
+pkg github.com/develroads/iskra/testkit, method (*Stage) Paste(pieces ...string) ui.Result
+pkg github.com/develroads/iskra/testkit, method (*Stage) Styled() string
+pkg github.com/develroads/iskra/testkit, method (*Stage) Text() string
+pkg github.com/develroads/iskra/testkit, method (*Stage) Type(t string) ui.Result
+pkg github.com/develroads/iskra/testkit, package testkit
+pkg github.com/develroads/iskra/testkit, type Stage struct, field 1, W ui.Widget
+pkg github.com/develroads/iskra/testkit, type Stage struct, field 2, Look ui.Look
+pkg github.com/develroads/iskra/testkit, type Stage struct, field 3, Color bool
+pkg github.com/develroads/iskra/testkit, type Stage struct, field 4, Cols int
+pkg github.com/develroads/iskra/testkit, type Stage struct, field 5, Rows int
+pkg github.com/develroads/iskra/testkit, type Stage struct, field 6, Now int64
+pkg github.com/develroads/iskra/testkit, type Stage struct, field 7, Result ui.Result
+pkg github.com/develroads/iskra/testkit, type Stage struct, with unexported fields
+pkg github.com/develroads/iskra/testkit, type T interface{Errorf(string, ...any); Fatal(...any); Helper()}
+pkg github.com/develroads/iskra/ui, const Bytes ui.Unit = 0
+pkg github.com/develroads/iskra/ui, const Count ui.Unit = 1
+pkg github.com/develroads/iskra/ui, const Done ui.State = 1
+pkg github.com/develroads/iskra/ui, const ErrGivenUp term.Error = "cancelled"
+pkg github.com/develroads/iskra/ui, const ErrInterrupted term.Error = "interrupted"
+pkg github.com/develroads/iskra/ui, const ErrNoReturn term.Error = "the work did not return"
+pkg github.com/develroads/iskra/ui, const ErrShown term.Error = "a widget is shown already"
+pkg github.com/develroads/iskra/ui, const Failed ui.State = 2
+pkg github.com/develroads/iskra/ui, const Finished ui.Result = 2
+pkg github.com/develroads/iskra/ui, const GaveUp ui.Result = 3
+pkg github.com/develroads/iskra/ui, const Ignored ui.Result = 0
+pkg github.com/develroads/iskra/ui, const LogLineRoom untyped int = 16640
+pkg github.com/develroads/iskra/ui, const Quick time.Duration = 80000000
+pkg github.com/develroads/iskra/ui, const Quit ui.Result = 4
+pkg github.com/develroads/iskra/ui, const Running ui.State = 0
+pkg github.com/develroads/iskra/ui, const Slow time.Duration = 240000000
+pkg github.com/develroads/iskra/ui, const Soft time.Duration = 160000000
+pkg github.com/develroads/iskra/ui, const TextMax untyped int = 1024
+pkg github.com/develroads/iskra/ui, const Used ui.Result = 1
+pkg github.com/develroads/iskra/ui, const Waiting ui.State = 3
+pkg github.com/develroads/iskra/ui, func AppendBytes(b []byte, n int64) []byte
+pkg github.com/develroads/iskra/ui, func AppendCount(b []byte, n int64) []byte
+pkg github.com/develroads/iskra/ui, func AppendDuration(b []byte, ns int64) []byte
+pkg github.com/develroads/iskra/ui, func Ask(t *term.Term, p ui.Prompt) error
+pkg github.com/develroads/iskra/ui, func AskRows(w ui.Widget, cols int, rows int) int
+pkg github.com/develroads/iskra/ui, func CanAsk(t *term.Term) bool
+pkg github.com/develroads/iskra/ui, func CanFull(t *term.Term) bool
+pkg github.com/develroads/iskra/ui, func DrawHints(s *draw.Screen, k *ui.Look, x int, y int, w int, hints []ui.Hint) int
+pkg github.com/develroads/iskra/ui, func LookFor(t *term.Term) ui.Look
+pkg github.com/develroads/iskra/ui, func Match(b []ui.Binding, ev term.Event) (act int, ok bool)
+pkg github.com/develroads/iskra/ui, func NewFrame(s *draw.Screen, look *ui.Look, now int64) ui.Frame
+pkg github.com/develroads/iskra/ui, func NewGroup(w ...ui.Widget) *ui.Group
+pkg github.com/develroads/iskra/ui, func NewInline(t *term.Term) *ui.Inline
+pkg github.com/develroads/iskra/ui, func NewLogView(lines int, bytes int) *ui.LogView
+pkg github.com/develroads/iskra/ui, func NewMulti() *ui.Multi
+pkg github.com/develroads/iskra/ui, func NewSplit(p ui.Pane) *ui.Split
+pkg github.com/develroads/iskra/ui, func Now() int64
+pkg github.com/develroads/iskra/ui, func Run(t *term.Term, w ui.Widget) *ui.Full
+pkg github.com/develroads/iskra/ui, func Start(t *term.Term, m *ui.Multi) *ui.Live
+pkg github.com/develroads/iskra/ui, method (*Bound) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*Bound) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*Bound) Height(width int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*Bound) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*Bound) Line(t *term.Term) error
+pkg github.com/develroads/iskra/ui, method (*Bound) Open() (done bool, err error)
+pkg github.com/develroads/iskra/ui, method (*Bound) Said() (question string, answer string)
+pkg github.com/develroads/iskra/ui, method (*Bound) Undo()
+pkg github.com/develroads/iskra/ui, method (*Bound) Wipe()
+pkg github.com/develroads/iskra/ui, method (*Confirm) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*Confirm) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*Confirm) Height(width int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*Confirm) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*Confirm) Line(t *term.Term) error
+pkg github.com/develroads/iskra/ui, method (*Confirm) Open() (done bool, err error)
+pkg github.com/develroads/iskra/ui, method (*Confirm) Said() (question string, answer string)
+pkg github.com/develroads/iskra/ui, method (*Confirm) Undo()
+pkg github.com/develroads/iskra/ui, method (*Confirm) Wipe()
+pkg github.com/develroads/iskra/ui, method (*Confirm) Yes() bool
+pkg github.com/develroads/iskra/ui, method (*Dash) Add(cols []ui.Col, gap bool) *ui.Table
+pkg github.com/develroads/iskra/ui, method (*Dash) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*Dash) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*Dash) Height(int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*Dash) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*Dash) Reset()
+pkg github.com/develroads/iskra/ui, method (*Dialog) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*Dialog) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*Dialog) Height(width int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*Dialog) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*Ease) End()
+pkg github.com/develroads/iskra/ui, method (*Ease) Set(v float64)
+pkg github.com/develroads/iskra/ui, method (*Ease) Value(now int64) float64
+pkg github.com/develroads/iskra/ui, method (*Flow) Answered(p ui.Prompt) bool
+pkg github.com/develroads/iskra/ui, method (*Flow) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*Flow) Err() error
+pkg github.com/develroads/iskra/ui, method (*Flow) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*Flow) Height(width int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*Flow) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*Flow) Line(t *term.Term) error
+pkg github.com/develroads/iskra/ui, method (*Flow) Open() (done bool, err error)
+pkg github.com/develroads/iskra/ui, method (*Frame) Again(at int64)
+pkg github.com/develroads/iskra/ui, method (*Frame) Caret(x int, y int)
+pkg github.com/develroads/iskra/ui, method (*Frame) Clock(next *int64)
+pkg github.com/develroads/iskra/ui, method (*Frame) Draw(w ui.Widget, r layout.Rect, focus bool)
+pkg github.com/develroads/iskra/ui, method (*Frame) Ease(e *ui.Ease, to float64, d time.Duration) float64
+pkg github.com/develroads/iskra/ui, method (*Frame) Hints(x int, y int, b []ui.Binding) int
+pkg github.com/develroads/iskra/ui, method (*Frame) Text(x int, y int, room int, t string, st draw.Style) int
+pkg github.com/develroads/iskra/ui, method (*Frame) Tint(r layout.Rect, st draw.Style, k float64)
+pkg github.com/develroads/iskra/ui, method (*Full) Do(f func())
+pkg github.com/develroads/iskra/ui, method (*Full) Guard()
+pkg github.com/develroads/iskra/ui, method (*Full) Kick()
+pkg github.com/develroads/iskra/ui, method (*Full) Quit() <-chan int
+pkg github.com/develroads/iskra/ui, method (*Full) Stats() draw.Stats
+pkg github.com/develroads/iskra/ui, method (*Full) Stop()
+pkg github.com/develroads/iskra/ui, method (*Group) Draw(f *ui.Frame, i int, r layout.Rect)
+pkg github.com/develroads/iskra/ui, method (*Group) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*Group) Focus() int
+pkg github.com/develroads/iskra/ui, method (*Group) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*Group) SetFocus(i int)
+pkg github.com/develroads/iskra/ui, method (*Inline) Ask(p ui.Prompt) error
+pkg github.com/develroads/iskra/ui, method (*Inline) Close()
+pkg github.com/develroads/iskra/ui, method (*Inline) Do(f func())
+pkg github.com/develroads/iskra/ui, method (*Inline) Drawn() bool
+pkg github.com/develroads/iskra/ui, method (*Inline) Print(text []byte)
+pkg github.com/develroads/iskra/ui, method (*Inline) While(w ui.Widget, f func(ctx context.Context) error) error
+pkg github.com/develroads/iskra/ui, method (*List) At() int
+pkg github.com/develroads/iskra/ui, method (*List) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*List) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*List) Height(int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*List) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*List) Mark(row int)
+pkg github.com/develroads/iskra/ui, method (*List) Refresh()
+pkg github.com/develroads/iskra/ui, method (*Live) Kick()
+pkg github.com/develroads/iskra/ui, method (*Live) Print(text []byte)
+pkg github.com/develroads/iskra/ui, method (*Live) Stop(keep bool)
+pkg github.com/develroads/iskra/ui, method (*LogView) Add(head []byte, body []byte, warn bool)
+pkg github.com/develroads/iskra/ui, method (*LogView) Divide(text string)
+pkg github.com/develroads/iskra/ui, method (*LogView) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*LogView) End(failed bool, text string)
+pkg github.com/develroads/iskra/ui, method (*LogView) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*LogView) Height(int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*LogView) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*LogView) Lines() int
+pkg github.com/develroads/iskra/ui, method (*LogView) SetTitle(s string)
+pkg github.com/develroads/iskra/ui, method (*Multi) Bar(text string, total int64, unit ui.Unit, indent int, now int64) *ui.Progress
+pkg github.com/develroads/iskra/ui, method (*Multi) Cut(n int)
+pkg github.com/develroads/iskra/ui, method (*Multi) Draw(s *draw.Screen, rows int, now int64)
+pkg github.com/develroads/iskra/ui, method (*Multi) End(id int, st ui.State, note string, now int64)
+pkg github.com/develroads/iskra/ui, method (*Multi) Finish(p *ui.Progress, st ui.State, note string, now int64)
+pkg github.com/develroads/iskra/ui, method (*Multi) Lines() int
+pkg github.com/develroads/iskra/ui, method (*Multi) Note(p *ui.Progress, note string)
+pkg github.com/develroads/iskra/ui, method (*Multi) Outcome(p *ui.Progress, st ui.State, note string)
+pkg github.com/develroads/iskra/ui, method (*Multi) Restart(p *ui.Progress, total int64, now int64)
+pkg github.com/develroads/iskra/ui, method (*Multi) Retext(id int, text string)
+pkg github.com/develroads/iskra/ui, method (*Multi) SetLook(l ui.Look)
+pkg github.com/develroads/iskra/ui, method (*Multi) Spin(text string, indent int, now int64) int
+pkg github.com/develroads/iskra/ui, method (*MultiSelect) Chosen() []int
+pkg github.com/develroads/iskra/ui, method (*MultiSelect) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*MultiSelect) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*MultiSelect) Height(width int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*MultiSelect) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*MultiSelect) Line(t *term.Term) error
+pkg github.com/develroads/iskra/ui, method (*MultiSelect) Open() (done bool, err error)
+pkg github.com/develroads/iskra/ui, method (*MultiSelect) Said() (question string, answer string)
+pkg github.com/develroads/iskra/ui, method (*MultiSelect) Undo()
+pkg github.com/develroads/iskra/ui, method (*MultiSelect) Wipe()
+pkg github.com/develroads/iskra/ui, method (*Select) Chosen() int
+pkg github.com/develroads/iskra/ui, method (*Select) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*Select) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*Select) Height(width int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*Select) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*Select) Line(t *term.Term) error
+pkg github.com/develroads/iskra/ui, method (*Select) Open() (done bool, err error)
+pkg github.com/develroads/iskra/ui, method (*Select) Said() (question string, answer string)
+pkg github.com/develroads/iskra/ui, method (*Select) Undo()
+pkg github.com/develroads/iskra/ui, method (*Select) Wipe()
+pkg github.com/develroads/iskra/ui, method (*Spark) Add(v int64)
+pkg github.com/develroads/iskra/ui, method (*Spark) Draw(f *ui.Frame, x int, y int, w int, st draw.Style) int
+pkg github.com/develroads/iskra/ui, method (*Spark) Last() int64
+pkg github.com/develroads/iskra/ui, method (*Spark) Len() int
+pkg github.com/develroads/iskra/ui, method (*Split) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*Split) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*Split) Focus() int
+pkg github.com/develroads/iskra/ui, method (*Split) Height(int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*Split) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*Split) SetFocus(i int)
+pkg github.com/develroads/iskra/ui, method (*Stack) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*Stack) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*Stack) Height(width int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*Stack) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*Stack) Len() int
+pkg github.com/develroads/iskra/ui, method (*Stack) Push(w ui.Widget, done func(ui.Result)) bool
+pkg github.com/develroads/iskra/ui, method (*Table) Append(dst []byte, width int, color bool) []byte
+pkg github.com/develroads/iskra/ui, method (*Table) Draw(s *draw.Screen, x int, y int, w int, from int, n int) int
+pkg github.com/develroads/iskra/ui, method (*Table) Lines() int
+pkg github.com/develroads/iskra/ui, method (*Table) Reset()
+pkg github.com/develroads/iskra/ui, method (*Table) Row()
+pkg github.com/develroads/iskra/ui, method (*Table) Set(c int, s string)
+pkg github.com/develroads/iskra/ui, method (*Table) SetBytes(c int, b []byte, st draw.Style)
+pkg github.com/develroads/iskra/ui, method (*Table) SetStyled(c int, s string, st draw.Style)
+pkg github.com/develroads/iskra/ui, method (*Table) Widths(w []int, width int)
+pkg github.com/develroads/iskra/ui, method (*TableView) At() int
+pkg github.com/develroads/iskra/ui, method (*TableView) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*TableView) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*TableView) Height(int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*TableView) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*TableView) Mark(row int)
+pkg github.com/develroads/iskra/ui, method (*TableView) Refresh()
+pkg github.com/develroads/iskra/ui, method (*TableView) SortBy(col int, desc bool)
+pkg github.com/develroads/iskra/ui, method (*Tabs) At() int
+pkg github.com/develroads/iskra/ui, method (*Tabs) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*Tabs) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*Tabs) Height(width int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*Tabs) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*Tabs) Show(i int)
+pkg github.com/develroads/iskra/ui, method (*Text) Bytes() []byte
+pkg github.com/develroads/iskra/ui, method (*Text) Clear()
+pkg github.com/develroads/iskra/ui, method (*Text) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*Text) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*Text) Height(width int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*Text) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*Text) Line(t *term.Term) error
+pkg github.com/develroads/iskra/ui, method (*Text) Open() (done bool, err error)
+pkg github.com/develroads/iskra/ui, method (*Text) Said() (question string, answer string)
+pkg github.com/develroads/iskra/ui, method (*Text) Set(text string)
+pkg github.com/develroads/iskra/ui, method (*Text) Undo()
+pkg github.com/develroads/iskra/ui, method (*Text) Value() string
+pkg github.com/develroads/iskra/ui, method (*Text) Wipe()
+pkg github.com/develroads/iskra/ui, method (*Theme) Word(st draw.Style) draw.Style
+pkg github.com/develroads/iskra/ui, method (*Toast) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*Toast) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*Toast) Height(width int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*Toast) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*Toast) Show(st ui.State, text string)
+pkg github.com/develroads/iskra/ui, method (*Toast) ShowFor(key string, st ui.State, text string)
+pkg github.com/develroads/iskra/ui, method (*Viewport) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*Viewport) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*Viewport) Height(width int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*Viewport) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*Viewport) SetText(t string)
+pkg github.com/develroads/iskra/ui, method (*Work) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*Work) End(st ui.State, lines ...string)
+pkg github.com/develroads/iskra/ui, method (*Work) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*Work) Height(width int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*Work) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, method (*YesNo) Draw(f *ui.Frame)
+pkg github.com/develroads/iskra/ui, method (*YesNo) Event(ev term.Event) ui.Result
+pkg github.com/develroads/iskra/ui, method (*YesNo) Height(width int) (int, int)
+pkg github.com/develroads/iskra/ui, method (*YesNo) Keys(dst []ui.Binding) []ui.Binding
+pkg github.com/develroads/iskra/ui, package ui
+pkg github.com/develroads/iskra/ui, type Binding struct, field 1, Keys [4]ui.Stroke
+pkg github.com/develroads/iskra/ui, type Binding struct, field 2, Act int
+pkg github.com/develroads/iskra/ui, type Binding struct, field 3, Hint ui.Hint
+pkg github.com/develroads/iskra/ui, type Binding struct, field 4, More bool
+pkg github.com/develroads/iskra/ui, type Binding struct, field 5, Text bool
+pkg github.com/develroads/iskra/ui, type Binding struct, with unexported fields
+pkg github.com/develroads/iskra/ui, type Bound struct, field 1, W ui.Widget
+pkg github.com/develroads/iskra/ui, type Bound struct, field 2, Bind []ui.Binding
+pkg github.com/develroads/iskra/ui, type Bound struct, field 3, Do func(act int) ui.Result
+pkg github.com/develroads/iskra/ui, type Bound struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/ui, type Col struct
+pkg github.com/develroads/iskra/ui, type Col struct, field 1, Head string
+pkg github.com/develroads/iskra/ui, type Col struct, field 2, Right bool
+pkg github.com/develroads/iskra/ui, type Col struct, field 3, Cut bool
+pkg github.com/develroads/iskra/ui, type Col struct, field 4, Near bool
+pkg github.com/develroads/iskra/ui, type Col struct, field 5, Min int
+pkg github.com/develroads/iskra/ui, type Col struct, field 6, Style draw.Style
+pkg github.com/develroads/iskra/ui, type Confirm struct, field 1, Question string
+pkg github.com/develroads/iskra/ui, type Confirm struct, field 2, Default bool
+pkg github.com/develroads/iskra/ui, type Confirm struct, field 3, Flag string
+pkg github.com/develroads/iskra/ui, type Confirm struct, field 4, Danger bool
+pkg github.com/develroads/iskra/ui, type Confirm struct, with unexported fields
+pkg github.com/develroads/iskra/ui, type Dash struct, field 1, Title string
+pkg github.com/develroads/iskra/ui, type Dash struct, field 2, State ui.State
+pkg github.com/develroads/iskra/ui, type Dash struct, field 3, Word string
+pkg github.com/develroads/iskra/ui, type Dash struct, field 4, Spark ui.Spark
+pkg github.com/develroads/iskra/ui, type Dash struct, field 5, Value string
+pkg github.com/develroads/iskra/ui, type Dash struct, field 6, Note string
+pkg github.com/develroads/iskra/ui, type Dash struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/ui, type Dialog struct, field 1, Title string
+pkg github.com/develroads/iskra/ui, type Dialog struct, field 2, W ui.Widget
+pkg github.com/develroads/iskra/ui, type Dialog struct, with unexported fields
+pkg github.com/develroads/iskra/ui, type Ease struct, with unexported fields
+pkg github.com/develroads/iskra/ui, type Flow struct, field 1, Title string
+pkg github.com/develroads/iskra/ui, type Flow struct, field 2, Steps []ui.Step
+pkg github.com/develroads/iskra/ui, type Flow struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/ui, type Frame struct, field 1, S *draw.Screen
+pkg github.com/develroads/iskra/ui, type Frame struct, field 2, W int
+pkg github.com/develroads/iskra/ui, type Frame struct, field 3, H int
+pkg github.com/develroads/iskra/ui, type Frame struct, field 4, Look ui.Look
+pkg github.com/develroads/iskra/ui, type Frame struct, field 5, Now int64
+pkg github.com/develroads/iskra/ui, type Frame struct, field 6, Focus bool
+pkg github.com/develroads/iskra/ui, type Frame struct, with unexported fields
+pkg github.com/develroads/iskra/ui, type Full struct, with unexported fields
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 1, Active string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 10, Fail string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 11, Wait string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 12, Send string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 13, Rail string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 14, RailTop string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 15, RailEnd string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 16, Line string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 17, TopRight string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 18, EndRight string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 19, Edge string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 2, Answered string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 20, Scroll string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 21, Tee string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 22, TeeUp string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 23, TeeRight string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 24, TeeLeft string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 25, Cross string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 26, Pointer string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 27, Caret string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 28, Dot string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 29, More string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 3, Cancelled string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 30, Full string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 31, Half string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 32, Empty string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 33, Spark [8]string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 34, Asc string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 35, Desc string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 36, Arrows string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 37, Spin []string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 4, Warn string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 5, Radio string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 6, RadioOff string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 7, Check string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 8, CheckOff string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, field 9, OK string
+pkg github.com/develroads/iskra/ui, type Glyphs struct, not comparable
+pkg github.com/develroads/iskra/ui, type Group struct, field 1, Inner bool
+pkg github.com/develroads/iskra/ui, type Group struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/ui, type Hint struct
+pkg github.com/develroads/iskra/ui, type Hint struct, field 1, Key string
+pkg github.com/develroads/iskra/ui, type Hint struct, field 2, Word string
+pkg github.com/develroads/iskra/ui, type Inline struct, with unexported fields
+pkg github.com/develroads/iskra/ui, type Keyed interface{Keys(dst []ui.Binding) []ui.Binding}
+pkg github.com/develroads/iskra/ui, type List struct, field 1, Count int
+pkg github.com/develroads/iskra/ui, type List struct, field 2, Item func(i int) (name string, note string)
+pkg github.com/develroads/iskra/ui, type List struct, field 3, ID func(row int) uint64
+pkg github.com/develroads/iskra/ui, type List struct, field 4, NoFoot bool
+pkg github.com/develroads/iskra/ui, type List struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/ui, type Live struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/ui, type LogView struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/ui, type Look struct
+pkg github.com/develroads/iskra/ui, type Look struct, field 1, Theme *ui.Theme
+pkg github.com/develroads/iskra/ui, type Look struct, field 2, Glyphs *ui.Glyphs
+pkg github.com/develroads/iskra/ui, type Look struct, field 3, Still bool
+pkg github.com/develroads/iskra/ui, type Look struct, field 4, Motion bool
+pkg github.com/develroads/iskra/ui, type Look struct, field 5, Ground draw.Color
+pkg github.com/develroads/iskra/ui, type Multi struct, with unexported fields
+pkg github.com/develroads/iskra/ui, type MultiSelect struct, field 1, Question string
+pkg github.com/develroads/iskra/ui, type MultiSelect struct, field 2, Options []ui.Option
+pkg github.com/develroads/iskra/ui, type MultiSelect struct, field 3, Min int
+pkg github.com/develroads/iskra/ui, type MultiSelect struct, field 4, Flag string
+pkg github.com/develroads/iskra/ui, type MultiSelect struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/ui, type Opener interface{Open() (done bool, err error)}
+pkg github.com/develroads/iskra/ui, type Option struct
+pkg github.com/develroads/iskra/ui, type Option struct, field 1, Name string
+pkg github.com/develroads/iskra/ui, type Option struct, field 2, Note string
+pkg github.com/develroads/iskra/ui, type Option struct, field 3, Off bool
+pkg github.com/develroads/iskra/ui, type Option struct, field 4, On bool
+pkg github.com/develroads/iskra/ui, type Pane struct, field 1, Title string
+pkg github.com/develroads/iskra/ui, type Pane struct, field 2, W ui.Widget
+pkg github.com/develroads/iskra/ui, type Pane struct, field 3, Panes []ui.Pane
+pkg github.com/develroads/iskra/ui, type Pane struct, field 4, Down bool
+pkg github.com/develroads/iskra/ui, type Pane struct, field 5, Size layout.Track
+pkg github.com/develroads/iskra/ui, type Pane struct, not comparable
+pkg github.com/develroads/iskra/ui, type Progress struct, field 1, Total sync/atomic.Int64
+pkg github.com/develroads/iskra/ui, type Progress struct, field 2, Cur sync/atomic.Int64
+pkg github.com/develroads/iskra/ui, type Progress struct, with unexported fields
+pkg github.com/develroads/iskra/ui, type Prompt interface{Line(t *term.Term) error; ui.Widget}
+pkg github.com/develroads/iskra/ui, type Result uint8
+pkg github.com/develroads/iskra/ui, type Select struct, field 1, Question string
+pkg github.com/develroads/iskra/ui, type Select struct, field 2, Options []ui.Option
+pkg github.com/develroads/iskra/ui, type Select struct, field 3, Default int
+pkg github.com/develroads/iskra/ui, type Select struct, field 4, Flag string
+pkg github.com/develroads/iskra/ui, type Select struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/ui, type Spark struct, field 1, Least int64
+pkg github.com/develroads/iskra/ui, type Spark struct, with unexported fields
+pkg github.com/develroads/iskra/ui, type Split struct, field 1, Inner bool
+pkg github.com/develroads/iskra/ui, type Split struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/ui, type Stack struct, field 1, Base ui.Widget
+pkg github.com/develroads/iskra/ui, type Stack struct, field 2, Hints bool
+pkg github.com/develroads/iskra/ui, type Stack struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/ui, type State uint8
+pkg github.com/develroads/iskra/ui, type Step struct, field 1, Ask ui.Prompt
+pkg github.com/develroads/iskra/ui, type Step struct, field 2, If func() bool
+pkg github.com/develroads/iskra/ui, type Step struct, not comparable
+pkg github.com/develroads/iskra/ui, type Stepper interface{Said() (question string, answer string); Undo(); Wipe()}
+pkg github.com/develroads/iskra/ui, type Stroke struct
+pkg github.com/develroads/iskra/ui, type Stroke struct, field 1, Key term.Key
+pkg github.com/develroads/iskra/ui, type Stroke struct, field 2, Mod term.Mod
+pkg github.com/develroads/iskra/ui, type Tab struct
+pkg github.com/develroads/iskra/ui, type Tab struct, field 1, Name string
+pkg github.com/develroads/iskra/ui, type Tab struct, field 2, W ui.Widget
+pkg github.com/develroads/iskra/ui, type Table struct, field 1, Cols []ui.Col
+pkg github.com/develroads/iskra/ui, type Table struct, field 2, Gap int
+pkg github.com/develroads/iskra/ui, type Table struct, field 3, Inset int
+pkg github.com/develroads/iskra/ui, type Table struct, field 4, NoHead bool
+pkg github.com/develroads/iskra/ui, type Table struct, field 5, Look ui.Look
+pkg github.com/develroads/iskra/ui, type Table struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/ui, type TableView struct, field 1, Cols []ui.Col
+pkg github.com/develroads/iskra/ui, type TableView struct, field 2, Count int
+pkg github.com/develroads/iskra/ui, type TableView struct, field 3, Cell func(row int, col int) (string, draw.Style)
+pkg github.com/develroads/iskra/ui, type TableView struct, field 4, Compare func(col int, a int, b int) int
+pkg github.com/develroads/iskra/ui, type TableView struct, field 5, ID func(row int) uint64
+pkg github.com/develroads/iskra/ui, type TableView struct, field 6, NoFoot bool
+pkg github.com/develroads/iskra/ui, type TableView struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/ui, type Tabs struct, field 1, Tabs []ui.Tab
+pkg github.com/develroads/iskra/ui, type Tabs struct, field 2, Note string
+pkg github.com/develroads/iskra/ui, type Tabs struct, field 3, State ui.State
+pkg github.com/develroads/iskra/ui, type Tabs struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/ui, type Text struct, field 1, Question string
+pkg github.com/develroads/iskra/ui, type Text struct, field 2, Flag string
+pkg github.com/develroads/iskra/ui, type Text struct, field 3, Default string
+pkg github.com/develroads/iskra/ui, type Text struct, field 4, Hint string
+pkg github.com/develroads/iskra/ui, type Text struct, field 5, Max int
+pkg github.com/develroads/iskra/ui, type Text struct, field 6, Secret bool
+pkg github.com/develroads/iskra/ui, type Text struct, field 7, Check func(text string) error
+pkg github.com/develroads/iskra/ui, type Text struct, field 8, Suggest func(text string) string
+pkg github.com/develroads/iskra/ui, type Text struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/ui, type Theme struct
+pkg github.com/develroads/iskra/ui, type Theme struct, field 1, Text draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 10, Faint draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 11, Panel draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 12, Band draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 13, Gap draw.Color
+pkg github.com/develroads/iskra/ui, type Theme struct, field 14, Surface draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 15, Selected draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 16, Button draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 17, Danger draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 18, Quiet draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 19, Soft draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 2, Muted draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 20, Veil draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 21, Embers [6]draw.Color
+pkg github.com/develroads/iskra/ui, type Theme struct, field 22, Glow [6]draw.Color
+pkg github.com/develroads/iskra/ui, type Theme struct, field 23, Words bool
+pkg github.com/develroads/iskra/ui, type Theme struct, field 3, Accent draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 4, OK draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 5, Warn draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 6, Fail draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 7, Info draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 8, Border draw.Style
+pkg github.com/develroads/iskra/ui, type Theme struct, field 9, Focus draw.Style
+pkg github.com/develroads/iskra/ui, type Toast struct, field 1, W ui.Widget
+pkg github.com/develroads/iskra/ui, type Toast struct, with unexported fields
+pkg github.com/develroads/iskra/ui, type Unit uint8
+pkg github.com/develroads/iskra/ui, type Viewport struct, field 1, Wrap bool
+pkg github.com/develroads/iskra/ui, type Viewport struct, field 2, NoFoot bool
+pkg github.com/develroads/iskra/ui, type Viewport struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/ui, type Widget interface{Draw(f *ui.Frame); Event(ev term.Event) ui.Result; Height(width int) (min int, want int)}
+pkg github.com/develroads/iskra/ui, type Work struct, field 1, Board *ui.Multi
+pkg github.com/develroads/iskra/ui, type Work struct, with unexported fields, not comparable
+pkg github.com/develroads/iskra/ui, type YesNo struct, field 1, Text string
+pkg github.com/develroads/iskra/ui, type YesNo struct, field 2, Yes string
+pkg github.com/develroads/iskra/ui, type YesNo struct, field 3, No string
+pkg github.com/develroads/iskra/ui, type YesNo struct, field 4, Default bool
+pkg github.com/develroads/iskra/ui, type YesNo struct, field 5, Danger bool
+pkg github.com/develroads/iskra/ui, type YesNo struct, with unexported fields
+pkg github.com/develroads/iskra/ui, var ASCII ui.Glyphs
+pkg github.com/develroads/iskra/ui, var Dark ui.Theme
+pkg github.com/develroads/iskra/ui, var Dark256 ui.Theme
+pkg github.com/develroads/iskra/ui, var Light ui.Theme
+pkg github.com/develroads/iskra/ui, var Light256 ui.Theme
+pkg github.com/develroads/iskra/ui, var Sixteen ui.Theme
+pkg github.com/develroads/iskra/ui, var Unicode ui.Glyphs

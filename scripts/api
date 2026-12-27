@@ -1,0 +1,10 @@
+#!/bin/sh
+# api: the exported API of the root module's packages is docs/api/iskra.txt, line for line, on every platform
+# (tools/cmd/api); with -docs, the exported documentation cites no file, test or plan of the repository: who reads it has not got them.
+# A change that is meant: scripts/api -update, and commit the file with it; once v1.0.0 is tagged, only added lines are allowed (gorelease and apidiff hold that),
+# but for the values of the Error constants: they are no promise to callers, and are listed so that a change is deliberate.
+set -eu
+export LC_ALL=C # one order of the list on every machine
+cd "$(dirname "$0")/.."
+root=$PWD
+exec go -C tools run ./cmd/api -C "$root" -list docs/api/iskra.txt -docs "$@"

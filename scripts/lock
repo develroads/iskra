@@ -1,0 +1,25 @@
+#!/bin/sh
+# lock: run a command under one of the machine's locks, where it has them:
+#   scripts/lock heavy <label> <command> [args...]   a whole-repository -race run
+#   scripts/lock run   <label> <command> [args...]   a timed measurement (benchmarks)
+# The locks are a folder with the programs heavylock and runlock, each called as <label> <command> [args...], that hold off other work
+# meanwhile: $ISKRA_LOCKS, or ~/.config/iskra/locks, which is found also where a gate runs without this shell's variables. A machine
+# without either (CI, a contributor's) runs the command as it is, and needs nothing more.
+set -eu
+kind=${1:?usage: scripts/lock heavy|run <label> <command>}
+label=${2:?usage: scripts/lock heavy|run <label> <command>}
+shift 2
+case "$kind" in
+  heavy) script=heavylock ;;
+  run) script=runlock ;;
+  *) echo "lock: heavy or run, not $kind" >&2; exit 2 ;;
+esac
+locks=${ISKRA_LOCKS:-}
+[ -n "$locks" ] || [ ! -d "${HOME:-/}/.config/iskra/locks" ] || locks=$HOME/.config/iskra/locks
+if [ -z "$locks" ]; then
+  echo "lock: this machine has no lock for $kind runs, and needs none: running at once" >&2
+  exec "$@"
+fi
+# A folder that is named and has no such program is a mistake: a time taken unlocked would pass for one that was not.
+[ -x "$locks/$script" ] || { echo "lock: no program $script in $locks" >&2; exit 2; }
+exec "$locks/$script" "iskra-$label" "$@"

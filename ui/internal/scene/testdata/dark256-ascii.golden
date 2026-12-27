@@ -1,0 +1,767 @@
+== a question, 40
+[38;5;243m+[m  [1mnew app[m
+[38;5;243m|[m
+[38;5;78mo[m  [38;5;249mProject name[m
+[38;5;243m|[m  my-app
+[38;5;243m|[m
+[38;5;78mo[m  [38;5;249mDatabase[m
+[38;5;243m|[m  Postgres
+[38;5;243m|[m
+[38;5;208m*[m  [1mWhich region?[m
+[38;5;208m|[m  [38;5;208m(*)[m [1mFrankfurt[m  [38;5;249m12 ms[m
+[38;5;208m|[m  [38;5;249m( )[m Paris      [38;5;249m19 ms[m
+[38;5;208m|[m  [38;5;249m( )[m London     [38;5;249m24 ms[m
+[38;5;208m|[m  [38;5;249m( )[m Virginia   [38;5;249m96 ms[m
+[38;5;208m+[m  [38;5;249menter[m [38;5;248mselect[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+== an answer refused, 40
+[38;5;221m![m  [1mProject name[m
+[38;5;221m|[m  my app[38;5;208m_[m
+[38;5;221m+[m  [38;5;221mNo spaces. Try my-app[m
+== any of many, 40
+[38;5;208m*[m  [1mWhat to add?[m
+[38;5;208m|[m   [38;5;208m[x][m Tests            [38;5;249mruns on every ~[m
+[38;5;208m|[m [38;5;208m>[m [38;5;249m[ ][m [1mLinter[m
+[38;5;208m|[m   [38;5;208m[x][m Docker image     [38;5;249m42 MB[m
+[38;5;208m|[m   [38;5;249m[ ][m Preview deploys
+[38;5;208m+[m  [38;5;249menter[m [38;5;248mconfirm[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+== yes or no, 40
+[38;5;249mo[m  [38;5;249mDeploy web to prod?[m
+[38;5;243m|[m  Yes
+[38;5;243m|[m
+[38;5;249m=[m  [38;5;249mDeploy web to prod?[m
+[38;5;243m|[m  [38;5;249mcancelled[m
+[38;5;243m|[m
+[38;5;208m*[m  [1mDeploy web to prod?[m
+[38;5;208m|[m  [38;5;254;48;5;240m   Yes   [m  [1;38;5;233;48;5;208m > No   [m
+[38;5;208m+[m  [38;5;249menter[m [38;5;248mselect[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+== a list filtered, 40
+[38;5;208m*[m  [1mWhich region?[m
+[38;5;208m|[m  [38;5;208m/[m PA   [38;5;249m4 of 7[m
+[38;5;208m|[m  [38;5;249m( )[m Paris       [38;5;249m19 ms[m
+[38;5;208m|[m  [38;5;208m(*)[m [1mSao Paulo[m   [38;5;249m210 ms[m
+[38;5;208m|[m   [38;5;249m=[m  [38;5;249mParamaribo[m  [38;5;249mno room left[m
+[38;5;208m|[m  [38;5;249m( )[m Sparta
+[38;5;208m|[m
+[38;5;208m|[m
+[38;5;208m|[m
+[38;5;208m+[m  [38;5;249menter[m [38;5;248mselect[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mno filter[m
+== too few chosen, 40
+[38;5;249mo[m  [38;5;249mWhat to add?[m
+[38;5;243m|[m  Tests, Docker image
+[38;5;243m|[m
+[38;5;221m![m  [1mWhat to add?[m
+[38;5;221m|[m [38;5;208m>[m [38;5;249m[ ][m [1mTests[m
+[38;5;221m|[m    [38;5;249m=[m  [38;5;249mLinter[m        [38;5;249mneeds a licence[m
+[38;5;221m|[m   [38;5;249m[ ][m Docker image
+[38;5;221m+[m  [38;5;221mChoose at least 1[m
+== off, and hidden, 40
+[38;5;208m*[m  [1mWhich size?[m
+[38;5;208m|[m  [38;5;249m( )[m Small
+[38;5;208m|[m   [38;5;208m>[m  [38;5;249mLarge, dedic~[m  [38;5;249mnot in this region[m
+[38;5;208m|[m
+[38;5;208m+[m  [38;5;249mup/down[m [38;5;248mmove[m [38;5;243m-[m [38;5;249m/[m [38;5;248mfilter[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+[38;5;243m|[m
+[38;5;208m*[m  [1mWhat to add?[m
+[38;5;208m|[m  [38;5;208m/[m li   [38;5;249m1 of 3[m
+[38;5;208m|[m [38;5;208m>[m [38;5;249m[ ][m [1mLinter[m
+[38;5;208m|[m
+[38;5;208m+[m  [38;5;249m1 chosen[m [38;5;243m-[m [38;5;249menter[m [38;5;248mconfirm[m
+== a flow, 40
+[38;5;243m+[m  [1;38;5;208mnew app[m
+[38;5;243m|[m
+[38;5;249mo[m  [38;5;249mProject name[m   my-app
+[38;5;249mo[m  [38;5;249mDatabase[m       SQLite
+[38;5;243m|[m
+[38;5;208m*[m  [1mWhich region?[m
+[38;5;208m|[m  [38;5;208m(*)[m [1mFrankfurt[m  [38;5;249m12 ms[m
+[38;5;208m|[m  [38;5;249m( )[m Paris      [38;5;249m19 ms[m
+[38;5;208m|[m  [38;5;249m( )[m London     [38;5;249m24 ms[m
+[38;5;208m|[m  [38;5;249m( )[m Virginia   [38;5;249m96 ms[m
+[38;5;208m|[m
+[38;5;208m+[m  [38;5;249menter[m [38;5;248mselect[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+== a flow, a wrong answer, 40
+[38;5;243m+[m  [1;38;5;208mnew app[m
+[38;5;243m|[m
+[38;5;221m![m  [1mProject name[m
+[38;5;221m|[m  my app
+[38;5;221m+[m  [38;5;221mNo spaces. Try my-app[m
+== a flow with little room, 40
+[38;5;243m+[m  [1;38;5;208mnew app[m
+[38;5;243m|[m  [38;5;249m~ 3 answered before[m
+[38;5;249mo[m  [38;5;249mWhich region?[m       Paris
+[38;5;249mo[m  [38;5;249mWhat to add?[m        Tests, Linter
+[38;5;208m*[m  [1mCreate it?[m
+[38;5;208m|[m
+[38;5;208m|[m  [38;5;254;48;5;240m   Yes   [m  [1;38;5;233;48;5;208m > No   [m
+[38;5;208m|[m
+[38;5;208m+[m  [38;5;249menter[m [38;5;248mselect[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+== a flow given up, 40
+[38;5;243m+[m  [1;38;5;208mnew app[m
+[38;5;243m|[m
+[38;5;249mo[m  [38;5;249mProject name[m   my-app
+[38;5;243m|[m
+[38;5;249m=[m  [38;5;249mDatabase[m
+[38;5;243m|[m  [38;5;249mcancelled[m
+== work after a flow, 40
+[38;5;78mo[m  [38;5;249mCreate it?[m
+[38;5;243m|[m  Yes
+[38;5;243m|[m
+[38;5;78mv[m  Write the files   [38;5;249m1.0 s[m
+[38;5;208m-[m  Install packages  [38;5;249m2.0 s[m
+[38;5;243m|[m  [38;5;208m>[m  runtime   72%
+== after it, 40
+[38;5;78mo[m  [38;5;249mCreate it?[m
+[38;5;243m|[m  Yes
+[38;5;78mv[m  Write the files   [38;5;249m1.0 s[m
+[38;5;78mv[m  Install packages  [38;5;249m2.0 s[m
+[38;5;243m|[m  [38;5;78mv[m  runtime        [38;5;249m2.0 s  18.0 MiB[m
+[38;5;243m|[m
+[38;5;78m+[m  [1mCreated my-app[m
+
+   cd my-app
+   zest dev
+== after it, a failure, 40
+[38;5;78mo[m  [38;5;249mCreate it?[m
+[38;5;243m|[m  Yes
+[38;5;243m|[m
+[38;5;210mx[m  Install packages  [38;5;249m2.0 s[m  [38;5;210mno answer[m
+[38;5;243m|[m
+[38;5;210mx[m  [1mNothing was created[m
+   Is the network there?
+== a board higher than its window, 40
+[38;5;78mv[m  migrate  [38;5;249m1.0 s[m
+[38;5;210mx[m  notify   [38;5;249m1.0 s[m  [38;5;210mno answer[m
+[38;5;208m-[m  web      [38;5;249m2.0 s[m
+[38;5;208m-[m  worker   [38;5;249m2.0 s[m
+[38;5;249m~  5 more[m
+== at work, 40
+[38;5;78mo[m  [38;5;249mRegion[m
+[38;5;243m|[m  Frankfurt
+[38;5;243m|[m
+[38;5;208m\[m  [1mInstalling packages[m  [38;5;249m12/40  3s[m
+[38;5;243m|[m
+[38;5;243m|[m  web     [38;5;208m################.[38;5;243m......[m  72%
+[38;5;243m|[m  worker  [38;5;208m#######[38;5;243m................[m  31%
+== a board (ui.Multi), 40
+[38;5;78mv[m  Build           [38;5;249m2.0 s[m  [38;5;249m3 layers cut[m
+[38;5;210mx[m  Health check    [38;5;249m3.0 s[m  [38;5;210mno answer on ~[m
+[38;5;208m\[m  Upload          [38;5;249m3.0 s[m
+   [38;5;208m>[m  web      72%  131 MiB of 180 MiB
+   [38;5;78mv[m  worker       [38;5;249m2.0 s  20.0 MiB[m
+[38;5;208m*[m  Switch traffic  [38;5;249m0 ms[m
+== done, and what went wrong, 40
+[38;5;78mv[m  Build            [38;5;249m2.1s[m
+[38;5;78mv[m  Upload web       [38;5;249m18.4 MB in 3.0s[m
+[38;5;221m![m  Health check     [38;5;249mslow: 1.8s[m
+[38;5;210mx[m  Start worker     [38;5;249mexit 1[m
+[38;5;249m=[m  Switch traffic   [38;5;249mnot run[m
+[38;5;249m.[m  Clean up         [38;5;249mwaiting[m
+
+[1;38;5;210merror[m  worker stopped: DATABASE_URL is
+       not set
+       [38;5;249mset[m [38;5;249mit,[m [38;5;249mthen[m [38;5;249mrun[m [38;5;249mthe[m [38;5;249mdeploy[m
+       [38;5;249magain:[m
+       [1mapp env set DATABASE_URL=...[m
+== a full screen (ui.Stack, Tabs, Split), 40
+ [1;38;5;254;48;5;237m app [m [38;5;249mprod[m                   [38;5;78mv[m healthy
+[38;5;208m-[1m> Services [22m-------[38;5;243m+--[38;5;249m Logs [38;5;243m------------[m
+   api      [38;5;78mv[m up   [38;5;243m|[m [38;5;111minfo[m worker starti~
+   web      [38;5;78mv[m up   [38;5;243m|[m [38;5;221mwarn[m DATABASE_URL ~
+[38;5;254;48;5;237m > worker   [38;5;210mx[38;5;254m down [0;38;5;243m|[m [38;5;210mfail[m exit status 1
+   cron     [38;5;249m.[m idle [38;5;243m|[m [38;5;111minfo[m restart in 5s
+                   [38;5;243m|[m [38;5;111minfo[m worker starti~
+[38;5;243m-------------------+--------------------[m
+ [38;5;249mup/down[m [38;5;248mmove[m [38;5;243m-[m [38;5;249m/[m [38;5;248mfilter[m         [38;5;249m?[m [38;5;248mhelp[m
+== panes in panes, 40
+ [1;38;5;254;48;5;237m app [m [38;5;249mprod[m                   [38;5;78mv[m healthy
+[38;5;243m--[38;5;249m Services [38;5;243m--------+[38;5;208m-[1m> Logs [22m-----------[m
+   api       [38;5;78mv[m up   [38;5;243m|[m [38;5;111minfo[m worker start~
+   web       [38;5;78mv[m up   [38;5;243m|[m [38;5;221mwarn[m DATABASE_URL~
+[38;5;254;48;5;237m > worker    [38;5;210mx[38;5;254m down [0;38;5;243m|[m [38;5;210mfail[m exit status 1
+   cron      [38;5;249m.[m idle [38;5;243m|[m [38;5;111minfo[m restart in 5s
+                    [38;5;243m+--[38;5;249m CPU [38;5;243m--+--[38;5;249m Mem~ [38;5;243m-[m
+                    [38;5;243m|[m [38;5;111minfo[m wo~[38;5;243m|[m [38;5;111minfo[m wo~
+                    [38;5;243m|[m [38;5;221mwarn[m DA~[38;5;243m|[m [38;5;221mwarn[m DA~
+                    [38;5;243m|[m [38;5;210mfail[m ex~[38;5;243m|[m [38;5;210mfail[m ex~
+[38;5;243m--------------------+---------+---------[m
+ [38;5;249mtab[m [38;5;248mpane[m [38;5;243m-[m [38;5;249m1-2[m [38;5;248mtab[m              [38;5;249m?[m [38;5;248mhelp[m
+== a dialog, 40
+[38;5;241m [48;5;237m app [49m prod                   v healthy[m
+[38;5;241m-- Services -------+-- Logs ------------[m
+[38;5;241m  [38;5;254;48;5;237m                                    [m
+[38;5;241m  [38;5;254;48;5;237m  [1;38;5;208mStop worker?[22;38;5;254m                      [0;38;5;241m ~[m
+[38;5;241;48;5;237m >[38;5;254m                                    [0;38;5;241m1[m
+[38;5;241m  [38;5;254;48;5;237m  It is answering 3 requests.       [m
+[38;5;241m  [38;5;254;48;5;237m                                    [m
+[38;5;241m  [38;5;254;48;5;237m  [48;5;240m   Stop   [48;5;237m  [1;38;5;233;48;5;208m > Keep   [0;38;5;254;48;5;237m            [m
+[38;5;241m  [38;5;254;48;5;237m                                    [m
+[38;5;241m                   |[m
+[38;5;241m-------------------+--------------------[m
+ [38;5;249my[m [38;5;248myes[m [38;5;243m-[m [38;5;249mn[m [38;5;248mno[m [38;5;243m-[m [38;5;249menter[m [38;5;248mselect[m     [38;5;249m?[m [38;5;248mhelp[m
+== the keys, 40
+[38;5;241m [48;5;237m app [49m prod                   v healthy[m
+[38;5;241m--[38;5;254;48;5;237m                                    [m
+[38;5;241m  [38;5;254;48;5;237m  [1;38;5;208mKeys[22;38;5;254m                              [m
+[38;5;241m  [38;5;254;48;5;237m                                    [0;38;5;241m ~[m
+[38;5;241;48;5;237m >[38;5;254m  [1mup/down[22m  move                     [0;38;5;241m1[m
+[38;5;241m  [38;5;254;48;5;237m  [1m/[22m        filter                   [m
+[38;5;241m  [38;5;254;48;5;237m  [1mtab[22m      pane                     [m
+[38;5;241m  [38;5;254;48;5;237m  [1mz[22m        zoom                     [m
+[38;5;241m  [38;5;254;48;5;237m  [1m< >[22m      width                    [m
+[38;5;241m  [38;5;254;48;5;237m  [1m1-2[22m      tab                      [m
+[38;5;241m  [38;5;254;48;5;237m  [1m][22m        next tab                 [m
+[38;5;241m  [38;5;254;48;5;237m  [1m[[22m        tab before               [m
+[38;5;241m  [38;5;254;48;5;237m                                    [m
+[38;5;241m                   |[m
+[38;5;241m-------------------+--------------------[m
+ [38;5;249mesc[m [38;5;248mclose[m
+== messages (ui.Toast), 40
+ [1;38;5;254;48;5;237m app [m [38;5;249mprod[m                   [38;5;78mv[m healthy
+[38;5;208m-[1m> Services [22m-------[38;5;243m+--[38;5;249m Logs [38;5;243m------------[m
+   api      [38;5;78mv[m up   [38;5;243m|[m [38;5;111minfo[m worker starti~
+   web      [38;5;78mv[m up   [38;5;243m|[m [38;5;221mwarn[m DATABASE_URL ~
+[38;5;243m-------------------+--------------------[m
+ [38;5;249mup/down[m [38;5;248mmove[m [38;5;243m-[m [38;5;249m/[m [38;5;248mfilter[m         [38;5;249m?[m [38;5;248mhelp[m
+[38;5;254;48;5;237m [38;5;210mx[38;5;254m worker: exit status 1, not started   [m
+[38;5;254;48;5;237m   again after 5 tries in a minute      [m
+                      [38;5;254;48;5;237m [38;5;78mv[38;5;254m api restarted [m
+== logs (ui.LogView), 40
+[38;5;254;48;5;237m [1mlogs web[22m                       [38;5;249m7 lines[38;5;254m [m
+[38;5;249m12:01:01 [mlistening on :8080
+[38;5;249m12:01:02 [mGET /[38;5;254;48;5;237mitems[m 200 12ms
+[38;5;221m12:01:03 [mDATABASE_URL is empty
+[38;5;249m12:01:04 [mGET /users 200 9ms
+[38;5;249m12:01:05 [mGET /[38;5;254;48;5;237mitems[m 200 11ms
+[38;5;243m--[m [38;5;249mthe follow began again[m [38;5;243m--[m
+[38;5;221m12:02:07 [mGET /[38;5;254;48;5;237mitems[m 500 3ms
+[38;5;221mo[m [38;5;221mpaused[m  q [38;5;248mquit[m [38;5;243m-[m / [38;5;248msearch[m [38;5;243m-[m p [38;5;248mpause[m
+== a dashboard (ui.Dash), 40
+[38;5;254;48;5;237m [1mstatus[22m  [38;5;78mv[38;5;254m healthy  [38;5;245m___#.__[38;5;254m 11 ms  [38;5;249mever~[m
+  [38;5;249mSERVICE[m  [38;5;249mSTATE[m  [38;5;249mCPU[m  [38;5;249mNOTE[m
+  api      up     12%  release 41 since~
+  web      up      3%
+  worker   down    0%  exit status 1, r~
+
+
+
+        q [38;5;248mquit[m [38;5;243m-[m up/down [38;5;248mscroll[m [38;5;243m-[m ? [38;5;248mkeys[m
+== the colours, 40
+[1;38;5;208m*[m  accent    [1;38;5;208mthe one place to look at[m
+[38;5;78mv[m  ok        [38;5;78mdone[m
+[38;5;221m![m  warn      [38;5;221mneeds a look[m
+[38;5;210mx[m  fail      [38;5;210mwent wrong[m
+[38;5;111m-[m  info      [38;5;111mfor a log's words[m
+[38;5;249mo[m  muted     [38;5;249mmay be skipped[m
+[38;5;243m|[m  border
+[38;5;254;48;5;237m>[m  selected  [38;5;254;48;5;237mthe row chosen[m
+[38;5;254;48;5;237m [m  surface   [38;5;254;48;5;237ma panel over the rest[m
+== a question, 80
+[38;5;243m+[m  [1mnew app[m
+[38;5;243m|[m
+[38;5;78mo[m  [38;5;249mProject name[m
+[38;5;243m|[m  my-app
+[38;5;243m|[m
+[38;5;78mo[m  [38;5;249mDatabase[m
+[38;5;243m|[m  Postgres
+[38;5;243m|[m
+[38;5;208m*[m  [1mWhich region?[m
+[38;5;208m|[m  [38;5;208m(*)[m [1mFrankfurt[m  [38;5;249m12 ms[m
+[38;5;208m|[m  [38;5;249m( )[m Paris      [38;5;249m19 ms[m
+[38;5;208m|[m  [38;5;249m( )[m London     [38;5;249m24 ms[m
+[38;5;208m|[m  [38;5;249m( )[m Virginia   [38;5;249m96 ms[m
+[38;5;208m+[m  [38;5;249mup/down[m [38;5;248mmove[m [38;5;243m-[m [38;5;249menter[m [38;5;248mselect[m [38;5;243m-[m [38;5;249m/[m [38;5;248mfilter[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+== an answer refused, 80
+[38;5;221m![m  [1mProject name[m
+[38;5;221m|[m  my app[38;5;208m_[m
+[38;5;221m+[m  [38;5;221mNo spaces. Try my-app[m
+== any of many, 80
+[38;5;208m*[m  [1mWhat to add?[m
+[38;5;208m|[m   [38;5;208m[x][m Tests            [38;5;249mruns on every push[m
+[38;5;208m|[m [38;5;208m>[m [38;5;249m[ ][m [1mLinter[m
+[38;5;208m|[m   [38;5;208m[x][m Docker image     [38;5;249m42 MB[m
+[38;5;208m|[m   [38;5;249m[ ][m Preview deploys
+[38;5;208m+[m  [38;5;249mup/down[m [38;5;248mmove[m [38;5;243m-[m [38;5;249mspace[m [38;5;248mtoggle[m [38;5;243m-[m [38;5;249menter[m [38;5;248mconfirm[m [38;5;243m-[m [38;5;249ma[m [38;5;248mall[m [38;5;243m-[m [38;5;249m/[m [38;5;248mfilter[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+== yes or no, 80
+[38;5;249mo[m  [38;5;249mDeploy web to prod?[m
+[38;5;243m|[m  Yes
+[38;5;243m|[m
+[38;5;249m=[m  [38;5;249mDeploy web to prod?[m
+[38;5;243m|[m  [38;5;249mcancelled[m
+[38;5;243m|[m
+[38;5;208m*[m  [1mDeploy web to prod?[m
+[38;5;208m|[m  [38;5;254;48;5;240m   Yes   [m  [1;38;5;233;48;5;208m > No   [m
+[38;5;208m+[m  [38;5;249my/n[m [38;5;248manswer[m [38;5;243m-[m [38;5;249menter[m [38;5;248mselect[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+== a list filtered, 80
+[38;5;208m*[m  [1mWhich region?[m
+[38;5;208m|[m  [38;5;208m/[m PA   [38;5;249m4 of 7[m
+[38;5;208m|[m  [38;5;249m( )[m Paris       [38;5;249m19 ms[m
+[38;5;208m|[m  [38;5;208m(*)[m [1mSao Paulo[m   [38;5;249m210 ms[m
+[38;5;208m|[m   [38;5;249m=[m  [38;5;249mParamaribo[m  [38;5;249mno room left[m
+[38;5;208m|[m  [38;5;249m( )[m Sparta
+[38;5;208m|[m
+[38;5;208m|[m
+[38;5;208m|[m
+[38;5;208m+[m  [38;5;249mup/down[m [38;5;248mmove[m [38;5;243m-[m [38;5;249menter[m [38;5;248mselect[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mno filter[m
+== too few chosen, 80
+[38;5;249mo[m  [38;5;249mWhat to add?[m
+[38;5;243m|[m  Tests, Docker image
+[38;5;243m|[m
+[38;5;221m![m  [1mWhat to add?[m
+[38;5;221m|[m [38;5;208m>[m [38;5;249m[ ][m [1mTests[m
+[38;5;221m|[m    [38;5;249m=[m  [38;5;249mLinter[m        [38;5;249mneeds a licence[m
+[38;5;221m|[m   [38;5;249m[ ][m Docker image
+[38;5;221m+[m  [38;5;221mChoose at least 1[m
+== off, and hidden, 80
+[38;5;208m*[m  [1mWhich size?[m
+[38;5;208m|[m  [38;5;249m( )[m Small
+[38;5;208m|[m   [38;5;208m>[m  [38;5;249mLarge, dedicated[m  [38;5;249mnot in this region[m
+[38;5;208m|[m
+[38;5;208m+[m  [38;5;249mup/down[m [38;5;248mmove[m [38;5;243m-[m [38;5;249m/[m [38;5;248mfilter[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+[38;5;243m|[m
+[38;5;208m*[m  [1mWhat to add?[m
+[38;5;208m|[m  [38;5;208m/[m li   [38;5;249m1 of 3[m
+[38;5;208m|[m [38;5;208m>[m [38;5;249m[ ][m [1mLinter[m
+[38;5;208m|[m
+[38;5;208m+[m  [38;5;249m1 chosen[m [38;5;243m-[m [38;5;249mspace[m [38;5;248mtoggle[m [38;5;243m-[m [38;5;249menter[m [38;5;248mconfirm[m [38;5;243m-[m [38;5;249ma[m [38;5;248mall[m [38;5;243m-[m [38;5;249m/[m [38;5;248mfilter[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mno filter[m
+== a flow, 80
+[38;5;243m+[m  [1;38;5;208mnew app[m
+[38;5;243m|[m
+[38;5;249mo[m  [38;5;249mProject name[m   my-app
+[38;5;249mo[m  [38;5;249mDatabase[m       SQLite
+[38;5;243m|[m
+[38;5;208m*[m  [1mWhich region?[m
+[38;5;208m|[m  [38;5;208m(*)[m [1mFrankfurt[m  [38;5;249m12 ms[m
+[38;5;208m|[m  [38;5;249m( )[m Paris      [38;5;249m19 ms[m
+[38;5;208m|[m  [38;5;249m( )[m London     [38;5;249m24 ms[m
+[38;5;208m|[m  [38;5;249m( )[m Virginia   [38;5;249m96 ms[m
+[38;5;208m|[m
+[38;5;208m+[m  [38;5;249mup/down[m [38;5;248mmove[m [38;5;243m-[m [38;5;249menter[m [38;5;248mselect[m [38;5;243m-[m [38;5;249mshift+tab[m [38;5;248mback[m [38;5;243m-[m [38;5;249m/[m [38;5;248mfilter[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+== a flow, a wrong answer, 80
+[38;5;243m+[m  [1;38;5;208mnew app[m
+[38;5;243m|[m
+[38;5;221m![m  [1mProject name[m
+[38;5;221m|[m  my app
+[38;5;221m+[m  [38;5;221mNo spaces. Try my-app[m
+== a flow with little room, 80
+[38;5;243m+[m  [1;38;5;208mnew app[m
+[38;5;243m|[m  [38;5;249m~ 3 answered before[m
+[38;5;249mo[m  [38;5;249mWhich region?[m       Paris
+[38;5;249mo[m  [38;5;249mWhat to add?[m        Tests, Linter
+[38;5;208m*[m  [1mCreate it?[m
+[38;5;208m|[m
+[38;5;208m|[m  [38;5;254;48;5;240m   Yes   [m  [1;38;5;233;48;5;208m > No   [m
+[38;5;208m|[m
+[38;5;208m+[m  [38;5;249my/n[m [38;5;248manswer[m [38;5;243m-[m [38;5;249menter[m [38;5;248mselect[m [38;5;243m-[m [38;5;249mshift+tab[m [38;5;248mback[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+== a flow given up, 80
+[38;5;243m+[m  [1;38;5;208mnew app[m
+[38;5;243m|[m
+[38;5;249mo[m  [38;5;249mProject name[m   my-app
+[38;5;243m|[m
+[38;5;249m=[m  [38;5;249mDatabase[m
+[38;5;243m|[m  [38;5;249mcancelled[m
+== work after a flow, 80
+[38;5;78mo[m  [38;5;249mCreate it?[m
+[38;5;243m|[m  Yes
+[38;5;243m|[m
+[38;5;78mv[m  Write the files   [38;5;249m1.0 s[m
+[38;5;208m-[m  Install packages  [38;5;249m2.0 s[m
+[38;5;243m|[m  [38;5;208m>[m  runtime  [38;5;208m#########[38;5;243m....[m   72%  13.0 MiB of 18.0 MiB
+== after it, 80
+[38;5;78mo[m  [38;5;249mCreate it?[m
+[38;5;243m|[m  Yes
+[38;5;78mv[m  Write the files   [38;5;249m1.0 s[m
+[38;5;78mv[m  Install packages  [38;5;249m2.0 s[m
+[38;5;243m|[m  [38;5;78mv[m  runtime        [38;5;249m2.0 s  18.0 MiB[m
+[38;5;243m|[m
+[38;5;78m+[m  [1mCreated my-app[m
+
+   cd my-app
+   zest dev
+== after it, a failure, 80
+[38;5;78mo[m  [38;5;249mCreate it?[m
+[38;5;243m|[m  Yes
+[38;5;243m|[m
+[38;5;210mx[m  Install packages  [38;5;249m2.0 s[m  [38;5;210mno answer[m
+[38;5;243m|[m
+[38;5;210mx[m  [1mNothing was created[m
+   Is the network there?
+== a board higher than its window, 80
+[38;5;78mv[m  migrate  [38;5;249m1.0 s[m
+[38;5;210mx[m  notify   [38;5;249m1.0 s[m  [38;5;210mno answer[m
+[38;5;208m-[m  web      [38;5;249m2.0 s[m
+[38;5;208m-[m  worker   [38;5;249m2.0 s[m
+[38;5;249m~  5 more[m
+== at work, 80
+[38;5;78mo[m  [38;5;249mRegion[m
+[38;5;243m|[m  Frankfurt
+[38;5;243m|[m
+[38;5;208m\[m  [1mInstalling packages[m  [38;5;249m12/40  3s[m
+[38;5;243m|[m
+[38;5;243m|[m  web     [38;5;208m############################.[38;5;243m...........[m  72%
+[38;5;243m|[m  worker  [38;5;208m############[38;5;243m............................[m  31%
+== a board (ui.Multi), 80
+[38;5;78mv[m  Build           [38;5;249m2.0 s[m  [38;5;249m3 layers cut[m
+[38;5;210mx[m  Health check    [38;5;249m3.0 s[m  [38;5;210mno answer on :8080[m
+[38;5;208m\[m  Upload          [38;5;249m3.0 s[m
+   [38;5;208m>[m  web     [38;5;208m##########[38;5;243m....[m   72%  131 MiB of 180 MiB
+   [38;5;78mv[m  worker       [38;5;249m2.0 s  20.0 MiB[m
+[38;5;208m*[m  Switch traffic  [38;5;249m0 ms[m
+== done, and what went wrong, 80
+[38;5;78mv[m  Build            [38;5;249m2.1s[m
+[38;5;78mv[m  Upload web       [38;5;249m18.4 MB in 3.0s[m
+[38;5;221m![m  Health check     [38;5;249mslow: 1.8s[m
+[38;5;210mx[m  Start worker     [38;5;249mexit 1[m
+[38;5;249m=[m  Switch traffic   [38;5;249mnot run[m
+[38;5;249m.[m  Clean up         [38;5;249mwaiting[m
+
+[1;38;5;210merror[m  worker stopped: DATABASE_URL is not set
+       [38;5;249mset[m [38;5;249mit,[m [38;5;249mthen[m [38;5;249mrun[m [38;5;249mthe[m [38;5;249mdeploy[m [38;5;249magain:[m
+       [1mapp env set DATABASE_URL=...[m
+== a full screen (ui.Stack, Tabs, Split), 80
+ [1;38;5;254;48;5;237m app [m [38;5;249mprod[m                                                           [38;5;78mv[m healthy
+[38;5;208m-[1m> Services [22m------------[38;5;243m+--[38;5;249m Logs [38;5;243m-----------------------------------------------[m
+   api           [38;5;78mv[m up   [38;5;243m|[m [38;5;249m12:01:07[m [38;5;111minfo[m worker starting
+   web           [38;5;78mv[m up   [38;5;243m|[m [38;5;249m12:01:07[m [38;5;221mwarn[m DATABASE_URL is empty
+[38;5;254;48;5;237m > worker        [38;5;210mx[38;5;254m down [0;38;5;243m|[m [38;5;249m12:01:08[m [38;5;210mfail[m exit status 1
+   cron          [38;5;249m.[m idle [38;5;243m|[m [38;5;249m12:01:09[m [38;5;111minfo[m restart in 5s
+                        [38;5;243m|[m [38;5;249m12:01:14[m [38;5;111minfo[m worker starting
+[38;5;243m------------------------+-------------------------------------------------------[m
+ [38;5;249mup/down[m [38;5;248mmove[m [38;5;243m-[m [38;5;249m/[m [38;5;248mfilter[m [38;5;243m-[m [38;5;249mtab[m [38;5;248mpane[m [38;5;243m-[m [38;5;249m1-2[m [38;5;248mtab[m                            [38;5;249m?[m [38;5;248mhelp[m
+== panes in panes, 80
+ [1;38;5;254;48;5;237m app [m [38;5;249mprod[m                                                           [38;5;78mv[m healthy
+[38;5;243m--[38;5;249m Services [38;5;243m----------------------------+[38;5;208m-[1m> Logs [22m-------------------------------[m
+   api                           [38;5;78mv[m up   [38;5;243m|[m [38;5;111minfo[m worker starting
+   web                           [38;5;78mv[m up   [38;5;243m|[m [38;5;221mwarn[m DATABASE_URL is empty
+[38;5;254;48;5;237m > worker                        [38;5;210mx[38;5;254m down [0;38;5;243m|[m [38;5;210mfail[m exit status 1
+   cron                          [38;5;249m.[m idle [38;5;243m|[m [38;5;111minfo[m restart in 5s
+                                        [38;5;243m+--[38;5;249m CPU [38;5;243m------------+--[38;5;249m Memory [38;5;243m---------[m
+                                        [38;5;243m|[m [38;5;111minfo[m worker start~[38;5;243m|[m [38;5;111minfo[m worker start~
+                                        [38;5;243m|[m [38;5;221mwarn[m DATABASE_URL~[38;5;243m|[m [38;5;221mwarn[m DATABASE_URL~
+                                        [38;5;243m|[m [38;5;210mfail[m exit status 1[38;5;243m|[m [38;5;210mfail[m exit status 1
+[38;5;243m----------------------------------------+-------------------+-------------------[m
+ [38;5;249mtab[m [38;5;248mpane[m [38;5;243m-[m [38;5;249m1-2[m [38;5;248mtab[m                                                      [38;5;249m?[m [38;5;248mhelp[m
+== a dialog, 80
+[38;5;241m [48;5;237m app [49m prod                                                           v healthy[m
+[38;5;241m-- Services ------------+-- Logs -----------------------------------------------[m
+[38;5;241m   api  [38;5;254;48;5;237m                                                                [m
+[38;5;241m   web  [38;5;254;48;5;237m  [1;38;5;208mStop worker?[22;38;5;254m                                                  [m
+[38;5;241;48;5;237m >      [38;5;254m                                                                [m
+[38;5;241m   cron [38;5;254;48;5;237m  It is answering 3 requests.                                   [m
+[38;5;241m        [38;5;254;48;5;237m                                                                [m
+[38;5;241m        [38;5;254;48;5;237m  [48;5;240m   Stop   [48;5;237m  [1;38;5;233;48;5;208m > Keep   [0;38;5;254;48;5;237m                                        [m
+[38;5;241m        [38;5;254;48;5;237m                                                                [m
+[38;5;241m                        |[m
+[38;5;241m------------------------+-------------------------------------------------------[m
+ [38;5;249my[m [38;5;248myes[m [38;5;243m-[m [38;5;249mn[m [38;5;248mno[m [38;5;243m-[m [38;5;249mtab[m [38;5;248mother[m [38;5;243m-[m [38;5;249menter[m [38;5;248mselect[m                                 [38;5;249m?[m [38;5;248mhelp[m
+== the keys, 80
+[38;5;241m [48;5;237m app [49m prod                                                           v healthy[m
+[38;5;241m--      [38;5;254;48;5;237m                                                                [m
+[38;5;241m   api  [38;5;254;48;5;237m  [1;38;5;208mKeys[22;38;5;254m                                                          [m
+[38;5;241m   web  [38;5;254;48;5;237m                                                                [m
+[38;5;241;48;5;237m >      [38;5;254m  [1mup/down[22m  move                                                 [m
+[38;5;241m   cron [38;5;254;48;5;237m  [1m/[22m        filter                                               [m
+[38;5;241m        [38;5;254;48;5;237m  [1mtab[22m      pane                                                 [m
+[38;5;241m        [38;5;254;48;5;237m  [1mz[22m        zoom                                                 [m
+[38;5;241m        [38;5;254;48;5;237m  [1m< >[22m      width                                                [m
+[38;5;241m        [38;5;254;48;5;237m  [1m1-2[22m      tab                                                  [m
+[38;5;241m        [38;5;254;48;5;237m  [1m][22m        next tab                                             [m
+[38;5;241m        [38;5;254;48;5;237m  [1m[[22m        tab before                                           [m
+[38;5;241m        [38;5;254;48;5;237m                                                                [m
+[38;5;241m                        |[m
+[38;5;241m------------------------+-------------------------------------------------------[m
+ [38;5;249mesc[m [38;5;248mclose[m
+== messages (ui.Toast), 80
+ [1;38;5;254;48;5;237m app [m [38;5;249mprod[m                                                           [38;5;78mv[m healthy
+[38;5;208m-[1m> Services [22m------------[38;5;243m+--[38;5;249m Logs [38;5;243m-----------------------------------------------[m
+   api           [38;5;78mv[m up   [38;5;243m|[m [38;5;249m12:01:07[m [38;5;111minfo[m worker starting
+   web           [38;5;78mv[m up   [38;5;243m|[m [38;5;249m12:01:07[m [38;5;221mwarn[m DATABASE_URL is empty
+[38;5;254;48;5;237m > worker        [38;5;210mx[38;5;254m down [0;38;5;243m|[m [38;5;249m12:01:08[m [38;5;210mfail[m exit status 1
+   cron          [38;5;249m.[m idle [38;5;243m|[m [38;5;249m12:01[38;5;254;48;5;237m [38;5;210mx[38;5;254m worker: exit status 1, not started again     [m
+                        [38;5;243m|[m [38;5;249m12:01[38;5;254;48;5;237m   after 5 tries in a minute                    [m
+[38;5;243m------------------------+-------------------------------------[38;5;254;48;5;237m [38;5;78mv[38;5;254m api restarted [0;38;5;243m-[m
+ [38;5;249mup/down[m [38;5;248mmove[m [38;5;243m-[m [38;5;249m/[m [38;5;248mfilter[m [38;5;243m-[m [38;5;249mtab[m [38;5;248mpane[m [38;5;243m-[m [38;5;249m1-2[m [38;5;248mtab[m                            [38;5;249m?[m [38;5;248mhelp[m
+== logs (ui.LogView), 80
+[38;5;254;48;5;237m [1mlogs web[22m                                                               [38;5;249m7 lines[38;5;254m [m
+[38;5;249m12:01:01 [mlistening on :8080
+[38;5;249m12:01:02 [mGET /[38;5;254;48;5;237mitems[m 200 12ms
+[38;5;221m12:01:03 [mDATABASE_URL is empty
+[38;5;249m12:01:04 [mGET /users 200 9ms
+[38;5;249m12:01:05 [mGET /[38;5;254;48;5;237mitems[m 200 11ms
+[38;5;243m--[m [38;5;249mthe follow began again[m [38;5;243m--[m
+[38;5;221m12:02:07 [mGET /[38;5;254;48;5;237mitems[m 500 3ms
+[38;5;221mo[m [38;5;221mpaused[m                           q [38;5;248mquit[m [38;5;243m-[m / [38;5;248msearch[m [38;5;243m-[m p [38;5;248mpause[m [38;5;243m-[m w [38;5;248mwrap[m [38;5;243m-[m ? [38;5;248mkeys[m
+== a dashboard (ui.Dash), 80
+[38;5;254;48;5;237m [1mstatus[22m  [38;5;78mv[38;5;254m healthy  [38;5;245m___#.__[38;5;254m 11 ms  [38;5;249mevery 2 s[38;5;254m                                    [m
+  [38;5;249mSERVICE[m  [38;5;249mSTATE[m  [38;5;249mCPU[m  [38;5;249mNOTE[m
+  api      up     12%  release 41 since this morning
+  web      up      3%
+  worker   down    0%  exit status 1, restarted 4 times
+
+
+
+                                                q [38;5;248mquit[m [38;5;243m-[m up/down [38;5;248mscroll[m [38;5;243m-[m ? [38;5;248mkeys[m
+== the colours, 80
+[1;38;5;208m*[m  accent    [1;38;5;208mthe one place to look at[m
+[38;5;78mv[m  ok        [38;5;78mdone[m
+[38;5;221m![m  warn      [38;5;221mneeds a look[m
+[38;5;210mx[m  fail      [38;5;210mwent wrong[m
+[38;5;111m-[m  info      [38;5;111mfor a log's words[m
+[38;5;249mo[m  muted     [38;5;249mmay be skipped[m
+[38;5;243m|[m  border
+[38;5;254;48;5;237m>[m  selected  [38;5;254;48;5;237mthe row chosen[m
+[38;5;254;48;5;237m [m  surface   [38;5;254;48;5;237ma panel over the rest[m
+== a question, 120
+[38;5;243m+[m  [1mnew app[m
+[38;5;243m|[m
+[38;5;78mo[m  [38;5;249mProject name[m
+[38;5;243m|[m  my-app
+[38;5;243m|[m
+[38;5;78mo[m  [38;5;249mDatabase[m
+[38;5;243m|[m  Postgres
+[38;5;243m|[m
+[38;5;208m*[m  [1mWhich region?[m
+[38;5;208m|[m  [38;5;208m(*)[m [1mFrankfurt[m  [38;5;249m12 ms[m
+[38;5;208m|[m  [38;5;249m( )[m Paris      [38;5;249m19 ms[m
+[38;5;208m|[m  [38;5;249m( )[m London     [38;5;249m24 ms[m
+[38;5;208m|[m  [38;5;249m( )[m Virginia   [38;5;249m96 ms[m
+[38;5;208m+[m  [38;5;249mup/down[m [38;5;248mmove[m [38;5;243m-[m [38;5;249menter[m [38;5;248mselect[m [38;5;243m-[m [38;5;249m/[m [38;5;248mfilter[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+== an answer refused, 120
+[38;5;221m![m  [1mProject name[m
+[38;5;221m|[m  my app[38;5;208m_[m
+[38;5;221m+[m  [38;5;221mNo spaces. Try my-app[m
+== any of many, 120
+[38;5;208m*[m  [1mWhat to add?[m
+[38;5;208m|[m   [38;5;208m[x][m Tests            [38;5;249mruns on every push[m
+[38;5;208m|[m [38;5;208m>[m [38;5;249m[ ][m [1mLinter[m
+[38;5;208m|[m   [38;5;208m[x][m Docker image     [38;5;249m42 MB[m
+[38;5;208m|[m   [38;5;249m[ ][m Preview deploys
+[38;5;208m+[m  [38;5;249mup/down[m [38;5;248mmove[m [38;5;243m-[m [38;5;249mspace[m [38;5;248mtoggle[m [38;5;243m-[m [38;5;249menter[m [38;5;248mconfirm[m [38;5;243m-[m [38;5;249ma[m [38;5;248mall[m [38;5;243m-[m [38;5;249m/[m [38;5;248mfilter[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+== yes or no, 120
+[38;5;249mo[m  [38;5;249mDeploy web to prod?[m
+[38;5;243m|[m  Yes
+[38;5;243m|[m
+[38;5;249m=[m  [38;5;249mDeploy web to prod?[m
+[38;5;243m|[m  [38;5;249mcancelled[m
+[38;5;243m|[m
+[38;5;208m*[m  [1mDeploy web to prod?[m
+[38;5;208m|[m  [38;5;254;48;5;240m   Yes   [m  [1;38;5;233;48;5;208m > No   [m
+[38;5;208m+[m  [38;5;249my/n[m [38;5;248manswer[m [38;5;243m-[m [38;5;249menter[m [38;5;248mselect[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+== a list filtered, 120
+[38;5;208m*[m  [1mWhich region?[m
+[38;5;208m|[m  [38;5;208m/[m PA   [38;5;249m4 of 7[m
+[38;5;208m|[m  [38;5;249m( )[m Paris       [38;5;249m19 ms[m
+[38;5;208m|[m  [38;5;208m(*)[m [1mSao Paulo[m   [38;5;249m210 ms[m
+[38;5;208m|[m   [38;5;249m=[m  [38;5;249mParamaribo[m  [38;5;249mno room left[m
+[38;5;208m|[m  [38;5;249m( )[m Sparta
+[38;5;208m|[m
+[38;5;208m|[m
+[38;5;208m|[m
+[38;5;208m+[m  [38;5;249mup/down[m [38;5;248mmove[m [38;5;243m-[m [38;5;249menter[m [38;5;248mselect[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mno filter[m
+== too few chosen, 120
+[38;5;249mo[m  [38;5;249mWhat to add?[m
+[38;5;243m|[m  Tests, Docker image
+[38;5;243m|[m
+[38;5;221m![m  [1mWhat to add?[m
+[38;5;221m|[m [38;5;208m>[m [38;5;249m[ ][m [1mTests[m
+[38;5;221m|[m    [38;5;249m=[m  [38;5;249mLinter[m        [38;5;249mneeds a licence[m
+[38;5;221m|[m   [38;5;249m[ ][m Docker image
+[38;5;221m+[m  [38;5;221mChoose at least 1[m
+== off, and hidden, 120
+[38;5;208m*[m  [1mWhich size?[m
+[38;5;208m|[m  [38;5;249m( )[m Small
+[38;5;208m|[m   [38;5;208m>[m  [38;5;249mLarge, dedicated[m  [38;5;249mnot in this region[m
+[38;5;208m|[m
+[38;5;208m+[m  [38;5;249mup/down[m [38;5;248mmove[m [38;5;243m-[m [38;5;249m/[m [38;5;248mfilter[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+[38;5;243m|[m
+[38;5;208m*[m  [1mWhat to add?[m
+[38;5;208m|[m  [38;5;208m/[m li   [38;5;249m1 of 3[m
+[38;5;208m|[m [38;5;208m>[m [38;5;249m[ ][m [1mLinter[m
+[38;5;208m|[m
+[38;5;208m+[m  [38;5;249m1 chosen[m [38;5;243m-[m [38;5;249mspace[m [38;5;248mtoggle[m [38;5;243m-[m [38;5;249menter[m [38;5;248mconfirm[m [38;5;243m-[m [38;5;249ma[m [38;5;248mall[m [38;5;243m-[m [38;5;249m/[m [38;5;248mfilter[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mno filter[m
+== a flow, 120
+[38;5;243m+[m  [1;38;5;208mnew app[m
+[38;5;243m|[m
+[38;5;249mo[m  [38;5;249mProject name[m   my-app
+[38;5;249mo[m  [38;5;249mDatabase[m       SQLite
+[38;5;243m|[m
+[38;5;208m*[m  [1mWhich region?[m
+[38;5;208m|[m  [38;5;208m(*)[m [1mFrankfurt[m  [38;5;249m12 ms[m
+[38;5;208m|[m  [38;5;249m( )[m Paris      [38;5;249m19 ms[m
+[38;5;208m|[m  [38;5;249m( )[m London     [38;5;249m24 ms[m
+[38;5;208m|[m  [38;5;249m( )[m Virginia   [38;5;249m96 ms[m
+[38;5;208m|[m
+[38;5;208m+[m  [38;5;249mup/down[m [38;5;248mmove[m [38;5;243m-[m [38;5;249menter[m [38;5;248mselect[m [38;5;243m-[m [38;5;249mshift+tab[m [38;5;248mback[m [38;5;243m-[m [38;5;249m/[m [38;5;248mfilter[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+== a flow, a wrong answer, 120
+[38;5;243m+[m  [1;38;5;208mnew app[m
+[38;5;243m|[m
+[38;5;221m![m  [1mProject name[m
+[38;5;221m|[m  my app
+[38;5;221m+[m  [38;5;221mNo spaces. Try my-app[m
+== a flow with little room, 120
+[38;5;243m+[m  [1;38;5;208mnew app[m
+[38;5;243m|[m  [38;5;249m~ 3 answered before[m
+[38;5;249mo[m  [38;5;249mWhich region?[m       Paris
+[38;5;249mo[m  [38;5;249mWhat to add?[m        Tests, Linter
+[38;5;208m*[m  [1mCreate it?[m
+[38;5;208m|[m
+[38;5;208m|[m  [38;5;254;48;5;240m   Yes   [m  [1;38;5;233;48;5;208m > No   [m
+[38;5;208m|[m
+[38;5;208m+[m  [38;5;249my/n[m [38;5;248manswer[m [38;5;243m-[m [38;5;249menter[m [38;5;248mselect[m [38;5;243m-[m [38;5;249mshift+tab[m [38;5;248mback[m [38;5;243m-[m [38;5;249mesc[m [38;5;248mcancel[m
+== a flow given up, 120
+[38;5;243m+[m  [1;38;5;208mnew app[m
+[38;5;243m|[m
+[38;5;249mo[m  [38;5;249mProject name[m   my-app
+[38;5;243m|[m
+[38;5;249m=[m  [38;5;249mDatabase[m
+[38;5;243m|[m  [38;5;249mcancelled[m
+== work after a flow, 120
+[38;5;78mo[m  [38;5;249mCreate it?[m
+[38;5;243m|[m  Yes
+[38;5;243m|[m
+[38;5;78mv[m  Write the files   [38;5;249m1.0 s[m
+[38;5;208m-[m  Install packages  [38;5;249m2.0 s[m
+[38;5;243m|[m  [38;5;208m>[m  runtime  [38;5;208m#####################.[38;5;243m........[m   72%  13.0 MiB of 18.0 MiB
+== after it, 120
+[38;5;78mo[m  [38;5;249mCreate it?[m
+[38;5;243m|[m  Yes
+[38;5;78mv[m  Write the files   [38;5;249m1.0 s[m
+[38;5;78mv[m  Install packages  [38;5;249m2.0 s[m
+[38;5;243m|[m  [38;5;78mv[m  runtime        [38;5;249m2.0 s  18.0 MiB[m
+[38;5;243m|[m
+[38;5;78m+[m  [1mCreated my-app[m
+
+   cd my-app
+   zest dev
+== after it, a failure, 120
+[38;5;78mo[m  [38;5;249mCreate it?[m
+[38;5;243m|[m  Yes
+[38;5;243m|[m
+[38;5;210mx[m  Install packages  [38;5;249m2.0 s[m  [38;5;210mno answer[m
+[38;5;243m|[m
+[38;5;210mx[m  [1mNothing was created[m
+   Is the network there?
+== a board higher than its window, 120
+[38;5;78mv[m  migrate  [38;5;249m1.0 s[m
+[38;5;210mx[m  notify   [38;5;249m1.0 s[m  [38;5;210mno answer[m
+[38;5;208m-[m  web      [38;5;249m2.0 s[m
+[38;5;208m-[m  worker   [38;5;249m2.0 s[m
+[38;5;249m~  5 more[m
+== at work, 120
+[38;5;78mo[m  [38;5;249mRegion[m
+[38;5;243m|[m  Frankfurt
+[38;5;243m|[m
+[38;5;208m\[m  [1mInstalling packages[m  [38;5;249m12/40  3s[m
+[38;5;243m|[m
+[38;5;243m|[m  web     [38;5;208m############################.[38;5;243m...........[m  72%
+[38;5;243m|[m  worker  [38;5;208m############[38;5;243m............................[m  31%
+== a board (ui.Multi), 120
+[38;5;78mv[m  Build           [38;5;249m2.0 s[m  [38;5;249m3 layers cut[m
+[38;5;210mx[m  Health check    [38;5;249m3.0 s[m  [38;5;210mno answer on :8080[m
+[38;5;208m\[m  Upload          [38;5;249m3.0 s[m
+   [38;5;208m>[m  web     [38;5;208m#####################.[38;5;243m........[m   72%  131 MiB of 180 MiB
+   [38;5;78mv[m  worker       [38;5;249m2.0 s  20.0 MiB[m
+[38;5;208m*[m  Switch traffic  [38;5;249m0 ms[m
+== done, and what went wrong, 120
+[38;5;78mv[m  Build            [38;5;249m2.1s[m
+[38;5;78mv[m  Upload web       [38;5;249m18.4 MB in 3.0s[m
+[38;5;221m![m  Health check     [38;5;249mslow: 1.8s[m
+[38;5;210mx[m  Start worker     [38;5;249mexit 1[m
+[38;5;249m=[m  Switch traffic   [38;5;249mnot run[m
+[38;5;249m.[m  Clean up         [38;5;249mwaiting[m
+
+[1;38;5;210merror[m  worker stopped: DATABASE_URL is not set
+       [38;5;249mset[m [38;5;249mit,[m [38;5;249mthen[m [38;5;249mrun[m [38;5;249mthe[m [38;5;249mdeploy[m [38;5;249magain:[m
+       [1mapp env set DATABASE_URL=...[m
+== a full screen (ui.Stack, Tabs, Split), 120
+ [1;38;5;254;48;5;237m app [m [38;5;249mprod[m                                                                                                   [38;5;78mv[m healthy
+[38;5;208m-[1m> Services [22m------------[38;5;243m+--[38;5;249m Logs [38;5;243m---------------------------------------------------------------------------------------[m
+   api           [38;5;78mv[m up   [38;5;243m|[m [38;5;249m12:01:07[m [38;5;111minfo[m worker starting
+   web           [38;5;78mv[m up   [38;5;243m|[m [38;5;249m12:01:07[m [38;5;221mwarn[m DATABASE_URL is empty
+[38;5;254;48;5;237m > worker        [38;5;210mx[38;5;254m down [0;38;5;243m|[m [38;5;249m12:01:08[m [38;5;210mfail[m exit status 1
+   cron          [38;5;249m.[m idle [38;5;243m|[m [38;5;249m12:01:09[m [38;5;111minfo[m restart in 5s
+                        [38;5;243m|[m [38;5;249m12:01:14[m [38;5;111minfo[m worker starting
+[38;5;243m------------------------+-----------------------------------------------------------------------------------------------[m
+ [38;5;249mup/down[m [38;5;248mmove[m [38;5;243m-[m [38;5;249m/[m [38;5;248mfilter[m [38;5;243m-[m [38;5;249mtab[m [38;5;248mpane[m [38;5;243m-[m [38;5;249m1-2[m [38;5;248mtab[m                                                                    [38;5;249m?[m [38;5;248mhelp[m
+== panes in panes, 120
+ [1;38;5;254;48;5;237m app [m [38;5;249mprod[m                                                                                                   [38;5;78mv[m healthy
+[38;5;243m--[38;5;249m Services [38;5;243m------------------------------------------------+[38;5;208m-[1m> Logs [22m---------------------------------------------------[m
+   api                                               [38;5;78mv[m up   [38;5;243m|[m [38;5;249m12:01:07[m [38;5;111minfo[m worker starting
+   web                                               [38;5;78mv[m up   [38;5;243m|[m [38;5;249m12:01:07[m [38;5;221mwarn[m DATABASE_URL is empty
+[38;5;254;48;5;237m > worker                                            [38;5;210mx[38;5;254m down [0;38;5;243m|[m [38;5;249m12:01:08[m [38;5;210mfail[m exit status 1
+   cron                                              [38;5;249m.[m idle [38;5;243m|[m [38;5;249m12:01:09[m [38;5;111minfo[m restart in 5s
+                                                            [38;5;243m+--[38;5;249m CPU [38;5;243m----------------------+--[38;5;249m Memory [38;5;243m-------------------[m
+                                                            [38;5;243m|[m [38;5;111minfo[m worker starting        [38;5;243m|[m [38;5;111minfo[m worker starting
+                                                            [38;5;243m|[m [38;5;221mwarn[m DATABASE_URL is empty  [38;5;243m|[m [38;5;221mwarn[m DATABASE_URL is empty
+                                                            [38;5;243m|[m [38;5;210mfail[m exit status 1          [38;5;243m|[m [38;5;210mfail[m exit status 1
+[38;5;243m------------------------------------------------------------+-----------------------------+-----------------------------[m
+ [38;5;249mtab[m [38;5;248mpane[m [38;5;243m-[m [38;5;249m1-2[m [38;5;248mtab[m                                                                                              [38;5;249m?[m [38;5;248mhelp[m
+== a dialog, 120
+[38;5;241m [48;5;237m app [49m prod                                                                                                   v healthy[m
+[38;5;241m-- Services ------------+-- Logs ---------------------------------------------------------------------------------------[m
+[38;5;241m   api           v up   |   [38;5;254;48;5;237m                                                                [m
+[38;5;241m   web           v up   |   [38;5;254;48;5;237m  [1;38;5;208mStop worker?[22;38;5;254m                                                  [m
+[38;5;241;48;5;237m > worker        x down [49m|   [38;5;254;48;5;237m                                                                [m
+[38;5;241m   cron          . idle |   [38;5;254;48;5;237m  It is answering 3 requests.                                   [m
+[38;5;241m                        |   [38;5;254;48;5;237m                                                                [m
+[38;5;241m                        |   [38;5;254;48;5;237m  [48;5;240m   Stop   [48;5;237m  [1;38;5;233;48;5;208m > Keep   [0;38;5;254;48;5;237m                                        [m
+[38;5;241m                        |   [38;5;254;48;5;237m                                                                [m
+[38;5;241m                        |[m
+[38;5;241m------------------------+-----------------------------------------------------------------------------------------------[m
+ [38;5;249my[m [38;5;248myes[m [38;5;243m-[m [38;5;249mn[m [38;5;248mno[m [38;5;243m-[m [38;5;249mtab[m [38;5;248mother[m [38;5;243m-[m [38;5;249menter[m [38;5;248mselect[m                                                                         [38;5;249m?[m [38;5;248mhelp[m
+== the keys, 120
+[38;5;241m [48;5;237m app [49m prod                                                                                                   v healthy[m
+[38;5;241m-- Services ------------+-- [38;5;254;48;5;237m                                                                [m
+[38;5;241m   api           v up   |   [38;5;254;48;5;237m  [1;38;5;208mKeys[22;38;5;254m                                                          [m
+[38;5;241m   web           v up   |   [38;5;254;48;5;237m                                                                [m
+[38;5;241;48;5;237m > worker        x down [49m|   [38;5;254;48;5;237m  [1mup/down[22m  move                                                 [m
+[38;5;241m   cron          . idle |   [38;5;254;48;5;237m  [1m/[22m        filter                                               [m
+[38;5;241m                        |   [38;5;254;48;5;237m  [1mtab[22m      pane                                                 [m
+[38;5;241m                        |   [38;5;254;48;5;237m  [1mz[22m        zoom                                                 [m
+[38;5;241m                        |   [38;5;254;48;5;237m  [1m< >[22m      width                                                [m
+[38;5;241m                        |   [38;5;254;48;5;237m  [1m1-2[22m      tab                                                  [m
+[38;5;241m                        |   [38;5;254;48;5;237m  [1m][22m        next tab                                             [m
+[38;5;241m                        |   [38;5;254;48;5;237m  [1m[[22m        tab before                                           [m
+[38;5;241m                        |   [38;5;254;48;5;237m                                                                [m
+[38;5;241m                        |[m
+[38;5;241m------------------------+-----------------------------------------------------------------------------------------------[m
+ [38;5;249mesc[m [38;5;248mclose[m
+== messages (ui.Toast), 120
+ [1;38;5;254;48;5;237m app [m [38;5;249mprod[m                                                                                                   [38;5;78mv[m healthy
+[38;5;208m-[1m> Services [22m------------[38;5;243m+--[38;5;249m Logs [38;5;243m---------------------------------------------------------------------------------------[m
+   api           [38;5;78mv[m up   [38;5;243m|[m [38;5;249m12:01:07[m [38;5;111minfo[m worker starting
+   web           [38;5;78mv[m up   [38;5;243m|[m [38;5;249m12:01:07[m [38;5;221mwarn[m DATABASE_URL is empty
+[38;5;254;48;5;237m > worker        [38;5;210mx[38;5;254m down [0;38;5;243m|[m [38;5;249m12:01:08[m [38;5;210mfail[m exit status 1
+   cron          [38;5;249m.[m idle [38;5;243m|[m [38;5;249m12:01:09[m [38;5;111minfo[m restart in 5s                  [38;5;254;48;5;237m [38;5;210mx[38;5;254m worker: exit status 1, not started again     [m
+                        [38;5;243m|[m [38;5;249m12:01:14[m [38;5;111minfo[m worker starting                [38;5;254;48;5;237m   after 5 tries in a minute                    [m
+[38;5;243m------------------------+-----------------------------------------------------------------------------[38;5;254;48;5;237m [38;5;78mv[38;5;254m api restarted [0;38;5;243m-[m
+ [38;5;249mup/down[m [38;5;248mmove[m [38;5;243m-[m [38;5;249m/[m [38;5;248mfilter[m [38;5;243m-[m [38;5;249mtab[m [38;5;248mpane[m [38;5;243m-[m [38;5;249m1-2[m [38;5;248mtab[m                                                                    [38;5;249m?[m [38;5;248mhelp[m
+== logs (ui.LogView), 120
+[38;5;254;48;5;237m [1mlogs web[22m                                                                                                       [38;5;249m7 lines[38;5;254m [m
+[38;5;249m12:01:01 [mlistening on :8080
+[38;5;249m12:01:02 [mGET /[38;5;254;48;5;237mitems[m 200 12ms
+[38;5;221m12:01:03 [mDATABASE_URL is empty
+[38;5;249m12:01:04 [mGET /users 200 9ms
+[38;5;249m12:01:05 [mGET /[38;5;254;48;5;237mitems[m 200 11ms
+[38;5;243m--[m [38;5;249mthe follow began again[m [38;5;243m--[m
+[38;5;221m12:02:07 [mGET /[38;5;254;48;5;237mitems[m 500 3ms
+[38;5;221mo[m [38;5;221mpaused[m                                                                   q [38;5;248mquit[m [38;5;243m-[m / [38;5;248msearch[m [38;5;243m-[m p [38;5;248mpause[m [38;5;243m-[m w [38;5;248mwrap[m [38;5;243m-[m ? [38;5;248mkeys[m
+== a dashboard (ui.Dash), 120
+[38;5;254;48;5;237m [1mstatus[22m  [38;5;78mv[38;5;254m healthy  [38;5;245m___#.__[38;5;254m 11 ms  [38;5;249mevery 2 s[38;5;254m                                                                            [m
+  [38;5;249mSERVICE[m  [38;5;249mSTATE[m  [38;5;249mCPU[m  [38;5;249mNOTE[m
+  api      up     12%  release 41 since this morning
+  web      up      3%
+  worker   down    0%  exit status 1, restarted 4 times
+
+
+
+                                                                                        q [38;5;248mquit[m [38;5;243m-[m up/down [38;5;248mscroll[m [38;5;243m-[m ? [38;5;248mkeys[m
+== the colours, 120
+[1;38;5;208m*[m  accent    [1;38;5;208mthe one place to look at[m
+[38;5;78mv[m  ok        [38;5;78mdone[m
+[38;5;221m![m  warn      [38;5;221mneeds a look[m
+[38;5;210mx[m  fail      [38;5;210mwent wrong[m
+[38;5;111m-[m  info      [38;5;111mfor a log's words[m
+[38;5;249mo[m  muted     [38;5;249mmay be skipped[m
+[38;5;243m|[m  border
+[38;5;254;48;5;237m>[m  selected  [38;5;254;48;5;237mthe row chosen[m
+[38;5;254;48;5;237m [m  surface   [38;5;254;48;5;237ma panel over the rest[m

@@ -1,0 +1,74 @@
+$ app up --hots x
+app up: no such flag: --hots
+  did you mean --host?
+  try: app up --help
+{"error":{"code":"usage.unknown_flag","message":"app up: no such flag: --hots","at":"--hots","hint":"did you mean --host?","fix":"app up --help","retryable":false}}
+$ app dwon
+app: no such command: dwon
+  try: app --help
+{"error":{"code":"usage.unknown_command","message":"app: no such command: dwon","at":"dwon","fix":"app --help","retryable":false}}
+$ app volume lss
+app volume: no such command: lss
+  did you mean ls?
+  try: app volume --help
+{"error":{"code":"usage.unknown_command","message":"app volume: no such command: lss","at":"lss","hint":"did you mean ls?","fix":"app volume --help","retryable":false}}
+$ app up --host h --lanes 9
+app up: --lanes: refused: 9
+  wants: a whole number from 0 to 3
+  try: app up --help
+{"error":{"code":"usage.bad_value","message":"app up: --lanes: refused: 9","at":"--lanes","hint":"a whole number from 0 to 3","fix":"app up --help","retryable":false}}
+$ app up
+app up: --host is needed
+  wants: <server>
+  try: app up --help
+{"error":{"code":"usage.missing_flag","message":"app up: --host is needed","hint":"<server>","fix":"app up --help","retryable":false}}
+$ app logs
+app logs: <service> is needed
+  wants: the service
+  try: app logs --help
+{"error":{"code":"usage.missing_arg","message":"app logs: <service> is needed","hint":"the service","fix":"app logs --help","retryable":false}}
+$ app up --host h --format xml
+app up: --format: refused: xml
+  wants: one of text, json, jsonl
+  try: app up --help
+{"error":{"code":"usage.bad_value","message":"app up: --format: refused: xml","at":"--format","hint":"one of text, json, jsonl","fix":"app up --help","retryable":false}}
+$ app up -x
+app up: no such flag: -x
+  try: app up --help
+{"error":{"code":"usage.unknown_flag","message":"app up: no such flag: -x","at":"-x","fix":"app up --help","retryable":false}}
+$ app up -Hh -q -z
+app up: no such flag: -z
+  try: app up --help
+{"error":{"code":"usage.unknown_flag","message":"app up: no such flag: -z","at":"-z","fix":"app up --help","retryable":false}}
+$ app rollback --release 1 --release 2
+app rollback: --release given twice
+  try: app rollback --help
+{"error":{"code":"usage.repeated","message":"app rollback: --release given twice","at":"--release","fix":"app rollback --help","retryable":false}}
+$ app up --host h -i a -i b -i c -i d -i e
+app up: too many: -i
+  wants: at most 4 of them
+  try: app up --help
+{"error":{"code":"usage.too_many","message":"app up: too many: -i","at":"-i","hint":"at most 4 of them","fix":"app up --help","retryable":false}}
+$ app up --host h a b
+app up: an argument the command does not take: b
+  try: app up --help
+{"error":{"code":"usage.extra_arg","message":"app up: an argument the command does not take: b","at":"b","fix":"app up --help","retryable":false}}
+$ app up --host
+app up: --host needs a value
+  wants: <server>
+  try: app up --help
+{"error":{"code":"usage.no_value","message":"app up: --host needs a value","at":"--host","hint":"<server>","fix":"app up --help","retryable":false}}
+$ app volume rm --plan=x
+app volume rm: --plan: refused: x
+  wants: true or false
+  try: app volume rm --help
+{"error":{"code":"usage.bad_value","message":"app volume rm: --plan: refused: x","at":"--plan","hint":"true or false","fix":"app volume rm --help","retryable":false}}
+$ app secrets
+app secrets: a command is needed
+  try: app secrets --help
+{"error":{"code":"usage.no_command","message":"app secrets: a command is needed","fix":"app secrets --help","retryable":false}}
+$ app up --host ]0;pwned --lanes [2J
+app up: --lanes: refused: ?[2J
+  wants: a whole number from 0 to 3
+  try: app up --help
+{"error":{"code":"usage.bad_value","message":"app up: --lanes: refused: ?[2J","at":"--lanes","hint":"a whole number from 0 to 3","fix":"app up --help","retryable":false}}

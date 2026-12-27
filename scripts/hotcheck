@@ -1,0 +1,10 @@
+#!/bin/sh
+# hotcheck: the functions tagged //iskra:hot in the hot packages (scripts/hot.txt) make no call through an
+# interface or of a func value and hold no closure, defer, go statement or string(b) copy
+# (tools/cmd/hotcheck). The tagged functions are held to scripts/hot.list; a tag added
+# or taken off: scripts/hotcheck -update.
+set -eu
+cd "$(dirname "$0")/.."
+root=$PWD
+pkgs=$(go list $(grep -v '^#' scripts/hot.txt))
+exec go -C tools run ./cmd/hotcheck -C "$root" -list scripts/hot.list "$@" $pkgs

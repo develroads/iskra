@@ -1,0 +1,337 @@
+# Text as systems write it, for the tests of what is shown of text from outside: a locale, a kind, the text; what nobody sees is escaped.
+# From the Unicode CLDR 48, as macOS 27.3 has it (ICU 78.1, by JavaScript's Intl). (c) 1991-2026 Unicode, Inc.,
+# Unicode License V3: draw/LICENSE-UNICODE.
+ar	num-n	\u200e-1
+ar	num-n	\u200e-1,234.5
+ar	num-p	\u200e-100\u200e%\u200e
+ar	num-p	\u200e-123,450\u200e%\u200e
+ar	num-e	\u200e-1E0
+ar	num-e	\u200e-1.235E3
+ar	num-c	\u200e-1.2\u00a0ألف
+ar	num-U	\u200f\u200e-1.00\u00a0US$
+ar	num-U	\u200f\u200e-1,234.50\u00a0US$
+ar	num-I	\u200f\u200e-1.00\u00a0₪
+ar	num-I	\u200f\u200e-1,234.50\u00a0₪
+ar	num-A	(\u061c1.00\u00a0ج.م.\u200f)
+ar	num-A	(\u061c1,234.50\u00a0ج.م.\u200f)
+ar	num-t	\u200e-1°\u200fم
+ar	num-t	\u200e-1,234.5°\u200fم
+ar	date-short	7\u200f/12\u200f/2026، 9:05\u00a0ص
+ar	range-short	7\u200f/12\u200f/2026، 9:05\u00a0ص – 27\u200f/12\u200f/2026، 7:45\u00a0م
+ar	date-medium	07\u200f/12\u200f/2026، 9:05:00\u00a0ص
+ar	range-medium	07\u200f/12\u200f/2026، 9:05:00\u00a0ص – 27\u200f/12\u200f/2026، 7:45:00\u00a0م
+ar	date-d	7\u200f/12\u200f/2026
+ar-EG	num-n	\u061c-١
+ar-EG	num-n	\u061c-١٬٢٣٤٫٥
+ar-EG	num-p	\u061c-١٠٠٪\u061c
+ar-EG	num-p	\u061c-١٢٣٬٤٥٠٪\u061c
+ar-EG	num-e	\u061c-١أس٠
+ar-EG	num-e	\u061c-١٫٢٣٥أس٣
+ar-EG	num-c	\u061c-١٫٢\u00a0ألف
+ar-EG	num-U	\u061c-\u200f١٫٠٠\u00a0US$
+ar-EG	num-U	\u061c-\u200f١٬٢٣٤٫٥٠\u00a0US$
+ar-EG	num-I	\u061c-\u200f١٫٠٠\u00a0₪
+ar-EG	num-I	\u061c-\u200f١٬٢٣٤٫٥٠\u00a0₪
+ar-EG	num-A	\u061c-\u200f١٫٠٠\u00a0ج.م.\u200f
+ar-EG	num-A	\u061c-\u200f١٬٢٣٤٫٥٠\u00a0ج.م.\u200f
+ar-EG	num-t	\u061c-١°\u200fم
+ar-EG	num-t	\u061c-١٬٢٣٤٫٥°\u200fم
+ar-EG	date-short	٧\u200f/١٢\u200f/٢٠٢٦، ٩:٠٥\u00a0ص
+ar-EG	range-short	٧\u200f/١٢\u200f/٢٠٢٦، ٩:٠٥\u00a0ص – ٢٧\u200f/١٢\u200f/٢٠٢٦، ٧:٤٥\u00a0م
+ar-EG	date-medium	٠٧\u200f/١٢\u200f/٢٠٢٦، ٩:٠٥:٠٠\u00a0ص
+ar-EG	range-medium	٠٧\u200f/١٢\u200f/٢٠٢٦، ٩:٠٥:٠٠\u00a0ص – ٢٧\u200f/١٢\u200f/٢٠٢٦، ٧:٤٥:٠٠\u00a0م
+ar-EG	date-d	٧\u200f/١٢\u200f/٢٠٢٦
+he	num-p	\u200e-100%
+he	num-p	\u200e-123,450%
+he	num-c	\u200e-1.2K\u200f
+he	num-U	\u200f\u200e-1.00\u00a0\u200f$
+he	num-U	\u200f\u200e-1,234.50\u00a0\u200f$
+he	num-I	\u200f\u200e-1.00\u00a0\u200f₪
+he	num-I	\u200f\u200e-1,234.50\u00a0\u200f₪
+he	num-A	\u200f\u200e-1.00\u00a0\u200fEGP
+he	num-A	\u200f\u200e-1,234.50\u00a0\u200fEGP
+he	num-t	\u200e-1°C
+he	num-t	\u200e-1,234.5°C
+he	date-long	7 בדצמבר 2026 בשעה 9:05:00 GMT\u200e+1\u200e
+he	range-long	7 בדצמבר 2026 בשעה 9:05:00 GMT\u200e+1\u200e – 27 בדצמבר 2026 בשעה 19:45:00 GMT\u200e+1\u200e
+fa	num-n	\u200e−۱
+fa	num-n	\u200e−۱٬۲۳۴٫۵
+fa	num-p	\u200e−۱۰۰٪
+fa	num-p	\u200e−۱۲۳٬۴۵۰٪
+fa	num-e	\u200e−۱×۱۰^۰
+fa	num-e	\u200e−۱٫۲۳۵×۱۰^۳
+fa	num-c	\u200e−۱٫۲\u00a0هزار
+fa	num-U	\u200e−\u200e$۱٫۰۰
+fa	num-U	\u200e−\u200e$۱٬۲۳۴٫۵۰
+fa	num-I	\u200e−\u200e₪۱٫۰۰
+fa	num-I	\u200e−\u200e₪۱٬۲۳۴٫۵۰
+fa	num-A	\u200e(EGP\u00a0۱٫۰۰)
+fa	num-A	\u200e(EGP\u00a0۱٬۲۳۴٫۵۰)
+fa	num-t	\u200e−۱°C
+fa	num-t	\u200e−۱٬۲۳۴٫۵°C
+fa	date-long	۱۶ آذر ۱۴۰۵ ساعت ۹:۰۵:۰۰ (\u200e+۱ گرینویچ)
+fa	range-long	۱۶ آذر ۱۴۰۵ ساعت ۹:۰۵:۰۰ (\u200e+۱ گرینویچ) تا ۶ دی ۱۴۰۵ ساعت ۱۹:۴۵:۰۰ (\u200e+۱ گرینویچ)
+ur	num-c	\u200e-1.2\u00a0ہزار
+ur	num-U	\u200e-\u200f\u200e$1.00
+ur	num-U	\u200e-\u200f\u200e$1,234.50
+ur	num-I	\u200e-\u200f\u200e₪1.00
+ur	num-I	\u200e-\u200f\u200e₪1,234.50
+ur	num-t	\u200e-1\u200e°C
+ur	num-t	\u200e-1,234.5\u200e°C
+ur	date-long	7 دسمبر، 2026 کو \u200e9:05:00 صبح GMT +1
+ur	range-long	7 دسمبر، 2026 کو \u200e9:05:00 صبح GMT +1 – 27 دسمبر، 2026 کو \u200e7:45:00 شام GMT +1
+ps	num-n	\u200e-\u200e۱
+ps	num-n	\u200e-\u200e۱٬۲۳۴٫۵
+ps	num-p	\u200e-\u200e۱۰۰٪
+ps	num-p	\u200e-\u200e۱۲۳٬۴۵۰٪
+ps	num-e	\u200e-\u200e۱×۱۰^۰
+ps	num-e	\u200e-\u200e۱٫۲۳۵×۱۰^۳
+ps	num-c	\u200e-\u200e۱٫۲K
+ps	num-U	\u200e-\u200e$\u00a0۱٫۰۰
+ps	num-U	\u200e-\u200e$\u00a0۱٬۲۳۴٫۵۰
+ps	num-I	\u200e-\u200e₪\u00a0۱٫۰۰
+ps	num-I	\u200e-\u200e₪\u00a0۱٬۲۳۴٫۵۰
+ps	num-t	\u200e-\u200e۱°C
+ps	num-t	\u200e-\u200e۱٬۲۳۴٫۵°C
+ckb	num-n	\u200f-١
+ckb	num-n	\u200f-١٬٢٣٤٫٥
+ckb	num-p	\u200f-١٠٠\u00a0٪
+ckb	num-p	\u200f-١٢٣٬٤٥٠\u00a0٪
+ckb	num-e	\u200f-١اس٠
+ckb	num-e	\u200f-١٫٢٣٥اس٣
+ckb	num-c	\u200f-١٫٢K
+ckb	num-U	\u200f-١٫٠٠\u00a0US$
+ckb	num-U	\u200f-١٬٢٣٤٫٥٠\u00a0US$
+ckb	num-I	\u200f-١٫٠٠\u00a0₪
+ckb	num-I	\u200f-١٬٢٣٤٫٥٠\u00a0₪
+ckb	num-A	\u200f-١٫٠٠\u00a0EGP
+ckb	num-A	\u200f-١٬٢٣٤٫٥٠\u00a0EGP
+ckb	num-t	\u200f-١°C
+ckb	num-t	\u200f-١٬٢٣٤٫٥°C
+sd	num-n	\u061c-١٬٢٣٤.٥
+sd	num-e	\u061c-١اس٠
+sd	num-e	\u061c-١.٢٣٥اس٣
+sd	num-c	\u061c-١.٢\u00a0هزار
+sd	num-U	\u061c-١.٠٠\u00a0US$
+sd	num-U	\u061c-١٬٢٣٤.٥٠\u00a0US$
+sd	num-I	\u061c-١.٠٠\u00a0₪
+sd	num-I	\u061c-١٬٢٣٤.٥٠\u00a0₪
+sd	num-A	\u061c-١.٠٠\u00a0EGP
+sd	num-A	\u061c-١٬٢٣٤.٥٠\u00a0EGP
+sd	num-t	\u061c-١°C
+sd	num-t	\u061c-١٬٢٣٤.٥°C
+ks	num-U	\u200e-\u200e$۱٫۰۰
+ks	num-U	\u200e-\u200e$۱٬۲۳۴٫۵۰
+ks	num-I	\u200e-\u200e₪۱٫۰۰
+ks	num-I	\u200e-\u200e₪۱٬۲۳۴٫۵۰
+ks	num-A	\u200e-\u200eEGP\u00a0۱٫۰۰
+ks	num-A	\u200e-\u200eEGP\u00a0۱٬۲۳۴٫۵۰
+uz-Arab	num-U	\u200e-\u200eUS$\u00a0۱٫۰۰
+uz-Arab	num-U	\u200e-\u200eUS$\u00a0۱٬۲۳۴٫۵۰
+km	region	កោះ\u200bអាសេនសិន
+km	region	អេមីរ៉ាត\u200bអារ៉ាប់\u200bរួម
+km	region	កោះ\u200bអាឡង់
+km	region	សាំង\u200bបាថេឡេមី
+km	region	កោះ\u200bប៊ូវ៉េត
+km	region	កោះ\u200bកូកូស (គីលីង)
+km	region	កោះ\u200bខូក
+km	region	កោះ\u200bឃ្លីភឺតុន
+km	region	កោះ\u200bគ្រីស្មាស
+km	cur	ឡារី\u200b\u200bហ្សកហ្ស៊ី
+km	cur	ដុល្លារ\u200b\u200bសិង្ហបូរី
+km	cur	ឌៀរហាំ\u200bអារ៉ាប់រួម
+km	cur	អាហ្វហ្គានី\u200bអាហ្វហ្គានីស្ថាន
+km	cur	លិក\u200bអាល់បានី
+km	cur	ដ្រាំ\u200bអាមេនី
+km	cur	ក្វាន់ហ្សា\u200bអង់ហ្គោឡា
+km	cur	ដុល្លារ\u200bអូស្ត្រាលី
+km	cur	ហ្វ្រ័ររិញ\u200bអារ៉ូបា
+km	lang	\u200bកៀហ្ស៊ីស
+km	lang	គ្រីខាងកើត\u200bប៉ែកខាងត្បូង
+km	lang	គ្រីខាងកើត\u200bប៉ែកខាងជើង
+km	lang	ហ្វ្រ៊ីសៀន\u200bខាងជើង
+km	lang	ហ្សក\u200bហ្ស៊ី
+km	lang	អ៊ីនុកទីទុត\u200bកាណាដា\u200bប៉ែកខាងលិច
+km	lang	អូជីបវ៉ា\u200bប៉ែកពាយ័ព្យ
+km	lang	អូជីបវ៉ា\u200bខាងលិច
+km	lang	គ្មាន\u200bទិន្នន័យ\u200bភាសា
+km	script	អក្សរ\u200bហាន\u200bកាត់
+km	script	អក្សរ\u200bហាន\u200bពេញ
+lo	cur	\u200bດິ\u200bບູ\u200bຈຽນ ຟຣັງ
+lo	cur	\u200bແກມ\u200bບຽນ ດາ\u200bລາ\u200bຊິ
+lo	cur	\u200bຈາ\u200bໄມ\u200bກັນ ໂດ\u200bລ່າ
+lo	cur	ຄ\u200bຣີ\u200bກິສ\u200b\u200bຖາ\u200bນິ ໂຊມ
+lo	cur	ມາ\u200bເກົ້າ ປາ\u200b\u200bຕາ\u200bກາ
+lo	cur	ໄນ\u200bຣາ \u200bໄນເຈີ\u200bຣຽນ
+lo	cur	ນໍ\u200bເວ\u200bຈຽນ \u200bໂຄຣນ
+lo	cur	ເຊຍ\u200bນາ \u200bເລໂອ\u200bນຽນ ເລ\u200bໂອນ
+lo	cur	ເຊຍ\u200bນາ \u200bເລໂອ\u200bນຽນ ເລ\u200bໂອນ (1964—2022)
+lo	cur	ທາ\u200bຈິ\u200bກິ\u200b\u200bຖາ\u200bນິ ໂຊ\u200bໂມ\u200bນິ
+lo	cur	\u200bໂດ\u200bລ່າ\u200bສະ\u200bຫະ\u200bລັດຯ
+lo	cur	\u200bວາ\u200bນົວ\u200bຕູ ວາ\u200bຕູ
+lo	region	\u200bເອ\u200bສະ\u200bວາ\u200bຕິ\u200bນີ
+fa	lang	آدانگمه\u200cای
+fa	lang	ماپوچه\u200cای
+fa	lang	برمه\u200cای
+fa	lang	چیپه\u200cویه\u200cای
+fa	lang	صربی (مونته\u200cنگرو)
+fa	lang	اوه\u200cای
+fa	lang	گی\u200cئزی
+fa	lang	هیلی\u200cگاینونی
+fa	lang	جاوه\u200cای
+fa	cur	پزوی آرژانتین (۱۹۸۳ تا ۱۹۸۵)\u200f
+fa	cur	مارک تبدیل\u200cپذیر بوسنی و هرزگوین
+fa	cur	یوآن چین (برون\u200cمرزی)
+fa	cur	پزوی تبدیل\u200cپذیر کوبا
+fa	cur	اسکودوی کیپ\u200cورد
+fa	cur	پوند جبل\u200cالطارق
+fa	cur	دلار هنگ\u200cکنگ
+fa	cur	ری\u200cیل کامبوج
+fa	cur	روپیهٔ سری\u200cلانکا
+fa	region	کیپ\u200cورد
+fa	region	دیه\u200cگو گارسیا
+fa	region	جبل\u200cالطارق
+fa	region	هنگ\u200cکنگ
+fa	region	هرد و جزایر مک\u200cدونالد
+fa	region	لیختن\u200cاشتاین
+fa	region	سری\u200cلانکا
+fa	region	مونته\u200cنگرو
+fa	region	مونت\u200cسرات
+fa	script	هان ساده\u200cشده
+ar	cur	دولار أمريكي (اليوم التالي)\u200f
+ar	cur	دولار أمريكي (نفس اليوم)\u200f
+he	lang	\u200fאינטרלינגואה
+he	lang	\u200fנורדית עתיקה
+he	lang	\u200fוולאפיק
+si	region	එක්සත් අරාබි එමිර් රාජ්\u200dයය
+si	region	ඔස්ට්\u200dරියාව
+si	region	ඕස්ට්\u200dරේලියාව
+si	region	බ්\u200dරසීලය
+si	region	මධ්\u200dයම අප්\u200dරිකානු ජනරජය
+si	region	කොංගො - බ්\u200dරසාවිල්
+si	region	ක්\u200dරිස්මස් දූපත
+si	region	සයිප්\u200dරසය
+si	region	එරිත්\u200dරියාව
+si	lang	අෆ්\u200dරිකාන්ස්
+si	lang	බ්\u200dරේටොන්
+si	lang	ස්\u200dරයෑක්
+si	lang	සර්බියානු (මොන්ටෙනීග්\u200dරෝ)
+si	lang	දකුණු නැගෙනහිර ක්\u200dරී
+si	lang	ප්ලේන්ස් ක්\u200dරී
+si	lang	උතුරු නැගෙනහිර ක්\u200dරී
+si	lang	මූස් ක්\u200dරී
+si	lang	සෙසෙල්ව ක්\u200dරොල් ෆ්\u200dරෙන්ච්
+si	cur	ආර්මේනියානු ඩ්\u200dරෑම්
+si	cur	ඔස්ට්\u200dරේලියානු ඩොලර්
+si	cur	බොස්නියා හර්සගොවීනා පරිවර්ත්\u200dය මාර්ක්
+si	cur	බුරුන්දි ෆ්\u200dරෑන්ක්
+si	cur	බ්\u200dරසීල රියල්
+si	cur	භූතාන නගුල්ට්\u200dරම්
+si	cur	කොංගෝ ෆ්\u200dරෑන්ක්
+si	cur	ස්විස් ෆ්\u200dරෑන්ක්
+si	cur	ජිබූති ෆ්\u200dරෑන්ක්
+si	script	සම්ප්\u200dරදායික හෑන්
+si	script	ග්\u200dරීක
+bn	lang	হ্\u200cমোঙ
+bn	lang	ক্\u200cপেল্লে
+bn	cur	ল্যাটভিয়ান ল্যাট্\u200cস
+bn	cur	দক্ষিণ আফ্রিকান র\u200c্যান্ড
+ml	lang	അബ്\u200cഖാസിയൻ
+ml	lang	അഡാങ്\u200cമി
+ml	lang	ദ്\u200cസോങ്ക
+ml	lang	അകാൻ\u200c
+ml	lang	നജ്\u200cദി അറബിക്
+ml	lang	അറ്റികമെക്\u200cവ്
+ml	lang	ബാസ്\u200cക്
+ml	lang	ഭോജ്\u200cപുരി
+ml	lang	ബിസ്\u200cലാമ
+ml	region	യുണൈറ്റഡ് അറബ് എമിറൈറ്റ്\u200cസ്
+ml	region	അഫ്\u200cഗാനിസ്ഥാൻ
+ml	region	ഓസ്\u200cട്രേലിയ
+ml	region	എസ്റ്റോണിയ\u200d
+ml	region	സ്\u200cപെയിൻ
+ml	region	ഫാക്ക്\u200cലാന്റ് ദ്വീപുകൾ
+ml	region	ദക്ഷിണ ജോർജ്ജിയയും ദക്ഷിണ സാൻഡ്\u200cവിച്ച് ദ്വീപുകളും
+ml	region	ഐസ്\u200cലാന്റ്
+ml	region	സെന്റ് കിറ്റ്\u200cസും നെവിസും
+ml	cur	അഫ്\u200cഗാൻ അഫ്\u200c\u200cഗാനി
+ml	cur	അംഗോളൻ \u200dക്വാൻസ
+ml	cur	അംഗോളൻ \u200dക്വാൻസ (1977–1990)
+ml	cur	അംഗോളൻ \u200dന്യൂ ക്വാൻസ (1990–2000)
+ml	cur	അംഗോളൻ \u200dക്വാൻസ റിയാജസ്റ്റാഡോ (1995–1999)
+ml	cur	നെതർലാൻഡ്\u200cസ് ആന്റിലൻ ഗിൽഡർ
+ml	cur	ബോസ്\u200cനിയ-ഹെർസഗോവിന കൺവേർട്ടബിൾ മാർക്ക്
+ml	cur	ബോട്\u200cസ്വാനൻ പ്യുല
+ml	cur	ചൈനീസ് യുവാൻ (ഓഫ്\u200cഷോർ)
+kn	lang	ಪೋನ್\u200c\u200cಪಿಯನ್
+kn	lang	ಜೋಂಗ್\u200cಖಾ
+kn	lang	ಗ್ವಿಚ್\u200cಇನ್
+kn	lang	ಇಂಟರ್\u200cಲಿಂಗ್ವಾ
+kn	lang	ಐಸ್\u200cಲ್ಯಾಂಡಿಕ್
+kn	lang	ಇಂಟರ್\u200cಲಿಂಗ್
+kn	lang	ಕಿನ್ಯಾರ್\u200cವಾಂಡಾ
+kn	lang	ಕ್ವಾನ್\u200cಯಾಮಾ
+kn	lang	ಕ್ವಾಕ್\u200cವಾಲಾ
+kn	cur	ಸಂಯುಕ್ತ ಅರಬ್\u200c ಎಮಿರೇಟ್\u200c\u200cಗಳ ದಿರಾಮ್\u200c\u200c
+kn	cur	ಅರುಬನ್ ಫ್ಲೊರೀನ್\u200c\u200c
+kn	cur	ಬಹ್\u200c\u200cರೈನಿ ದಿನಾರ್
+kn	cur	ಗ್ವಾಟೆಮಾಲಾದ ಕುಯಿಟ್ಸಲ್\u200c\u200c
+kn	cur	ಮಂಗೋಲಿಯಾದ ತುಗ್ರಿಕ್\u200c\u200c
+kn	cur	ಅಫ್\u200cಘನ್ ಅಫಘಾನಿ
+kn	cur	ಅಲ್\u200cಬೇನಿಯನ್ ಲೆಕ್
+kn	cur	ಆಸ್ಟ್ರೇಲಿಯನ್ ಡಾಲರ್\u200c
+kn	cur	ಅಝರ್\u200cಬೈಜಾನಿ ಮನಾತ್
+kn	region	ಕೆರೀಬಿಯನ್ ನೆದರ್\u200cಲ್ಯಾಂಡ್ಸ್
+kn	region	ಬೋಟ್ಸ್\u200cವಾನಾ
+kn	region	ಕ್ಲಿಪ್ಪರ್\u200cಟಾನ್ ದ್ವೀಪ
+kn	region	ಯೂರೋಝೋನ್\u200c
+kn	region	ಫಿನ್\u200cಲ್ಯಾಂಡ್
+kn	region	ಫಾಕ್\u200cಲ್ಯಾಂಡ್ ದ್ವೀಪಗಳು
+kn	region	ಯುನೈಟೆಡ್ ಕಿಂಗ್\u200cಡಮ್
+kn	region	ಗುರ್ನ್\u200cಸೆ
+kn	region	ಗ್ರೀನ್\u200cಲ್ಯಾಂಡ್
+te	cur	నెదర్లాండ్స్ యాంటిల్లియన్ గిల్\u200cడర్
+te	cur	అంగోలాన్ క్వాన్\u200cజా
+te	cur	భూటానీయుల గుల్\u200cట్రుమ్
+te	cur	బోట్స్\u200cవానా పులా
+te	cur	చైనీస్ యువాన్ (ఆఫ్\u200cషోర్)
+te	cur	ఫాక్\u200cల్యాండ్ దీవులు పౌండ్
+te	cur	జిబ్రల్\u200cటూర్ పౌండ్
+te	cur	గ్యుటెమాలన్ క్వెట్\u200cజల్
+te	cur	జోర్\u200cడానియన్ దీనార్
+te	lang	భోజ్\u200cపురి
+te	lang	కరోలినా అల్గోన్\u200cక్వియన్
+te	lang	పశ్చిమ కెనేడియన్ ఇన్నూక్\u200cటిటూట్
+te	lang	కైన్\u200cగ్యాంగ్
+te	lang	క్వాక్\u200cవాలా
+te	lang	లషూట్\u200cసీడ్
+te	lang	మినాంగ్\u200cకాబో
+te	lang	మాసన్\u200cదెరాని
+te	lang	టాచెల్\u200cహిట్
+te	region	ఫాక్\u200cల్యాండ్ దీవులు
+te	region	ఫ్రాన్స్\u200c
+te	region	యునైటెడ్ కింగ్\u200cడమ్
+te	region	గర్న్\u200cసీ
+te	region	గ్రీన్\u200cల్యాండ్
+te	region	హెర్డ్ దీవి మరియు మెక్\u200cడొనాల్డ్ దీవులు
+te	region	లిక్టెన్\u200cస్టెయిన్
+te	region	పిట్\u200cకెయిర్న్ దీవులు
+te	region	స్వాల్\u200cబార్డ్ మరియు జాన్ మాయెన్
+mr	region	अ\u200dॅसेन्शियन बेट
+mr	region	अ\u200dॅलँड बेटे
+mr	lang	अ\u200dॅरेमाइक
+mr	lang	अ\u200dॅव्हेरिक
+mr	lang	अ\u200dॅमेझिग
+mr	lang	मध्य अ\u200dॅटलास तॅमाझाइट
+ne	cur	भुटानी एन्\u200cगुल्ट्रुम
+ne	cur	फक्\u200cल्याण्ड टापुहरूका पाउन्ड
+ne	cur	मोरोक्काली डिर्\u200cहाम
+ne	cur	र्\u200cवाण्डाली फ्रान्क
+ne	cur	सीएफ्\u200cए फ्रान्क बीइएसी
+ne	cur	सीएफ्\u200cए फ्रान्क बीसीइएओ
+ne	cur	सीएफ्\u200cपी फ्रान्क
+ne	cur	दक्षिण अफ्रिकी र्\u200dयान्ड
+ne	lang	र्\u200cवा
+ckb	lang	گه\u200cلیكی سكۆتله\u200cندی
+shn	region	သႃႇမူဝ်းဝႃႇ ၶွ\u200bင် ဢမႄႇရိၵၢၼ်ႇ
+shn	lang	သူဝ်\u200bထူဝ်ႇ ပွတ်းႁွင်ႇ

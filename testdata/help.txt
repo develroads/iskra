@@ -1,0 +1,124 @@
+app: the app
+
+Usage: app <command> [flags]
+
+Commands:
+  up        deploy a stack
+  logs      a service's log
+  volume    volumes
+  rollback  back to a release
+  secrets   secrets
+
+Flags:
+      --dir <dir>  the state's directory (default ~/.app)
+      --json       one JSON value on stdout
+-----
+app up: deploy a stack
+
+Usage: app up [<stack>] [flags]
+
+Arguments:
+  <stack>  the Compose file
+
+Flags:
+  -H, --host <server>             the pinned host (required)
+      --lanes <0-3>               transfer lanes (default 0)
+  -i, --image <svc>=<tar>         a service's image (repeatable, at most 4)
+      --plan                      show what would change, change nothing
+      --format <text|json|jsonl>  the output (default text)
+  -y, --yes                       no confirm
+  -q, --quiet                     say less
+
+Flags of app:
+      --dir <dir>                 the state's directory (default ~/.app)
+      --json                      one JSON value on stdout
+
+Examples:
+  app up --host web1 --lanes 3 compose.yaml
+      three lanes
+
+Exit codes:
+  0  deployed
+  1  failed (said)
+  2  usage
+-----
+app logs: a service's log
+
+Usage: app logs <service> [flags]
+
+Arguments:
+  <service>  the service
+
+Flags:
+  -f, --follow     follow it
+  -n, --tail <n>   lines from the end (default 100)
+
+Flags of app:
+      --dir <dir>  the state's directory (default ~/.app)
+      --json       one JSON value on stdout
+-----
+app volume: volumes
+
+Usage: app volume [<command>] [flags]
+
+Commands:
+  ls  the volumes
+  rm  remove volumes
+
+Flags of app:
+      --dir <dir>  the state's directory (default ~/.app)
+      --json       one JSON value on stdout
+-----
+app volume rm: remove volumes
+
+Usage: app volume rm <names>... [flags]
+
+Arguments:
+  <names>  the volumes
+
+Flags:
+      --plan       what would go
+
+Flags of app:
+      --dir <dir>  the state's directory (default ~/.app)
+      --json       one JSON value on stdout
+-----
+app rollback: back to a release
+
+Usage: app rollback [flags]
+
+Flags:
+      --release <id>  the release (required)
+      --dry-run       say what it would do
+
+Flags of app:
+      --dir <dir>     the state's directory (default ~/.app)
+      --json          one JSON value on stdout
+-----
+app secrets: secrets
+
+Usage: app secrets <command> [flags]
+
+Commands:
+  set  a secret
+
+Flags of app:
+      --dir <dir>  the state's directory (default ~/.app)
+      --json       one JSON value on stdout
+-----
+app secrets set: a secret
+
+Usage: app secrets set <key> [flags]
+
+Arguments:
+  <key>  the secret's name
+
+Flags:
+      --host <server>  the pinned host
+      --plan           what would change
+      --file <path>    a file (repeatable, at most 8)
+
+Flags of app:
+      --dir <dir>      the state's directory (default ~/.app)
+      --json           one JSON value on stdout
+-----

@@ -1,0 +1,122 @@
+$schema: 'https://moonrepo.dev/schemas/project.json'
+
+language: 'go'
+layer: 'library'
+
+# The tasks of develroads/iskra. Two Go modules: the root (the library: no requirements) and tools/ (pinned dev
+# tools). A task that says "every module" runs scripts/each. Go's build and test cache is exact, so moon's is off.
+#
+#   moon run iskra:check          before a commit
+#   moon run iskra:check-full     everything, before a merge
+# Flags after -- go to the command, e.g. moon run iskra:test -- -run '^TestName$'
+
+taskOptions:
+  cache: false
+  outputStyle: 'stream'
+  windowsShell: 'bash'
+
+tasks:
+  fmt:
+    script: |
+      set -eu
+      out=$(git ls-files -z -co --exclude-standard -- '*.go' | xargs -0 gofmt -l)
+      [ -z "$out" ] || { echo "not formatted:"; echo "$out"; exit 1; }
+      echo "fmt: every Go file formatted"
+
+  vet:
+    command: 'scripts/each go vet ./...'
+
+  # A script: moon's command parser splits -count=1 in two. -count=1: the tests of what no init runs, and of Windows, build programs Go's test cache does not know of.
+  test:
+    script: 'scripts/each go test -count=1 ./...'
+
+  # The race detector over every module, under the machine's heavy lock (scripts/lock).
+  race:
+    script: 'scripts/lock heavy race scripts/each go test -race -count=1 -timeout 30m ./...'
+
+  # Every Fuzz* target for $ISKRA_FUZZTIME (30s) at -parallel 4, under caffeinate.
+  fuzz:
+    command: 'scripts/fuzz'
+
+  # Our benchmarks, one core, under the machine's runlock (scripts/lock).
+  bench:
+    script: "scripts/lock run bench go test -run '^$' -bench . -benchmem -cpu 1 ./..."
+
+  # One benchmark over six orders of the binary's functions, which alone move a frame's time by 20 %: compare two
+  # commits by this, not by one build of each. moon run iskra:bench-seeds -- ./draw 'Frame$'
+  bench-seeds:
+    command: 'scripts/lock run seeds scripts/bench-seeds'
+
+  # The 0 allocs/op tests.
+  allocs:
+    script: "go test -count=1 -run 'Zero|Alloc' ./..."
+
+  # Heap escapes and bounds checks of the hot packages, held to committed lists.
+  escape:
+    command: 'scripts/escape'
+  bce:
+    command: 'scripts/bce'
+  # The functions tagged //iskra:hot: no interface call, closure, defer, go statement or string(b) copy.
+  hotcheck:
+    command: 'scripts/hotcheck'
+
+  # The exported API, line for line docs/api/iskra.txt, one and the same on Linux, macOS and Windows.
+  # A change that is meant: scripts/api -update, committed with it.
+  api:
+    command: 'scripts/api'
+
+  # Every package, its tests and the hand-check programs, built and vetted for every target.
+  cross:
+    command: 'scripts/cross'
+
+  # The pinned dev tools (tools/go.mod) built into .bin/.
+  tools:
+    command: 'scripts/tools'
+
+  lint:
+    deps: ['tools']
+    script: |
+      set -eu
+      root=$PWD
+      for mod in . tools; do
+        for goos in linux darwin windows; do # a file of one system is seen on every machine ($os would be moon's own)
+          echo "== staticcheck $mod for $goos"
+          (cd "$mod" && GOOS=$goos "$root/.bin/staticcheck" ./...)
+        done
+      done
+      echo "== actionlint (shellcheck not run: not pinned)"
+      .bin/actionlint -shellcheck= .github/workflows/*.yml
+      echo "== yaml"
+      go -C tools run ./cmd/yamlcheck "$root"/.github/ISSUE_TEMPLATE/*.yml "$root/moon.yml" "$root/.moon/workspace.yml" "$root/.moon/toolchains.yml"
+      echo "== the repository's own rules"
+      go -C tools run ./cmd/repocheck "$root"
+      echo "lint: clean"
+
+  # The changesets of .changes/ are read, and there is one where the library differs from trunk.
+  changes:
+    script: |
+      code=0
+      .githooks/roads changes || code=$?
+      [ "$code" -ne 69 ] || { echo "changes: not checked here, and nothing you need: see CONTRIBUTING.md"; code=0; }
+      exit "$code"
+
+  # A changeset: moon run iskra:change -- [--breaking] added|changed|deprecated|removed|fixed|security|none 'TEXT'
+  change:
+    command: '.githooks/roads change'
+    options:
+      shell: false # the text is text: no shell reads it again
+
+  # Installs the git hooks of .githooks. Once a clone.
+  hooks:
+    command: '.githooks/install'
+
+  # Before a commit.
+  check:
+    # Side by side; moon run -c 4 iskra:check bounds them on a busy machine.
+    deps: ['fmt', 'vet', 'test', 'api', 'escape', 'bce', 'hotcheck', 'cross', 'lint', 'changes']
+
+  # Everything that is held and runs on one machine.
+  check-full:
+    deps: ['check', 'race', 'allocs', 'fuzz']
+    options:
+      runDepsInParallel: false

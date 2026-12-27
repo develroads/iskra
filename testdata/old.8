@@ -1,0 +1,63 @@
+.TH OLD 8 "" "old"
+.SH NAME
+old \- a by\-place daemon
+.SH SYNOPSIS
+old <command> [flags]
+.SH COMMANDS
+.TP
+.BI "\-\-etc " "<value>"
+the configuration (default /etc/x)
+.TP
+.BI "\-\-ledger " "<value>"
+the ledger
+.TP
+.BI "\-\-port " "<n>"
+the port (default 7460)
+.TP
+.B "\-\-no\-tmpfs"
+no tmpfs
+.SS "old serve"
+serve
+.PP
+old serve [flags]
+.TP
+.BI "\-\-etc " "<value>"
+the configuration (default /etc/x)
+.TP
+.BI "\-\-ledger " "<value>"
+the ledger
+.TP
+.BI "\-\-port " "<n>"
+the port (default 7460)
+.TP
+.B "\-\-no\-tmpfs"
+no tmpfs
+.SS "old pair"
+pair
+.PP
+old pair [flags]
+.TP
+.B "\-\-verify"
+check
+.TP
+.BI "\-\-grant " "<value>"
+a grant (repeatable, at most 2)
+.TP
+.BI "\-\-name " "<value>"
+the name
+.SS "old tunnel"
+a tunnel's <sub>
+.PP
+old tunnel [flags]
+.TP
+.BI "\-\-etc " "<value>"
+the configuration (default /etc/x)
+.TP
+.BI "\-\-ledger " "<value>"
+the ledger
+.TP
+.BI "\-\-port " "<n>"
+the port (default 7460)
+.TP
+.B "\-\-no\-tmpfs"
+no tmpfs

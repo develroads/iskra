@@ -1,0 +1,767 @@
+== a question, 40
+[2m+[m  [1mnew app[m
+[2m|[m
+o  [2mProject name[m
+[2m|[m  my-app
+[2m|[m
+o  [2mDatabase[m
+[2m|[m  Postgres
+[2m|[m
+*  [1mWhich region?[m
+|  (*) [1mFrankfurt[m  [2m12 ms[m
+|  [2m( )[m Paris      [2m19 ms[m
+|  [2m( )[m London     [2m24 ms[m
+|  [2m( )[m Virginia   [2m96 ms[m
++  enter [2mselect[m [2m-[m esc [2mcancel[m
+== an answer refused, 40
+!  [1mProject name[m
+|  my app_
++  No spaces. Try my-app
+== any of many, 40
+*  [1mWhat to add?[m
+|   [x] Tests            [2mruns on every ~[m
+| > [2m[ ][m [1mLinter[m
+|   [x] Docker image     [2m42 MB[m
+|   [2m[ ][m Preview deploys
++  enter [2mconfirm[m [2m-[m esc [2mcancel[m
+== yes or no, 40
+[2mo[m  [2mDeploy web to prod?[m
+[2m|[m  Yes
+[2m|[m
+[2m=[m  [2mDeploy web to prod?[m
+[2m|[m  [2mcancelled[m
+[2m|[m
+*  [1mDeploy web to prod?[m
+|    [ Yes ]  > [1;7m[ No ][m
++  enter [2mselect[m [2m-[m esc [2mcancel[m
+== a list filtered, 40
+*  [1mWhich region?[m
+|  / PA   [2m4 of 7[m
+|  [2m( )[m Paris       [2m19 ms[m
+|  (*) [1mSao Paulo[m   [2m210 ms[m
+|   [2m=[m  [2mParamaribo[m  [2mno room left[m
+|  [2m( )[m Sparta
+|
+|
+|
++  enter [2mselect[m [2m-[m esc [2mno filter[m
+== too few chosen, 40
+[2mo[m  [2mWhat to add?[m
+[2m|[m  Tests, Docker image
+[2m|[m
+!  [1mWhat to add?[m
+| > [2m[ ][m [1mTests[m
+|    [2m=[m  [2mLinter[m        [2mneeds a licence[m
+|   [2m[ ][m Docker image
++  Choose at least 1
+== off, and hidden, 40
+*  [1mWhich size?[m
+|  [2m( )[m Small
+|   >  [2mLarge, dedic~[m  [2mnot in this region[m
+|
++  up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m esc [2mcancel[m
+[2m|[m
+*  [1mWhat to add?[m
+|  / li   [2m1 of 3[m
+| > [2m[ ][m [1mLinter[m
+|
++  [2m1 chosen[m [2m-[m enter [2mconfirm[m
+== a flow, 40
+[2m+[m  [1mnew app[m
+[2m|[m
+[2mo[m  [2mProject name[m   my-app
+[2mo[m  [2mDatabase[m       SQLite
+[2m|[m
+*  [1mWhich region?[m
+|  (*) [1mFrankfurt[m  [2m12 ms[m
+|  [2m( )[m Paris      [2m19 ms[m
+|  [2m( )[m London     [2m24 ms[m
+|  [2m( )[m Virginia   [2m96 ms[m
+|
++  enter [2mselect[m [2m-[m esc [2mcancel[m
+== a flow, a wrong answer, 40
+[2m+[m  [1mnew app[m
+[2m|[m
+!  [1mProject name[m
+|  my app
++  No spaces. Try my-app
+== a flow with little room, 40
+[2m+[m  [1mnew app[m
+[2m|[m  [2m~ 3 answered before[m
+[2mo[m  [2mWhich region?[m       Paris
+[2mo[m  [2mWhat to add?[m        Tests, Linter
+*  [1mCreate it?[m
+|
+|    [ Yes ]  > [1;7m[ No ][m
+|
++  enter [2mselect[m [2m-[m esc [2mcancel[m
+== a flow given up, 40
+[2m+[m  [1mnew app[m
+[2m|[m
+[2mo[m  [2mProject name[m   my-app
+[2m|[m
+[2m=[m  [2mDatabase[m
+[2m|[m  [2mcancelled[m
+== work after a flow, 40
+o  [2mCreate it?[m
+[2m|[m  Yes
+[2m|[m
+v  Write the files   [2m1.0 s[m
+-  Install packages  [2m2.0 s[m
+[2m|[m  >  runtime   72%
+== after it, 40
+o  [2mCreate it?[m
+[2m|[m  Yes
+v  Write the files   [2m1.0 s[m
+v  Install packages  [2m2.0 s[m
+[2m|[m  v  runtime        [2m2.0 s  18.0 MiB[m
+[2m|[m
++  [1mCreated my-app[m
+
+   cd my-app
+   zest dev
+== after it, a failure, 40
+o  [2mCreate it?[m
+[2m|[m  Yes
+[2m|[m
+[1mx[m  Install packages  [2m2.0 s[m  [1mno answer[m
+[2m|[m
+[1mx[m  [1mNothing was created[m
+   Is the network there?
+== a board higher than its window, 40
+v  migrate  [2m1.0 s[m
+[1mx[m  notify   [2m1.0 s[m  [1mno answer[m
+-  web      [2m2.0 s[m
+-  worker   [2m2.0 s[m
+[2m~  5 more[m
+== at work, 40
+o  [2mRegion[m
+[2m|[m  Frankfurt
+[2m|[m
+\  [1mInstalling packages[m  [2m12/40  3s[m
+[2m|[m
+[2m|[m  web     ################.[2m......[m  72%
+[2m|[m  worker  #######[2m................[m  31%
+== a board (ui.Multi), 40
+v  Build           [2m2.0 s[m  [2m3 layers cut[m
+[1mx[m  Health check    [2m3.0 s[m  [1mno answer on ~[m
+\  Upload          [2m3.0 s[m
+   >  web      72%  131 MiB of 180 MiB
+   v  worker       [2m2.0 s  20.0 MiB[m
+*  Switch traffic  [2m0 ms[m
+== done, and what went wrong, 40
+v  Build            [2m2.1s[m
+v  Upload web       [2m18.4 MB in 3.0s[m
+!  Health check     [2mslow: 1.8s[m
+[1mx[m  Start worker     [2mexit 1[m
+[2m=[m  Switch traffic   [2mnot run[m
+[2m.[m  Clean up         [2mwaiting[m
+
+[1merror[m  worker stopped: DATABASE_URL is
+       not set
+       [2mset[m [2mit,[m [2mthen[m [2mrun[m [2mthe[m [2mdeploy[m
+       [2magain:[m
+       [1mapp env set DATABASE_URL=...[m
+== a full screen (ui.Stack, Tabs, Split), 40
+ [1;7m app [m [2mprod[m                   v healthy
+-[1m> Services [m-------[2m+-- Logs ------------[m
+   api      v up   [2m|[m info worker starti~
+   web      v up   [2m|[m warn DATABASE_URL ~
+[7m > worker   x down [0;2m|[m [1mfail[m exit status 1
+   cron     [2m.[m idle [2m|[m info restart in 5s
+                   [2m|[m info worker starti~
+[2m-------------------+--------------------[m
+ up/down [2mmove[m [2m-[m / [2mfilter[m         ? [2mhelp[m
+== panes in panes, 40
+ [1;7m app [m [2mprod[m                   v healthy
+[2m-- Services --------+[m-[1m> Logs [m-----------
+   api       v up   [2m|[m info worker start~
+   web       v up   [2m|[m warn DATABASE_URL~
+[7m > worker    x down [0;2m|[m [1mfail[m exit status 1
+   cron      [2m.[m idle [2m|[m info restart in 5s
+                    [2m+-- CPU --+-- Mem~ -[m
+                    [2m|[m info wo~[2m|[m info wo~
+                    [2m|[m warn DA~[2m|[m warn DA~
+                    [2m|[m [1mfail[m ex~[2m|[m [1mfail[m ex~
+[2m--------------------+---------+---------[m
+ tab [2mpane[m [2m-[m 1-2 [2mtab[m              ? [2mhelp[m
+== a dialog, 40
+[2m  app  prod                   v healthy[m
+[2m-- Services -------+-- Logs ------------[m
+[2m  +----------------------------------+[m
+[2m  |[m [1mStop worker?[m                     [2m| ~[m
+[2m >|[m                                  [2m|1[m
+[2m  |[m It is answering 3 requests.      [2m|[m
+[2m  |[m                                  [2m|[m
+[2m  |[m   [ Stop ]  > [1;7m[ Keep ][m           [2m|[m
+[2m  +----------------------------------+[m
+[2m                   |[m
+[2m-------------------+--------------------[m
+ y [2myes[m [2m-[m n [2mno[m [2m-[m enter [2mselect[m     ? [2mhelp[m
+== the keys, 40
+[2m  app  prod                   v healthy[m
+[2m--+----------------------------------+[m
+[2m  |[m [1mKeys[m                             [2m|[m
+[2m  |[m                                  [2m| ~[m
+[2m >|[m [1mup/down[m  move                    [2m|1[m
+[2m  |[m [1m/[m        filter                  [2m|[m
+[2m  |[m [1mtab[m      pane                    [2m|[m
+[2m  |[m [1mz[m        zoom                    [2m|[m
+[2m  |[m [1m< >[m      width                   [2m|[m
+[2m  |[m [1m1-2[m      tab                     [2m|[m
+[2m  |[m [1m][m        next tab                [2m|[m
+[2m  |[m [1m[[m        tab before              [2m|[m
+[2m  +----------------------------------+[m
+[2m                   |[m
+[2m-------------------+--------------------[m
+ esc [2mclose[m
+== messages (ui.Toast), 40
+ [1;7m app [m [2mprod[m                   v healthy
+-[1m> Services [m-------[2m+-- Logs ------------[m
+   api      v up   [2m|[m info worker starti~
+   web      v up   [2m|[m warn DATABASE_URL ~
+[2m-------------------+--------------------[m
+ up/down [2mmove[m [2m-[m / [2mfilter[m         ? [2mhelp[m
+[7m x worker: exit status 1, not started   [m
+[7m   again after 5 tries in a minute      [m
+                      [7m v api restarted [m
+== logs (ui.LogView), 40
+ [1mlogs web[m                       [2m7 lines[m
+[2m12:01:01 [mlistening on :8080
+[2m12:01:02 [mGET /[7mitems[m 200 12ms
+[1m12:01:03 [mDATABASE_URL is empty
+[2m12:01:04 [mGET /users 200 9ms
+[2m12:01:05 [mGET /[7mitems[m 200 11ms
+[2m--[m [2mthe follow began again[m [2m--[m
+[1m12:02:07 [mGET /[7mitems[m 500 3ms
+o paused  q [2mquit[m [2m-[m / [2msearch[m [2m-[m p [2mpause[m
+== a dashboard (ui.Dash), 40
+ [1mstatus[m  v healthy  [2m___#.__[m 11 ms  [2mever~[m
+  [2mSERVICE[m  [2mSTATE[m  [2mCPU[m  [2mNOTE[m
+  api      up     12%  release 41 since~
+  web      up      3%
+  worker   down    0%  exit status 1, r~
+
+
+
+        q [2mquit[m [2m-[m up/down [2mscroll[m [2m-[m ? [2mkeys[m
+== the colours, 40
+[1m*[m  accent    [1mthe one place to look at[m
+v  ok        done
+!  warn      needs a look
+[1mx[m  fail      [1mwent wrong[m
+-  info      for a log's words
+[2mo[m  muted     [2mmay be skipped[m
+[2m|[m  border
+[7m>[m  selected  [7mthe row chosen[m
+   surface   a panel over the rest
+== a question, 80
+[2m+[m  [1mnew app[m
+[2m|[m
+o  [2mProject name[m
+[2m|[m  my-app
+[2m|[m
+o  [2mDatabase[m
+[2m|[m  Postgres
+[2m|[m
+*  [1mWhich region?[m
+|  (*) [1mFrankfurt[m  [2m12 ms[m
+|  [2m( )[m Paris      [2m19 ms[m
+|  [2m( )[m London     [2m24 ms[m
+|  [2m( )[m Virginia   [2m96 ms[m
++  up/down [2mmove[m [2m-[m enter [2mselect[m [2m-[m / [2mfilter[m [2m-[m esc [2mcancel[m
+== an answer refused, 80
+!  [1mProject name[m
+|  my app_
++  No spaces. Try my-app
+== any of many, 80
+*  [1mWhat to add?[m
+|   [x] Tests            [2mruns on every push[m
+| > [2m[ ][m [1mLinter[m
+|   [x] Docker image     [2m42 MB[m
+|   [2m[ ][m Preview deploys
++  up/down [2mmove[m [2m-[m space [2mtoggle[m [2m-[m enter [2mconfirm[m [2m-[m a [2mall[m [2m-[m / [2mfilter[m [2m-[m esc [2mcancel[m
+== yes or no, 80
+[2mo[m  [2mDeploy web to prod?[m
+[2m|[m  Yes
+[2m|[m
+[2m=[m  [2mDeploy web to prod?[m
+[2m|[m  [2mcancelled[m
+[2m|[m
+*  [1mDeploy web to prod?[m
+|    [ Yes ]  > [1;7m[ No ][m
++  y/n [2manswer[m [2m-[m enter [2mselect[m [2m-[m esc [2mcancel[m
+== a list filtered, 80
+*  [1mWhich region?[m
+|  / PA   [2m4 of 7[m
+|  [2m( )[m Paris       [2m19 ms[m
+|  (*) [1mSao Paulo[m   [2m210 ms[m
+|   [2m=[m  [2mParamaribo[m  [2mno room left[m
+|  [2m( )[m Sparta
+|
+|
+|
++  up/down [2mmove[m [2m-[m enter [2mselect[m [2m-[m esc [2mno filter[m
+== too few chosen, 80
+[2mo[m  [2mWhat to add?[m
+[2m|[m  Tests, Docker image
+[2m|[m
+!  [1mWhat to add?[m
+| > [2m[ ][m [1mTests[m
+|    [2m=[m  [2mLinter[m        [2mneeds a licence[m
+|   [2m[ ][m Docker image
++  Choose at least 1
+== off, and hidden, 80
+*  [1mWhich size?[m
+|  [2m( )[m Small
+|   >  [2mLarge, dedicated[m  [2mnot in this region[m
+|
++  up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m esc [2mcancel[m
+[2m|[m
+*  [1mWhat to add?[m
+|  / li   [2m1 of 3[m
+| > [2m[ ][m [1mLinter[m
+|
++  [2m1 chosen[m [2m-[m space [2mtoggle[m [2m-[m enter [2mconfirm[m [2m-[m a [2mall[m [2m-[m / [2mfilter[m [2m-[m esc [2mno filter[m
+== a flow, 80
+[2m+[m  [1mnew app[m
+[2m|[m
+[2mo[m  [2mProject name[m   my-app
+[2mo[m  [2mDatabase[m       SQLite
+[2m|[m
+*  [1mWhich region?[m
+|  (*) [1mFrankfurt[m  [2m12 ms[m
+|  [2m( )[m Paris      [2m19 ms[m
+|  [2m( )[m London     [2m24 ms[m
+|  [2m( )[m Virginia   [2m96 ms[m
+|
++  up/down [2mmove[m [2m-[m enter [2mselect[m [2m-[m shift+tab [2mback[m [2m-[m / [2mfilter[m [2m-[m esc [2mcancel[m
+== a flow, a wrong answer, 80
+[2m+[m  [1mnew app[m
+[2m|[m
+!  [1mProject name[m
+|  my app
++  No spaces. Try my-app
+== a flow with little room, 80
+[2m+[m  [1mnew app[m
+[2m|[m  [2m~ 3 answered before[m
+[2mo[m  [2mWhich region?[m       Paris
+[2mo[m  [2mWhat to add?[m        Tests, Linter
+*  [1mCreate it?[m
+|
+|    [ Yes ]  > [1;7m[ No ][m
+|
++  y/n [2manswer[m [2m-[m enter [2mselect[m [2m-[m shift+tab [2mback[m [2m-[m esc [2mcancel[m
+== a flow given up, 80
+[2m+[m  [1mnew app[m
+[2m|[m
+[2mo[m  [2mProject name[m   my-app
+[2m|[m
+[2m=[m  [2mDatabase[m
+[2m|[m  [2mcancelled[m
+== work after a flow, 80
+o  [2mCreate it?[m
+[2m|[m  Yes
+[2m|[m
+v  Write the files   [2m1.0 s[m
+-  Install packages  [2m2.0 s[m
+[2m|[m  >  runtime  #########[2m....[m   72%  13.0 MiB of 18.0 MiB
+== after it, 80
+o  [2mCreate it?[m
+[2m|[m  Yes
+v  Write the files   [2m1.0 s[m
+v  Install packages  [2m2.0 s[m
+[2m|[m  v  runtime        [2m2.0 s  18.0 MiB[m
+[2m|[m
++  [1mCreated my-app[m
+
+   cd my-app
+   zest dev
+== after it, a failure, 80
+o  [2mCreate it?[m
+[2m|[m  Yes
+[2m|[m
+[1mx[m  Install packages  [2m2.0 s[m  [1mno answer[m
+[2m|[m
+[1mx[m  [1mNothing was created[m
+   Is the network there?
+== a board higher than its window, 80
+v  migrate  [2m1.0 s[m
+[1mx[m  notify   [2m1.0 s[m  [1mno answer[m
+-  web      [2m2.0 s[m
+-  worker   [2m2.0 s[m
+[2m~  5 more[m
+== at work, 80
+o  [2mRegion[m
+[2m|[m  Frankfurt
+[2m|[m
+\  [1mInstalling packages[m  [2m12/40  3s[m
+[2m|[m
+[2m|[m  web     ############################.[2m...........[m  72%
+[2m|[m  worker  ############[2m............................[m  31%
+== a board (ui.Multi), 80
+v  Build           [2m2.0 s[m  [2m3 layers cut[m
+[1mx[m  Health check    [2m3.0 s[m  [1mno answer on :8080[m
+\  Upload          [2m3.0 s[m
+   >  web     ##########[2m....[m   72%  131 MiB of 180 MiB
+   v  worker       [2m2.0 s  20.0 MiB[m
+*  Switch traffic  [2m0 ms[m
+== done, and what went wrong, 80
+v  Build            [2m2.1s[m
+v  Upload web       [2m18.4 MB in 3.0s[m
+!  Health check     [2mslow: 1.8s[m
+[1mx[m  Start worker     [2mexit 1[m
+[2m=[m  Switch traffic   [2mnot run[m
+[2m.[m  Clean up         [2mwaiting[m
+
+[1merror[m  worker stopped: DATABASE_URL is not set
+       [2mset[m [2mit,[m [2mthen[m [2mrun[m [2mthe[m [2mdeploy[m [2magain:[m
+       [1mapp env set DATABASE_URL=...[m
+== a full screen (ui.Stack, Tabs, Split), 80
+ [1;7m app [m [2mprod[m                                                           v healthy
+-[1m> Services [m------------[2m+-- Logs -----------------------------------------------[m
+   api           v up   [2m|[m [2m12:01:07[m info worker starting
+   web           v up   [2m|[m [2m12:01:07[m warn DATABASE_URL is empty
+[7m > worker        x down [0;2m|[m [2m12:01:08[m [1mfail[m exit status 1
+   cron          [2m.[m idle [2m|[m [2m12:01:09[m info restart in 5s
+                        [2m|[m [2m12:01:14[m info worker starting
+[2m------------------------+-------------------------------------------------------[m
+ up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m tab [2mpane[m [2m-[m 1-2 [2mtab[m                            ? [2mhelp[m
+== panes in panes, 80
+ [1;7m app [m [2mprod[m                                                           v healthy
+[2m-- Services ----------------------------+[m-[1m> Logs [m-------------------------------
+   api                           v up   [2m|[m info worker starting
+   web                           v up   [2m|[m warn DATABASE_URL is empty
+[7m > worker                        x down [0;2m|[m [1mfail[m exit status 1
+   cron                          [2m.[m idle [2m|[m info restart in 5s
+                                        [2m+-- CPU ------------+-- Memory ---------[m
+                                        [2m|[m info worker start~[2m|[m info worker start~
+                                        [2m|[m warn DATABASE_URL~[2m|[m warn DATABASE_URL~
+                                        [2m|[m [1mfail[m exit status 1[2m|[m [1mfail[m exit status 1
+[2m----------------------------------------+-------------------+-------------------[m
+ tab [2mpane[m [2m-[m 1-2 [2mtab[m                                                      ? [2mhelp[m
+== a dialog, 80
+[2m  app  prod                                                           v healthy[m
+[2m-- Services ------------+-- Logs -----------------------------------------------[m
+[2m   api  +--------------------------------------------------------------+[m
+[2m   web  |[m [1mStop worker?[m                                                 [2m|[m
+[2m >      |[m                                                              [2m|[m
+[2m   cron |[m It is answering 3 requests.                                  [2m|[m
+[2m        |[m                                                              [2m|[m
+[2m        |[m   [ Stop ]  > [1;7m[ Keep ][m                                       [2m|[m
+[2m        +--------------------------------------------------------------+[m
+[2m                        |[m
+[2m------------------------+-------------------------------------------------------[m
+ y [2myes[m [2m-[m n [2mno[m [2m-[m tab [2mother[m [2m-[m enter [2mselect[m                                 ? [2mhelp[m
+== the keys, 80
+[2m  app  prod                                                           v healthy[m
+[2m--      +--------------------------------------------------------------+[m
+[2m   api  |[m [1mKeys[m                                                         [2m|[m
+[2m   web  |[m                                                              [2m|[m
+[2m >      |[m [1mup/down[m  move                                                [2m|[m
+[2m   cron |[m [1m/[m        filter                                              [2m|[m
+[2m        |[m [1mtab[m      pane                                                [2m|[m
+[2m        |[m [1mz[m        zoom                                                [2m|[m
+[2m        |[m [1m< >[m      width                                               [2m|[m
+[2m        |[m [1m1-2[m      tab                                                 [2m|[m
+[2m        |[m [1m][m        next tab                                            [2m|[m
+[2m        |[m [1m[[m        tab before                                          [2m|[m
+[2m        +--------------------------------------------------------------+[m
+[2m                        |[m
+[2m------------------------+-------------------------------------------------------[m
+ esc [2mclose[m
+== messages (ui.Toast), 80
+ [1;7m app [m [2mprod[m                                                           v healthy
+-[1m> Services [m------------[2m+-- Logs -----------------------------------------------[m
+   api           v up   [2m|[m [2m12:01:07[m info worker starting
+   web           v up   [2m|[m [2m12:01:07[m warn DATABASE_URL is empty
+[7m > worker        x down [0;2m|[m [2m12:01:08[m [1mfail[m exit status 1
+   cron          [2m.[m idle [2m|[m [2m12:01[0;7m x worker: exit status 1, not started again     [m
+                        [2m|[m [2m12:01[0;7m   after 5 tries in a minute                    [m
+[2m------------------------+-------------------------------------[0;7m v api restarted [0;2m-[m
+ up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m tab [2mpane[m [2m-[m 1-2 [2mtab[m                            ? [2mhelp[m
+== logs (ui.LogView), 80
+ [1mlogs web[m                                                               [2m7 lines[m
+[2m12:01:01 [mlistening on :8080
+[2m12:01:02 [mGET /[7mitems[m 200 12ms
+[1m12:01:03 [mDATABASE_URL is empty
+[2m12:01:04 [mGET /users 200 9ms
+[2m12:01:05 [mGET /[7mitems[m 200 11ms
+[2m--[m [2mthe follow began again[m [2m--[m
+[1m12:02:07 [mGET /[7mitems[m 500 3ms
+o paused                           q [2mquit[m [2m-[m / [2msearch[m [2m-[m p [2mpause[m [2m-[m w [2mwrap[m [2m-[m ? [2mkeys[m
+== a dashboard (ui.Dash), 80
+ [1mstatus[m  v healthy  [2m___#.__[m 11 ms  [2mevery 2 s[m
+  [2mSERVICE[m  [2mSTATE[m  [2mCPU[m  [2mNOTE[m
+  api      up     12%  release 41 since this morning
+  web      up      3%
+  worker   down    0%  exit status 1, restarted 4 times
+
+
+
+                                                q [2mquit[m [2m-[m up/down [2mscroll[m [2m-[m ? [2mkeys[m
+== the colours, 80
+[1m*[m  accent    [1mthe one place to look at[m
+v  ok        done
+!  warn      needs a look
+[1mx[m  fail      [1mwent wrong[m
+-  info      for a log's words
+[2mo[m  muted     [2mmay be skipped[m
+[2m|[m  border
+[7m>[m  selected  [7mthe row chosen[m
+   surface   a panel over the rest
+== a question, 120
+[2m+[m  [1mnew app[m
+[2m|[m
+o  [2mProject name[m
+[2m|[m  my-app
+[2m|[m
+o  [2mDatabase[m
+[2m|[m  Postgres
+[2m|[m
+*  [1mWhich region?[m
+|  (*) [1mFrankfurt[m  [2m12 ms[m
+|  [2m( )[m Paris      [2m19 ms[m
+|  [2m( )[m London     [2m24 ms[m
+|  [2m( )[m Virginia   [2m96 ms[m
++  up/down [2mmove[m [2m-[m enter [2mselect[m [2m-[m / [2mfilter[m [2m-[m esc [2mcancel[m
+== an answer refused, 120
+!  [1mProject name[m
+|  my app_
++  No spaces. Try my-app
+== any of many, 120
+*  [1mWhat to add?[m
+|   [x] Tests            [2mruns on every push[m
+| > [2m[ ][m [1mLinter[m
+|   [x] Docker image     [2m42 MB[m
+|   [2m[ ][m Preview deploys
++  up/down [2mmove[m [2m-[m space [2mtoggle[m [2m-[m enter [2mconfirm[m [2m-[m a [2mall[m [2m-[m / [2mfilter[m [2m-[m esc [2mcancel[m
+== yes or no, 120
+[2mo[m  [2mDeploy web to prod?[m
+[2m|[m  Yes
+[2m|[m
+[2m=[m  [2mDeploy web to prod?[m
+[2m|[m  [2mcancelled[m
+[2m|[m
+*  [1mDeploy web to prod?[m
+|    [ Yes ]  > [1;7m[ No ][m
++  y/n [2manswer[m [2m-[m enter [2mselect[m [2m-[m esc [2mcancel[m
+== a list filtered, 120
+*  [1mWhich region?[m
+|  / PA   [2m4 of 7[m
+|  [2m( )[m Paris       [2m19 ms[m
+|  (*) [1mSao Paulo[m   [2m210 ms[m
+|   [2m=[m  [2mParamaribo[m  [2mno room left[m
+|  [2m( )[m Sparta
+|
+|
+|
++  up/down [2mmove[m [2m-[m enter [2mselect[m [2m-[m esc [2mno filter[m
+== too few chosen, 120
+[2mo[m  [2mWhat to add?[m
+[2m|[m  Tests, Docker image
+[2m|[m
+!  [1mWhat to add?[m
+| > [2m[ ][m [1mTests[m
+|    [2m=[m  [2mLinter[m        [2mneeds a licence[m
+|   [2m[ ][m Docker image
++  Choose at least 1
+== off, and hidden, 120
+*  [1mWhich size?[m
+|  [2m( )[m Small
+|   >  [2mLarge, dedicated[m  [2mnot in this region[m
+|
++  up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m esc [2mcancel[m
+[2m|[m
+*  [1mWhat to add?[m
+|  / li   [2m1 of 3[m
+| > [2m[ ][m [1mLinter[m
+|
++  [2m1 chosen[m [2m-[m space [2mtoggle[m [2m-[m enter [2mconfirm[m [2m-[m a [2mall[m [2m-[m / [2mfilter[m [2m-[m esc [2mno filter[m
+== a flow, 120
+[2m+[m  [1mnew app[m
+[2m|[m
+[2mo[m  [2mProject name[m   my-app
+[2mo[m  [2mDatabase[m       SQLite
+[2m|[m
+*  [1mWhich region?[m
+|  (*) [1mFrankfurt[m  [2m12 ms[m
+|  [2m( )[m Paris      [2m19 ms[m
+|  [2m( )[m London     [2m24 ms[m
+|  [2m( )[m Virginia   [2m96 ms[m
+|
++  up/down [2mmove[m [2m-[m enter [2mselect[m [2m-[m shift+tab [2mback[m [2m-[m / [2mfilter[m [2m-[m esc [2mcancel[m
+== a flow, a wrong answer, 120
+[2m+[m  [1mnew app[m
+[2m|[m
+!  [1mProject name[m
+|  my app
++  No spaces. Try my-app
+== a flow with little room, 120
+[2m+[m  [1mnew app[m
+[2m|[m  [2m~ 3 answered before[m
+[2mo[m  [2mWhich region?[m       Paris
+[2mo[m  [2mWhat to add?[m        Tests, Linter
+*  [1mCreate it?[m
+|
+|    [ Yes ]  > [1;7m[ No ][m
+|
++  y/n [2manswer[m [2m-[m enter [2mselect[m [2m-[m shift+tab [2mback[m [2m-[m esc [2mcancel[m
+== a flow given up, 120
+[2m+[m  [1mnew app[m
+[2m|[m
+[2mo[m  [2mProject name[m   my-app
+[2m|[m
+[2m=[m  [2mDatabase[m
+[2m|[m  [2mcancelled[m
+== work after a flow, 120
+o  [2mCreate it?[m
+[2m|[m  Yes
+[2m|[m
+v  Write the files   [2m1.0 s[m
+-  Install packages  [2m2.0 s[m
+[2m|[m  >  runtime  #####################.[2m........[m   72%  13.0 MiB of 18.0 MiB
+== after it, 120
+o  [2mCreate it?[m
+[2m|[m  Yes
+v  Write the files   [2m1.0 s[m
+v  Install packages  [2m2.0 s[m
+[2m|[m  v  runtime        [2m2.0 s  18.0 MiB[m
+[2m|[m
++  [1mCreated my-app[m
+
+   cd my-app
+   zest dev
+== after it, a failure, 120
+o  [2mCreate it?[m
+[2m|[m  Yes
+[2m|[m
+[1mx[m  Install packages  [2m2.0 s[m  [1mno answer[m
+[2m|[m
+[1mx[m  [1mNothing was created[m
+   Is the network there?
+== a board higher than its window, 120
+v  migrate  [2m1.0 s[m
+[1mx[m  notify   [2m1.0 s[m  [1mno answer[m
+-  web      [2m2.0 s[m
+-  worker   [2m2.0 s[m
+[2m~  5 more[m
+== at work, 120
+o  [2mRegion[m
+[2m|[m  Frankfurt
+[2m|[m
+\  [1mInstalling packages[m  [2m12/40  3s[m
+[2m|[m
+[2m|[m  web     ############################.[2m...........[m  72%
+[2m|[m  worker  ############[2m............................[m  31%
+== a board (ui.Multi), 120
+v  Build           [2m2.0 s[m  [2m3 layers cut[m
+[1mx[m  Health check    [2m3.0 s[m  [1mno answer on :8080[m
+\  Upload          [2m3.0 s[m
+   >  web     #####################.[2m........[m   72%  131 MiB of 180 MiB
+   v  worker       [2m2.0 s  20.0 MiB[m
+*  Switch traffic  [2m0 ms[m
+== done, and what went wrong, 120
+v  Build            [2m2.1s[m
+v  Upload web       [2m18.4 MB in 3.0s[m
+!  Health check     [2mslow: 1.8s[m
+[1mx[m  Start worker     [2mexit 1[m
+[2m=[m  Switch traffic   [2mnot run[m
+[2m.[m  Clean up         [2mwaiting[m
+
+[1merror[m  worker stopped: DATABASE_URL is not set
+       [2mset[m [2mit,[m [2mthen[m [2mrun[m [2mthe[m [2mdeploy[m [2magain:[m
+       [1mapp env set DATABASE_URL=...[m
+== a full screen (ui.Stack, Tabs, Split), 120
+ [1;7m app [m [2mprod[m                                                                                                   v healthy
+-[1m> Services [m------------[2m+-- Logs ---------------------------------------------------------------------------------------[m
+   api           v up   [2m|[m [2m12:01:07[m info worker starting
+   web           v up   [2m|[m [2m12:01:07[m warn DATABASE_URL is empty
+[7m > worker        x down [0;2m|[m [2m12:01:08[m [1mfail[m exit status 1
+   cron          [2m.[m idle [2m|[m [2m12:01:09[m info restart in 5s
+                        [2m|[m [2m12:01:14[m info worker starting
+[2m------------------------+-----------------------------------------------------------------------------------------------[m
+ up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m tab [2mpane[m [2m-[m 1-2 [2mtab[m                                                                    ? [2mhelp[m
+== panes in panes, 120
+ [1;7m app [m [2mprod[m                                                                                                   v healthy
+[2m-- Services ------------------------------------------------+[m-[1m> Logs [m---------------------------------------------------
+   api                                               v up   [2m|[m [2m12:01:07[m info worker starting
+   web                                               v up   [2m|[m [2m12:01:07[m warn DATABASE_URL is empty
+[7m > worker                                            x down [0;2m|[m [2m12:01:08[m [1mfail[m exit status 1
+   cron                                              [2m.[m idle [2m|[m [2m12:01:09[m info restart in 5s
+                                                            [2m+-- CPU ----------------------+-- Memory -------------------[m
+                                                            [2m|[m info worker starting        [2m|[m info worker starting
+                                                            [2m|[m warn DATABASE_URL is empty  [2m|[m warn DATABASE_URL is empty
+                                                            [2m|[m [1mfail[m exit status 1          [2m|[m [1mfail[m exit status 1
+[2m------------------------------------------------------------+-----------------------------+-----------------------------[m
+ tab [2mpane[m [2m-[m 1-2 [2mtab[m                                                                                              ? [2mhelp[m
+== a dialog, 120
+[2m  app  prod                                                                                                   v healthy[m
+[2m-- Services ------------+-- Logs ---------------------------------------------------------------------------------------[m
+[2m   api           v up   |   +--------------------------------------------------------------+[m
+[2m   web           v up   |   |[m [1mStop worker?[m                                                 [2m|[m
+[2m > worker        x down |   |[m                                                              [2m|[m
+[2m   cron          . idle |   |[m It is answering 3 requests.                                  [2m|[m
+[2m                        |   |[m                                                              [2m|[m
+[2m                        |   |[m   [ Stop ]  > [1;7m[ Keep ][m                                       [2m|[m
+[2m                        |   +--------------------------------------------------------------+[m
+[2m                        |[m
+[2m------------------------+-----------------------------------------------------------------------------------------------[m
+ y [2myes[m [2m-[m n [2mno[m [2m-[m tab [2mother[m [2m-[m enter [2mselect[m                                                                         ? [2mhelp[m
+== the keys, 120
+[2m  app  prod                                                                                                   v healthy[m
+[2m-- Services ------------+-- +--------------------------------------------------------------+[m
+[2m   api           v up   |   |[m [1mKeys[m                                                         [2m|[m
+[2m   web           v up   |   |[m                                                              [2m|[m
+[2m > worker        x down |   |[m [1mup/down[m  move                                                [2m|[m
+[2m   cron          . idle |   |[m [1m/[m        filter                                              [2m|[m
+[2m                        |   |[m [1mtab[m      pane                                                [2m|[m
+[2m                        |   |[m [1mz[m        zoom                                                [2m|[m
+[2m                        |   |[m [1m< >[m      width                                               [2m|[m
+[2m                        |   |[m [1m1-2[m      tab                                                 [2m|[m
+[2m                        |   |[m [1m][m        next tab                                            [2m|[m
+[2m                        |   |[m [1m[[m        tab before                                          [2m|[m
+[2m                        |   +--------------------------------------------------------------+[m
+[2m                        |[m
+[2m------------------------+-----------------------------------------------------------------------------------------------[m
+ esc [2mclose[m
+== messages (ui.Toast), 120
+ [1;7m app [m [2mprod[m                                                                                                   v healthy
+-[1m> Services [m------------[2m+-- Logs ---------------------------------------------------------------------------------------[m
+   api           v up   [2m|[m [2m12:01:07[m info worker starting
+   web           v up   [2m|[m [2m12:01:07[m warn DATABASE_URL is empty
+[7m > worker        x down [0;2m|[m [2m12:01:08[m [1mfail[m exit status 1
+   cron          [2m.[m idle [2m|[m [2m12:01:09[m info restart in 5s                  [7m x worker: exit status 1, not started again     [m
+                        [2m|[m [2m12:01:14[m info worker starting                [7m   after 5 tries in a minute                    [m
+[2m------------------------+-----------------------------------------------------------------------------[0;7m v api restarted [0;2m-[m
+ up/down [2mmove[m [2m-[m / [2mfilter[m [2m-[m tab [2mpane[m [2m-[m 1-2 [2mtab[m                                                                    ? [2mhelp[m
+== logs (ui.LogView), 120
+ [1mlogs web[m                                                                                                       [2m7 lines[m
+[2m12:01:01 [mlistening on :8080
+[2m12:01:02 [mGET /[7mitems[m 200 12ms
+[1m12:01:03 [mDATABASE_URL is empty
+[2m12:01:04 [mGET /users 200 9ms
+[2m12:01:05 [mGET /[7mitems[m 200 11ms
+[2m--[m [2mthe follow began again[m [2m--[m
+[1m12:02:07 [mGET /[7mitems[m 500 3ms
+o paused                                                                   q [2mquit[m [2m-[m / [2msearch[m [2m-[m p [2mpause[m [2m-[m w [2mwrap[m [2m-[m ? [2mkeys[m
+== a dashboard (ui.Dash), 120
+ [1mstatus[m  v healthy  [2m___#.__[m 11 ms  [2mevery 2 s[m
+  [2mSERVICE[m  [2mSTATE[m  [2mCPU[m  [2mNOTE[m
+  api      up     12%  release 41 since this morning
+  web      up      3%
+  worker   down    0%  exit status 1, restarted 4 times
+
+
+
+                                                                                        q [2mquit[m [2m-[m up/down [2mscroll[m [2m-[m ? [2mkeys[m
+== the colours, 120
+[1m*[m  accent    [1mthe one place to look at[m
+v  ok        done
+!  warn      needs a look
+[1mx[m  fail      [1mwent wrong[m
+-  info      for a log's words
+[2mo[m  muted     [2mmay be skipped[m
+[2m|[m  border
+[7m>[m  selected  [7mthe row chosen[m
+   surface   a panel over the rest

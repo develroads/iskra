@@ -1,0 +1,99 @@
+-- empty, 40
+◆  [1mProject name[m
+│  [2mletters and dashes[m
+╰  enter [2mconfirm[m [2m·[m esc [2mcancel[m
+-- default, 40
+◆  [1mProject name[m
+│  [2mmy-app[m
+╰  enter [2mconfirm[m [2m·[m esc [2mcancel[m
+-- typed, 40
+◆  [1mProject name[m
+│  my-app[2m-of-today[m
+╰  enter [2mconfirm[m [2m·[m esc [2mcancel[m
+-- long, 40
+◆  [1mProject name[m
+│ [2m<[m 中文/a path of 中文/a path of 中文/
+╰  enter [2mconfirm[m [2m·[m esc [2mcancel[m
+-- refused, 40
+▲  [1mProject name[m
+│  my own app of today
+╰  No spaces. Try my-own-app-of-today
+-- secret, 40
+◆  [1mProject name[m
+│  ****
+╰  enter [2mconfirm[m [2m·[m esc [2mcancel[m
+-- answered, 40
+[2m◇[m  [2mProject name[m
+[2m│[m  my-app
+-- secret answered, 40
+[2m◇[m  [2mProject name[m
+[2m│[m  ********
+-- given up, 40
+[2m–[m  [2mProject name[m
+[2m│[m  [2mcancelled[m
+-- empty, 80
+◆  [1mProject name[m
+│  [2mletters and dashes[m
+╰  enter [2mconfirm[m [2m·[m esc [2mcancel[m
+-- default, 80
+◆  [1mProject name[m
+│  [2mmy-app[m
+╰  enter [2mconfirm[m [2m·[m esc [2mcancel[m
+-- typed, 80
+◆  [1mProject name[m
+│  my-app[2m-of-today[m
+╰  tab [2mcomplete[m [2m·[m enter [2mconfirm[m [2m·[m esc [2mcancel[m
+-- long, 80
+◆  [1mProject name[m
+│ [2m<[m/a path of 中文/a path of 中文/a path of 中文/a path of 中文/a path of 中文/
+╰  enter [2mconfirm[m [2m·[m esc [2mcancel[m
+-- refused, 80
+▲  [1mProject name[m
+│  my own app of today
+╰  No spaces. Try my-own-app-of-today
+-- secret, 80
+◆  [1mProject name[m
+│  ****
+╰  enter [2mconfirm[m [2m·[m esc [2mcancel[m
+-- answered, 80
+[2m◇[m  [2mProject name[m
+[2m│[m  my-app
+-- secret answered, 80
+[2m◇[m  [2mProject name[m
+[2m│[m  ********
+-- given up, 80
+[2m–[m  [2mProject name[m
+[2m│[m  [2mcancelled[m
+-- empty, 120
+◆  [1mProject name[m
+│  [2mletters and dashes[m
+╰  enter [2mconfirm[m [2m·[m esc [2mcancel[m
+-- default, 120
+◆  [1mProject name[m
+│  [2mmy-app[m
+╰  enter [2mconfirm[m [2m·[m esc [2mcancel[m
+-- typed, 120
+◆  [1mProject name[m
+│  my-app[2m-of-today[m
+╰  tab [2mcomplete[m [2m·[m enter [2mconfirm[m [2m·[m esc [2mcancel[m
+-- long, 120
+◆  [1mProject name[m
+│ [2m<[mth of 中文/a path of 中文/a path of 中文/a path of 中文/a path of 中文/a path of 中文/a path of 中文/a path of 中文/
+╰  enter [2mconfirm[m [2m·[m esc [2mcancel[m
+-- refused, 120
+▲  [1mProject name[m
+│  my own app of today
+╰  No spaces. Try my-own-app-of-today
+-- secret, 120
+◆  [1mProject name[m
+│  ****
+╰  enter [2mconfirm[m [2m·[m esc [2mcancel[m
+-- answered, 120
+[2m◇[m  [2mProject name[m
+[2m│[m  my-app
+-- secret answered, 120
+[2m◇[m  [2mProject name[m
+[2m│[m  ********
+-- given up, 120
+[2m–[m  [2mProject name[m
+[2m│[m  [2mcancelled[m

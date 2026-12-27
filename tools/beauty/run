@@ -1,0 +1,19 @@
+#!/bin/sh
+# run: the blind pictures of iskra beside clack, huh and Textual, made again: tools/beauty/run OUT
+# OUT gets the PNGs, score.md for the judge and key.md, which is not for the judge. Letters once drawn stay, while OUT/work does.
+# macOS, with tmux, node, npm, uv and Chrome there already. Packages go to clack/node_modules, OUT/venv and Go's module cache;
+# npm runs no install scripts and uv builds nothing. Not part of any check.
+set -eu
+[ $# -eq 1 ] || { echo "usage: tools/beauty/run OUT" >&2; exit 2; }
+mkdir -p "$1"
+out=$(cd "$1" && pwd)
+cd "$(dirname "$0")"
+bin=$(cd ../.. && pwd)/.bin/beauty
+mkdir -p "$bin"
+for m in iskra huh; do
+  (cd $m && CGO_ENABLED=0 go build -trimpath -o "$bin/$m" .)
+done
+(cd clack && npm ci --ignore-scripts --no-audit --no-fund --silent)
+[ -x "$out/venv/bin/python" ] || uv venv -q "$out/venv"
+VIRTUAL_ENV="$out/venv" uv pip install -q --only-binary :all: --require-hashes -r textual/requirements.txt
+exec python3 shoot.py "$bin" "$out/venv" "$(node -p process.execPath)" "$out"

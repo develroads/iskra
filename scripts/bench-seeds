@@ -1,0 +1,18 @@
+#!/bin/sh
+# bench-seeds: a benchmark's ns/op over six random orders of the binary's functions, sorted: where the linker puts a
+# hot loop moves its time more than most changes do, so two commits are compared by the medians of these.
+#   scripts/bench-seeds <package> <benchmark pattern>
+set -eu
+pkg=${1:?usage: scripts/bench-seeds <package> <benchmark pattern>}
+pat=${2:?usage: scripts/bench-seeds <package> <benchmark pattern>}
+cd "$(dirname "$0")/.."
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+for s in 1 2 3 4 5 6; do
+  go test -c -ldflags=-randlayout=$s -o "$tmp/$s" "$pkg"
+done
+cd "$pkg"
+for s in 1 2 3 4 5 6; do
+  "$tmp/$s" -test.run '^$' -test.bench "$pat" -test.cpu 1 -test.benchtime 200ms
+done | awk '/^Benchmark/{print $1, $3}' | sort -k1,1 -k2,2n |
+  awk '{ if ($1 != n) { if (n) print n ":" v; n = $1; v = "" } v = v " " $2 } END { if (n) print n ":" v; else exit 1 }'

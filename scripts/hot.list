@@ -1,0 +1,16 @@
+draw/blend.go Screen.Blend
+draw/screen.go Screen.Text
+draw/screen.go Screen.along
+draw/screen.go Screen.changed
+draw/screen.go Screen.emit
+draw/screen.go Screen.glyph
+draw/screen.go Screen.horiz
+draw/screen.go Screen.move
+draw/screen.go Screen.put
+draw/screen.go Screen.render
+draw/screen.go Screen.row
+draw/screen.go Screen.sgr
+draw/screen.go Screen.touch
+layout/layout.go Flex.solve
+layout/layout.go grow
+layout/layout.go shrink

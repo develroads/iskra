@@ -1,0 +1,185 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>iskra in motion</title>
+<style>
+  body { margin: 0; background: #0c0d10; color: #dfe1e6; font: 15px/1.5 -apple-system, system-ui, sans-serif }
+  header { position: sticky; top: 0; z-index: 1; display: flex; gap: 12px; align-items: center; padding: 12px 24px; background: #0c0d10ee; border-bottom: 1px solid #2a2d35 }
+  h1 { font-size: 16px; margin: 0 auto 0 0 }
+  button { font: inherit; color: inherit; background: #22252c; border: 1px solid #353944; border-radius: 6px; padding: 4px 12px; cursor: pointer }
+  button[aria-pressed=true] { background: #4a2c18; border-color: #ff9044; color: #ffe3d1 }
+  section { padding: 20px 24px }
+  h2 { font-size: 17px; margin: 0 } p { margin: 2px 0 12px; color: #a7abb1 }
+  .pair { display: flex; gap: 16px; flex-wrap: wrap }
+  figure { margin: 0 } figcaption { color: #a7abb1; font-size: 13px; margin-bottom: 4px; display: flex; justify-content: space-between }
+  canvas { border-radius: 8px; display: block }
+  input[type=range] { width: 100%; accent-color: #ff9044 }
+</style>
+<header><h1>iskra in motion</h1>
+  <button id="slow" aria-pressed="false">Slow</button><button id="loop" aria-pressed="true">Loop</button><button id="light" aria-pressed="false">Light</button></header>
+<main></main>
+<script>
+const SCENES = /*SCENES*/[];
+const W = 8.4, H = 18, FONT = '14px "JetBrains Mono", Menlo, monospace';
+const BASE = ['#1d1f21','#cc6666','#63d18f','#efd551','#81a2be','#b294bb','#8abeb7','#c5c8c6','#6f737b','#fd717c','#63d18f','#efd551','#95b6fe','#b294bb','#8abeb7','#ffffff'];
+const hex = n => '#' + n.toString(16).padStart(6, '0');
+function pal(n) {
+  if (n < 16) return BASE[n];
+  if (n >= 232) { const v = 8 + 10 * (n - 232); return `rgb(${v},${v},${v})`; }
+  n -= 16; const c = v => v ? 55 + 40 * v : 0;
+  return `rgb(${c(n / 36 | 0)},${c((n / 6 | 0) % 6)},${c(n % 6)})`;
+}
+// Term is as much of a terminal as iskra writes to: moves, erases, colours, a second screen, a cursor. An unknown sequence is told.
+class Term {
+  constructor(cols, rows, light, shell) {
+    Object.assign(this, { cols, rows, x: 0, y: 0, light, shown: true, shell, sync: false });
+    this.fg0 = light ? '#24292f' : '#dfe1e6'; this.bg0 = light ? '#ffffff' : '#16181d';
+    this.main = this.g = this.fresh(); this.st = {};
+    if (shell) this.write('$ ' + shell + '\r\n');
+  }
+  fresh() { return Array.from({ length: this.rows }, () => this.line()); }
+  line() { return Array.from({ length: this.cols }, () => ({ c: ' ' })); }
+  feed() { if (this.y == this.rows - 1) { this.g.shift(); this.g.push(this.line()); } else this.y++; }
+  erase(y, a, b) { for (let x = a; x < b; x++) this.g[y][x] = { c: ' ', bg: this.st.bg }; }
+  write(s) {
+    const re = /\x1b\[([?<>=]?)([\d;:]*)([ -\/]*)([@-~])|\x1b[P\]][^\x07]*?(?:\x07|\x1b\\)|\x1b([78=>DEM])|[\s\S]/gu;
+    s = (this.rest || '') + s; this.rest = '';
+    const cut = /\x1b(?:\[[?<>=]?[\d;:]*[ -\/]*|[P\]][^\x07\x1b]*\x1b?)?$/.exec(s); // a sequence whose end comes with the next read
+    if (cut) { this.rest = cut[0]; s = s.slice(0, cut.index); }
+    for (const m of s.matchAll(re)) {
+      if (m[4]) { this.csi(m[1], m[2], m[4], m[3]); continue; }
+      if (m[5]) { if (m[5] == '7') this.saved = [this.x, this.y]; if (m[5] == '8' && this.saved) [this.x, this.y] = this.saved; if (m[5] == 'D' || m[5] == 'E') this.feed(); if (m[5] == 'E') this.x = 0; if (m[5] == 'M') this.y = Math.max(this.y - 1, 0); continue; }
+      const c = m[0];
+      if (c == '\r') this.x = 0; else if (c == '\n') this.feed(); else if (c == '\b') this.x = Math.max(this.x - 1, 0);
+      else if (c.length > 2 || c < ' ') continue;
+      else {
+        const wide = /[\u1100-\u115f\u2e80-\ua4cf\uac00-\ud7a3\uf900-\ufaff\uff00-\uff60]/.test(c);
+        if (this.x < this.cols) this.g[this.y][this.x] = { c, ...this.st };
+        this.x += wide ? 2 : 1;
+        if (wide && this.x <= this.cols) this.g[this.y][this.x - 1] = { c: '', bg: this.st.bg };
+      }
+    }
+  }
+  csi(p, a, f) {
+    const v = a.split(/[;:]/).map(Number), n = Math.max(v[0] || 0, 1);
+    if (p) {
+      if (p == '?' && (f == 'h' || f == 'l')) for (const k of v) {
+        if (k == 25) this.shown = f == 'h';
+        if (k == 2026) this.sync = f == 'h';
+        if (k == 1049) { if (f == 'h') { this.old = [this.x, this.y]; this.g = this.fresh(); this.x = this.y = 0; } else if (this.old) { this.g = this.main; [this.x, this.y] = this.old; } }
+      }
+      return;
+    }
+    switch (f) {
+      case 'A': this.y = Math.max(this.y - n, 0); break;
+      case 'B': this.y = Math.min(this.y + n, this.rows - 1); break;
+      case 'C': this.x = Math.min(this.x + n, this.cols - 1); break;
+      case 'D': this.x = Math.max(this.x - n, 0); break;
+      case 'G': this.x = n - 1; break;
+      case 'd': this.y = n - 1; break;
+      case 'H': this.y = n - 1; this.x = Math.max(v[1] || 1, 1) - 1; break;
+      case 'X': this.erase(this.y, this.x, Math.min(this.x + n, this.cols)); break;
+      case 'K': this.erase(this.y, v[0] ? 0 : this.x, v[0] == 1 ? this.x + 1 : this.cols); break;
+      case 'J': this.erase(this.y, v[0] ? 0 : this.x, this.cols); for (let y = v[0] == 2 ? 0 : this.y + 1; y < this.rows; y++) this.erase(y, 0, this.cols); break;
+      case 'm': this.sgr(v); break;
+      case 'c': case 'u': case 'n': break;
+      case 'p': break;
+      default: console.log('unknown sequence', a, f);
+    }
+  }
+  sgr(v) {
+    const s = this.st = { ...this.st };
+    for (let i = 0; i < v.length; i++) {
+      const k = v[i];
+      if (!k) this.st = {}, Object.keys(s).forEach(q => delete s[q]), this.st = s;
+      else if (k == 1) s.b = 1; else if (k == 2) s.d = 1; else if (k == 3) s.i = 1; else if (k == 4) s.u = 1; else if (k == 7) s.r = 1; else if (k == 9) s.s = 1;
+      else if (k == 22) s.b = s.d = 0; else if (k == 23) s.i = 0; else if (k == 24) s.u = 0; else if (k == 27) s.r = 0; else if (k == 29) s.s = 0;
+      else if (k == 39) delete s.fg; else if (k == 49) delete s.bg;
+      else if (k == 38 || k == 48) {
+        const c = v[i + 1] == 2 ? hex(v[i + 2] << 16 | v[i + 3] << 8 | v[i + 4]) : pal(v[i + 2]);
+        s[k == 38 ? 'fg' : 'bg'] = c; i += v[i + 1] == 2 ? 4 : 2;
+      } else if (k < 38) s.fg = pal(k - 30); else if (k < 48) s.bg = pal(k - 40); else if (k < 98) s.fg = pal(k - 82); else s.bg = pal(k - 92);
+    }
+  }
+  paint(cv) {
+    const d = 2, x = cv.getContext('2d'); x.setTransform(d, 0, 0, d, 0, 0);
+    x.fillStyle = this.bg0; x.fillRect(0, 0, cv.width, cv.height); x.textBaseline = 'middle';
+    for (const ground of [true, false]) for (let r = 0; r < this.rows; r++) for (let c = 0; c < this.cols; c++) {
+      const k = this.g[r][c]; let fg = k.fg || this.fg0, bg = k.bg;
+      if (k.r) [fg, bg] = [bg || this.bg0, fg];
+      const px = 12 + c * W, py = 12 + r * H;
+      if (ground) { if (bg) { x.fillStyle = bg; x.fillRect(px, py, W + .3, H + .3); } continue; }
+      if (!k.c || k.c == ' ') continue;
+      x.fillStyle = fg; x.globalAlpha = k.d ? .6 : 1; x.font = (k.b ? 'bold ' : '') + FONT;
+      const line = { '╭': 1, '╰': 1, '╮': 1, '╯': 1, '─': 1, '━': 2, '│': 1, '┌': 1, '└': 1, '┬': 1, '┴': 1, '├': 1, '┤': 1, '┼': 1, '╸': 2 }[k.c];
+      const part = { '▀': [0, 0, 1, .5], '▄': [0, .5, 1, .5], '▎': [0, 0, .25, 1], '▕': [.875, 0, .125, 1], '█': [0, 0, 1, 1] }[k.c];
+      if (part) x.fillRect(px + part[0] * W, py + part[1] * H, part[2] * W + (part[2] == 1 ? .3 : 0), part[3] * H + (part[1] + part[3] == 1 ? .3 : 0));
+      else if (line) this.box(x, k.c, px, py, line); else x.fillText(k.c, px, py + H / 2 + 1);
+      if (k.u) x.fillRect(px, py + H - 3, W, 1);
+      x.globalAlpha = 1;
+    }
+    if (this.shown && this.x < this.cols) { x.fillStyle = this.fg0; x.globalAlpha = .8; x.fillRect(12 + this.x * W, 12 + this.y * H + 1, 1.5, H - 2); x.globalAlpha = 1; }
+  }
+  box(x, c, px, py, w) { // lines that meet, whatever the font
+    const mx = px + W / 2, my = py + H / 2, t = w == 2 ? 2.4 : 1.1, l = '─━┬┴┤┼╸╮╯'.includes(c), r = '─━┌└┬┴├┼╭╰'.includes(c), u = '│└┴├┤┼╰╯'.includes(c), d = '│┌┬├┤┼╭╮'.includes(c);
+    if (l) x.fillRect(px, my - t / 2, W / 2 + (r ? .3 : 0), t); if (r) x.fillRect(mx - t / 2, my - t / 2, W / 2 + t / 2 + .3, t);
+    if (u) x.fillRect(mx - t / 2, py, t, H / 2); if (d) x.fillRect(mx - t / 2, my - t / 2, t, H / 2 + t / 2 + .3);
+  }
+}
+const NAMES = { ' ': 'space', '\r': 'enter', '\t': 'tab', '\x1b': 'esc', '\x1b[A': '↑', '\x1b[B': '↓', '\x1b[C': '→', '\x1b[D': '←', '\x1b[F': 'end', '\x1b[H': 'home' };
+class Player {
+  constructor(tape, s, cv, keys) {
+    Object.assign(this, { tape, s, cv, keys });
+    cv.width = 2 * (24 + s.cols * W); cv.height = 2 * (24 + s.rows * H);
+    cv.style.width = cv.width / 2 + 'px'; this.seek(0);
+  }
+  seek(t) {
+    if (!this.term || t < this.t) { this.term = new Term(this.s.cols, this.s.rows, this.s.light, this.s.title == 'zest new' ? 'zest new' : ''); this.i = 0; }
+    this.t = t;
+    for (; this.i < this.tape.length && this.tape[this.i][0] <= t; this.i++) {
+      const [, b, k] = this.tape[this.i];
+      if (b == null) this.keys.textContent = NAMES[k] || k; else this.term.write(b);
+    }
+    if (!this.term.sync) this.term.paint(this.cv);
+  }
+}
+const main = document.querySelector('main'), on = id => document.getElementById(id).getAttribute('aria-pressed') == 'true';
+for (const id of ['slow', 'loop', 'light']) document.getElementById(id).onclick = e => { e.target.setAttribute('aria-pressed', !on(id)); if (id == 'light') build(); };
+let runs = [];
+function build() {
+  main.textContent = ''; runs = [];
+  for (const s of SCENES.filter(s => s.light == on('light'))) {
+    const sec = document.createElement('section');
+    sec.innerHTML = `<h2></h2><p></p><div class="pair"></div><button>Pause</button> <input type="range" min="0" value="0" aria-label="time">`;
+    sec.children[0].textContent = s.title; sec.children[1].textContent = s.what;
+    const two = ['new', 'now'].map(n => {
+      const fig = document.createElement('figure');
+      fig.innerHTML = `<figcaption><span>${n == 'new' ? 'With motion' : 'Before'}</span><kbd></kbd></figcaption><canvas></canvas>`;
+      sec.querySelector('.pair').append(fig);
+      return new Player(s[n], s, fig.querySelector('canvas'), fig.querySelector('kbd'));
+    });
+    const len = Math.max(...two.map(p => p.tape.at(-1)[0])), bar = sec.querySelector('input'), btn = sec.querySelector('button');
+    bar.max = len;
+    const run = { two, len, t: 0, go: true, bar, sec };
+    btn.onclick = () => { run.go = !run.go; if (run.go && run.t >= len) run.t = 0; btn.textContent = run.go ? 'Pause' : 'Play'; };
+    bar.oninput = () => { run.t = +bar.value; run.go = false; btn.textContent = 'Play'; two.forEach(p => p.seek(run.t)); };
+    runs.push(run); main.append(sec);
+  }
+}
+let last = 0;
+function tick(t) {
+  const dt = Math.min(t - last, 100); last = t;
+  for (const r of runs) {
+    const b = r.sec.getBoundingClientRect();
+    if (!r.go || b.bottom < 0 || b.top > innerHeight) continue;
+    r.t += dt * (on('slow') ? .2 : 1);
+    if (r.t > r.len + 900) { if (on('loop')) r.t = 0; else { r.go = false; r.sec.querySelector('.pair + button').textContent = 'Play'; } }
+    r.bar.value = r.t; r.two.forEach(p => p.seek(r.t));
+  }
+  requestAnimationFrame(tick);
+}
+const still = /^#still=(\d),(\w+),(\d),([\d.,]+)/.exec(location.hash); // pictures at given times, for looking at what is between
+if (still) {
+  const s = SCENES[+still[1]]; document.querySelector('header').remove(); main.style.cssText = `display:grid;grid-template-columns:repeat(${still[3]},max-content);gap:8px;padding:8px`;
+  for (const t of still[4].split(',')) { const cv = document.createElement('canvas'), k = document.createElement('i'); main.append(cv); const p = new Player(s[still[2]], s, cv, k); p.seek(+t); p.term.paint(cv); }
+} else { build(); requestAnimationFrame(tick); }
+</script>

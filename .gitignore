@@ -1,0 +1,16 @@
+*.test
+*.prof
+*.out
+*.pgo
+.DS_Store
+
+# Built tools, moon state, local settings
+.bin/
+.moon/cache/
+.moon/docker/
+.claude/settings.local.json
+.claude/worktrees/
+
+# Another roads than the pinned one, tried by hand
+go.work
+go.work.sum

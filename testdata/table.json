@@ -1,0 +1,699 @@
+{
+  "iskra": 1,
+  "name": "app",
+  "grammar": "gnu",
+  "faults": [
+    {
+      "code": "usage.help",
+      "means": "help was asked: nothing run",
+      "retryable": false
+    },
+    {
+      "code": "usage.no_command",
+      "means": "a group named without one of its commands",
+      "retryable": false
+    },
+    {
+      "code": "usage.unknown_command",
+      "means": "a word that is no command here",
+      "retryable": false
+    },
+    {
+      "code": "usage.unknown_flag",
+      "means": "a flag the command does not have",
+      "retryable": false
+    },
+    {
+      "code": "usage.no_value",
+      "means": "a flag that takes a value ended the line",
+      "retryable": false
+    },
+    {
+      "code": "usage.bad_value",
+      "means": "a value its checks refuse",
+      "retryable": false
+    },
+    {
+      "code": "usage.refused",
+      "means": "a flag named only to be refused (its message says why)",
+      "retryable": false
+    },
+    {
+      "code": "usage.repeated",
+      "means": "a flag given once only, given again",
+      "retryable": false
+    },
+    {
+      "code": "usage.too_many",
+      "means": "more values than the flag's or the argument's room",
+      "retryable": false
+    },
+    {
+      "code": "usage.missing_flag",
+      "means": "a required flag not given",
+      "retryable": false
+    },
+    {
+      "code": "usage.missing_arg",
+      "means": "a required argument not given",
+      "retryable": false
+    },
+    {
+      "code": "usage.bad_arg",
+      "means": "an argument its check refuses",
+      "retryable": false
+    },
+    {
+      "code": "usage.extra_arg",
+      "means": "a word the command takes no argument for",
+      "retryable": false
+    }
+  ],
+  "commands": [
+    {
+      "path": "app",
+      "help": "the app",
+      "usage": "app <command> [flags]",
+      "runs": false,
+      "flags": [
+        {
+          "name": "dir",
+          "type": "string",
+          "help": "the state's directory",
+          "value": "<dir>",
+          "default": "~/.app"
+        },
+        {
+          "name": "json",
+          "type": "boolean",
+          "help": "one JSON value on stdout"
+        }
+      ],
+      "args": [],
+      "exits": [],
+      "examples": [],
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "dir": {
+            "type": "string",
+            "description": "the state's directory"
+          },
+          "json": {
+            "type": "boolean",
+            "description": "one JSON value on stdout"
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      }
+    },
+    {
+      "path": "app up",
+      "help": "deploy a stack",
+      "usage": "app up [<stack>] [flags]",
+      "effect": "write",
+      "runs": true,
+      "flags": [
+        {
+          "name": "host",
+          "short": "H",
+          "type": "string",
+          "help": "the pinned host",
+          "value": "<server>",
+          "required": true
+        },
+        {
+          "name": "lanes",
+          "type": "integer",
+          "help": "transfer lanes",
+          "value": "<0-3>",
+          "default": "0",
+          "minimum": 0,
+          "maximum": 3
+        },
+        {
+          "name": "image",
+          "short": "i",
+          "type": "array",
+          "help": "a service's image",
+          "value": "<svc>=<tar>",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 4
+        },
+        {
+          "name": "plan",
+          "type": "boolean",
+          "help": "show what would change, change nothing"
+        },
+        {
+          "name": "format",
+          "type": "string",
+          "help": "the output",
+          "value": "<text|json|jsonl>",
+          "default": "text",
+          "enum": [
+            "text",
+            "json",
+            "jsonl"
+          ]
+        },
+        {
+          "name": "yes",
+          "short": "y",
+          "type": "boolean",
+          "help": "no confirm"
+        },
+        {
+          "name": "quiet",
+          "short": "q",
+          "type": "boolean",
+          "help": "say less"
+        },
+        {
+          "name": "dir",
+          "type": "string",
+          "help": "the state's directory",
+          "value": "<dir>",
+          "default": "~/.app",
+          "inherited": true
+        },
+        {
+          "name": "json",
+          "type": "boolean",
+          "help": "one JSON value on stdout",
+          "inherited": true
+        }
+      ],
+      "args": [
+        {
+          "name": "stack",
+          "help": "the Compose file",
+          "required": false
+        }
+      ],
+      "exits": [
+        {
+          "code": 0,
+          "means": "deployed"
+        },
+        {
+          "code": 1,
+          "means": "failed (said)"
+        },
+        {
+          "code": 2,
+          "means": "usage"
+        }
+      ],
+      "examples": [
+        {
+          "line": "app up --host web1 --lanes 3 compose.yaml",
+          "help": "three lanes"
+        }
+      ],
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "host": {
+            "type": "string",
+            "description": "the pinned host"
+          },
+          "lanes": {
+            "type": "integer",
+            "description": "transfer lanes",
+            "minimum": 0,
+            "maximum": 3
+          },
+          "image": {
+            "type": "array",
+            "description": "a service's image",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 4
+          },
+          "plan": {
+            "type": "boolean",
+            "description": "show what would change, change nothing"
+          },
+          "format": {
+            "type": "string",
+            "description": "the output",
+            "enum": [
+              "text",
+              "json",
+              "jsonl"
+            ]
+          },
+          "yes": {
+            "type": "boolean",
+            "description": "no confirm"
+          },
+          "quiet": {
+            "type": "boolean",
+            "description": "say less"
+          },
+          "dir": {
+            "type": "string",
+            "description": "the state's directory"
+          },
+          "json": {
+            "type": "boolean",
+            "description": "one JSON value on stdout"
+          },
+          "stack": {
+            "type": "string",
+            "description": "the Compose file"
+          }
+        },
+        "required": [
+          "host"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "path": "app logs",
+      "help": "a service's log",
+      "usage": "app logs <service> [flags]",
+      "effect": "read",
+      "runs": true,
+      "flags": [
+        {
+          "name": "follow",
+          "short": "f",
+          "type": "boolean",
+          "help": "follow it"
+        },
+        {
+          "name": "tail",
+          "short": "n",
+          "type": "integer",
+          "help": "lines from the end",
+          "value": "<n>",
+          "default": "100"
+        },
+        {
+          "name": "dir",
+          "type": "string",
+          "help": "the state's directory",
+          "value": "<dir>",
+          "default": "~/.app",
+          "inherited": true
+        },
+        {
+          "name": "json",
+          "type": "boolean",
+          "help": "one JSON value on stdout",
+          "inherited": true
+        }
+      ],
+      "args": [
+        {
+          "name": "service",
+          "help": "the service",
+          "required": true
+        }
+      ],
+      "exits": [],
+      "examples": [],
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "follow": {
+            "type": "boolean",
+            "description": "follow it"
+          },
+          "tail": {
+            "type": "integer",
+            "description": "lines from the end"
+          },
+          "dir": {
+            "type": "string",
+            "description": "the state's directory"
+          },
+          "json": {
+            "type": "boolean",
+            "description": "one JSON value on stdout"
+          },
+          "service": {
+            "type": "string",
+            "description": "the service"
+          }
+        },
+        "required": [
+          "service"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "path": "app volume",
+      "help": "volumes",
+      "usage": "app volume [<command>] [flags]",
+      "effect": "read",
+      "runs": true,
+      "flags": [
+        {
+          "name": "dir",
+          "type": "string",
+          "help": "the state's directory",
+          "value": "<dir>",
+          "default": "~/.app",
+          "inherited": true
+        },
+        {
+          "name": "json",
+          "type": "boolean",
+          "help": "one JSON value on stdout",
+          "inherited": true
+        }
+      ],
+      "args": [],
+      "exits": [],
+      "examples": [],
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "dir": {
+            "type": "string",
+            "description": "the state's directory"
+          },
+          "json": {
+            "type": "boolean",
+            "description": "one JSON value on stdout"
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      }
+    },
+    {
+      "path": "app volume ls",
+      "help": "the volumes",
+      "usage": "app volume ls [flags]",
+      "effect": "read",
+      "runs": true,
+      "flags": [
+        {
+          "name": "dir",
+          "type": "string",
+          "help": "the state's directory",
+          "value": "<dir>",
+          "default": "~/.app",
+          "inherited": true
+        },
+        {
+          "name": "json",
+          "type": "boolean",
+          "help": "one JSON value on stdout",
+          "inherited": true
+        }
+      ],
+      "args": [],
+      "exits": [],
+      "examples": [],
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "dir": {
+            "type": "string",
+            "description": "the state's directory"
+          },
+          "json": {
+            "type": "boolean",
+            "description": "one JSON value on stdout"
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      }
+    },
+    {
+      "path": "app volume rm",
+      "help": "remove volumes",
+      "usage": "app volume rm <names>... [flags]",
+      "effect": "destructive",
+      "runs": true,
+      "flags": [
+        {
+          "name": "plan",
+          "type": "boolean",
+          "help": "what would go"
+        },
+        {
+          "name": "dir",
+          "type": "string",
+          "help": "the state's directory",
+          "value": "<dir>",
+          "default": "~/.app",
+          "inherited": true
+        },
+        {
+          "name": "json",
+          "type": "boolean",
+          "help": "one JSON value on stdout",
+          "inherited": true
+        }
+      ],
+      "args": [
+        {
+          "name": "names",
+          "help": "the volumes",
+          "required": true,
+          "variadic": true,
+          "max": 3
+        }
+      ],
+      "exits": [],
+      "examples": [],
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "plan": {
+            "type": "boolean",
+            "description": "what would go"
+          },
+          "dir": {
+            "type": "string",
+            "description": "the state's directory"
+          },
+          "json": {
+            "type": "boolean",
+            "description": "one JSON value on stdout"
+          },
+          "names": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 3,
+            "minItems": 1,
+            "description": "the volumes"
+          }
+        },
+        "required": [
+          "names"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "path": "app rollback",
+      "help": "back to a release",
+      "usage": "app rollback [flags]",
+      "effect": "write",
+      "runs": true,
+      "flags": [
+        {
+          "name": "release",
+          "type": "string",
+          "help": "the release",
+          "value": "<id>",
+          "required": true,
+          "once": true
+        },
+        {
+          "name": "dry-run",
+          "type": "boolean",
+          "help": "say what it would do"
+        },
+        {
+          "name": "dir",
+          "type": "string",
+          "help": "the state's directory",
+          "value": "<dir>",
+          "default": "~/.app",
+          "inherited": true
+        },
+        {
+          "name": "json",
+          "type": "boolean",
+          "help": "one JSON value on stdout",
+          "inherited": true
+        }
+      ],
+      "args": [],
+      "exits": [],
+      "examples": [],
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "release": {
+            "type": "string",
+            "description": "the release"
+          },
+          "dry-run": {
+            "type": "boolean",
+            "description": "say what it would do"
+          },
+          "dir": {
+            "type": "string",
+            "description": "the state's directory"
+          },
+          "json": {
+            "type": "boolean",
+            "description": "one JSON value on stdout"
+          }
+        },
+        "required": [
+          "release"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "path": "app secrets",
+      "help": "secrets",
+      "usage": "app secrets <command> [flags]",
+      "runs": false,
+      "flags": [
+        {
+          "name": "dir",
+          "type": "string",
+          "help": "the state's directory",
+          "value": "<dir>",
+          "default": "~/.app",
+          "inherited": true
+        },
+        {
+          "name": "json",
+          "type": "boolean",
+          "help": "one JSON value on stdout",
+          "inherited": true
+        }
+      ],
+      "args": [],
+      "exits": [],
+      "examples": [],
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "dir": {
+            "type": "string",
+            "description": "the state's directory"
+          },
+          "json": {
+            "type": "boolean",
+            "description": "one JSON value on stdout"
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      }
+    },
+    {
+      "path": "app secrets set",
+      "help": "a secret",
+      "usage": "app secrets set <key> [flags]",
+      "effect": "write",
+      "runs": true,
+      "flags": [
+        {
+          "name": "host",
+          "type": "string",
+          "help": "the pinned host",
+          "value": "<server>"
+        },
+        {
+          "name": "plan",
+          "type": "boolean",
+          "help": "what would change"
+        },
+        {
+          "name": "file",
+          "type": "array",
+          "help": "a file",
+          "value": "<path>",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 8
+        },
+        {
+          "name": "dir",
+          "type": "string",
+          "help": "the state's directory",
+          "value": "<dir>",
+          "default": "~/.app",
+          "inherited": true
+        },
+        {
+          "name": "json",
+          "type": "boolean",
+          "help": "one JSON value on stdout",
+          "inherited": true
+        }
+      ],
+      "args": [
+        {
+          "name": "key",
+          "help": "the secret's name",
+          "required": true
+        }
+      ],
+      "exits": [],
+      "examples": [],
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "host": {
+            "type": "string",
+            "description": "the pinned host"
+          },
+          "plan": {
+            "type": "boolean",
+            "description": "what would change"
+          },
+          "file": {
+            "type": "array",
+            "description": "a file",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 8
+          },
+          "dir": {
+            "type": "string",
+            "description": "the state's directory"
+          },
+          "json": {
+            "type": "boolean",
+            "description": "one JSON value on stdout"
+          },
+          "key": {
+            "type": "string",
+            "description": "the secret's name"
+          }
+        },
+        "required": [
+          "key"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

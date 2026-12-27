@@ -1,0 +1,168 @@
+.TH APP 1 "" "app"
+.SH NAME
+app \- the app
+.SH SYNOPSIS
+app <command> [flags]
+.SH COMMANDS
+.TP
+.BI "\-\-dir " "<dir>"
+the state's directory (default ~/.app)
+.TP
+.B "\-\-json"
+one JSON value on stdout
+.SS "app up"
+deploy a stack
+.PP
+app up [<stack>] [flags]
+.TP
+.I <stack>
+the Compose file
+.TP
+.BI "\-H, \-\-host " "<server>"
+the pinned host (required)
+.TP
+.BI "\-\-lanes " "<0\-3>"
+transfer lanes (default 0)
+.TP
+.BI "\-i, \-\-image " "<svc>=<tar>"
+a service's image (repeatable, at most 4)
+.TP
+.B "\-\-plan"
+show what would change, change nothing
+.TP
+.BI "\-\-format " "<text|json|jsonl>"
+the output (default text)
+.TP
+.B "\-y, \-\-yes"
+no confirm
+.TP
+.B "\-q, \-\-quiet"
+say less
+.TP
+.BI "\-\-dir " "<dir>"
+the state's directory (default ~/.app) (a group's)
+.TP
+.B "\-\-json"
+one JSON value on stdout (a group's)
+.PP
+Examples:
+.RS
+.nf
+app up \-\-host web1 \-\-lanes 3 compose.yaml
+    three lanes
+.fi
+.RE
+.PP
+Exit codes:
+.TP
+0
+deployed
+.TP
+1
+failed (said)
+.TP
+2
+usage
+.SS "app logs"
+a service's log
+.PP
+app logs <service> [flags]
+.TP
+.I <service>
+the service
+.TP
+.B "\-f, \-\-follow"
+follow it
+.TP
+.BI "\-n, \-\-tail " "<n>"
+lines from the end (default 100)
+.TP
+.BI "\-\-dir " "<dir>"
+the state's directory (default ~/.app) (a group's)
+.TP
+.B "\-\-json"
+one JSON value on stdout (a group's)
+.SS "app volume"
+volumes
+.PP
+app volume [<command>] [flags]
+.TP
+.BI "\-\-dir " "<dir>"
+the state's directory (default ~/.app) (a group's)
+.TP
+.B "\-\-json"
+one JSON value on stdout (a group's)
+.SS "app volume ls"
+the volumes
+.PP
+app volume ls [flags]
+.TP
+.BI "\-\-dir " "<dir>"
+the state's directory (default ~/.app) (a group's)
+.TP
+.B "\-\-json"
+one JSON value on stdout (a group's)
+.SS "app volume rm"
+remove volumes
+.PP
+app volume rm <names>... [flags]
+.TP
+.I <names>
+the volumes
+.TP
+.B "\-\-plan"
+what would go
+.TP
+.BI "\-\-dir " "<dir>"
+the state's directory (default ~/.app) (a group's)
+.TP
+.B "\-\-json"
+one JSON value on stdout (a group's)
+.SS "app rollback"
+back to a release
+.PP
+app rollback [flags]
+.TP
+.BI "\-\-release " "<id>"
+the release (required)
+.TP
+.B "\-\-dry\-run"
+say what it would do
+.TP
+.BI "\-\-dir " "<dir>"
+the state's directory (default ~/.app) (a group's)
+.TP
+.B "\-\-json"
+one JSON value on stdout (a group's)
+.SS "app secrets"
+secrets
+.PP
+app secrets <command> [flags]
+.TP
+.BI "\-\-dir " "<dir>"
+the state's directory (default ~/.app) (a group's)
+.TP
+.B "\-\-json"
+one JSON value on stdout (a group's)
+.SS "app secrets set"
+a secret
+.PP
+app secrets set <key> [flags]
+.TP
+.I <key>
+the secret's name
+.TP
+.BI "\-\-host " "<server>"
+the pinned host
+.TP
+.B "\-\-plan"
+what would change
+.TP
+.BI "\-\-file " "<path>"
+a file (repeatable, at most 8)
+.TP
+.BI "\-\-dir " "<dir>"
+the state's directory (default ~/.app) (a group's)
+.TP
+.B "\-\-json"
+one JSON value on stdout (a group's)

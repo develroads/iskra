@@ -1,0 +1,14 @@
+#!/bin/sh
+# each: run a go command in every module of the repository, root first:
+#   scripts/each go vet ./...
+# The modules: the root (the library, no requirements) and tools (the pinned dev tools).
+# Those of tools/compare and tools/beauty are built by their own `run` alone: no check needs the network or their code.
+set -eu
+cd "$(dirname "$0")/.."
+root=$PWD
+status=0
+for mod in . tools; do
+  echo "== $mod: $*"
+  (cd "$root/$mod" && "$@") || status=1
+done
+exit $status

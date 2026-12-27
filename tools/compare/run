@@ -1,0 +1,53 @@
+#!/bin/sh
+# run: iskra beside Bubble Tea and ratatui, on this machine: the contenders built, their screens compared cell
+# by cell, their costs measured, about seven minutes in all. Markdown on standard output, the progress on standard error.
+#   tools/compare/run            everything
+#   tools/compare/run screens    only the screens
+#   tools/compare/run sizes      only the binaries' sizes and the programs' lines
+# macOS on Apple silicon (the kernel's counters are read as they are there). Without cargo ratatui is left out; the screens need
+# tmux. Nothing is built outside .bin/compare. The numbers want a quiet machine: the load average is in the report.
+set -eu
+cd "$(dirname "$0")/../.."
+root=$PWD
+here=$root/tools/compare
+bin=$root/.bin/compare
+mkdir -p "$bin"
+what=${1:-all}
+
+for m in iskra bubbletea; do
+  (cd "$here/$m" && CGO_ENABLED=0 go build -trimpath -ldflags='-s -w' -o "$bin/$m" .)
+done
+(cd "$here/harness" && go build -o "$bin/harness" .)
+rm -f "$bin/ratatui"
+if command -v cargo >/dev/null; then
+  (cd "$here/ratatui" && CARGO_TARGET_DIR="$bin/target" cargo build --release --locked --quiet)
+  cp "$bin/target/release/ratatui-scenes" "$bin/ratatui"
+else
+  echo "run: no cargo here: ratatui left out" >&2
+fi
+
+lines() { # of code: neither blank nor only a comment
+  cat "$@" | grep -cvE '^[[:space:]]*(//.*)?$'
+}
+sizes() {
+  echo "|  | stripped binary, bytes | table and log, lines | bars | prompts | the rest |"
+  echo "|---|---:|---:|---:|---:|---:|"
+  for m in iskra bubbletea ratatui; do
+    [ -f "$bin/$m" ] || continue
+    d=$here/$m e=go
+    [ $m != ratatui ] || d=$here/$m/src e=rs
+    echo "| $m | $(wc -c <"$bin/$m" | tr -d ' ') | $(lines "$d/table.$e") | $(lines "$d/bars.$e") | $(lines "$d/prompts.$e") | $(lines "$d/main.$e") |"
+  done
+}
+
+case $what in
+  sizes) sizes ;;
+  screens) "$bin/harness" screens "$bin" </dev/null ;;
+  all)
+    "$bin/harness" screens "$bin" </dev/null >&2
+    caffeinate -i -s scripts/lock run compare "$bin/harness" measure "$bin" </dev/null
+    echo; echo "### Size"; echo
+    sizes
+    ;;
+  *) echo "usage: tools/compare/run [screens|sizes]" >&2; exit 2 ;;
+esac

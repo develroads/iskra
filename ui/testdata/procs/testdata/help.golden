@@ -1,0 +1,32 @@
+[2m procs  40 processes, 8 running, CPU 690.2 %[m
+
+[2m-- Processes -------------------------------------------------------------------------------- 4/40 -[m
+[2m     PID      NAME              v CPU %                 MEMORY      USER          STATE[m
+[2m     454      go                  140.9 ########       180 MiB      ana           * running        #[m
+[2m     427      zest                117.0 ######        96.0 MiB      ana           * running        #[m
+[2m     408      node                 73.4 ####           420 MiB      ana           * running        #[m
+[2m >   326      go                   66.5 ####           180 MiB      ana           * running        #[m
+[2m     498      zest                 47.3 ###           96.0 MiB      ana           * running        #[m
+[2m     309      zest+--------------------------------------------------------------+* running[m
+[2m     504      node|[m [1mKeys[m                                                         [2m|* running[m
+[2m     476      node|[m                                                              [2m|* running[m
+[2m     327      zest|[m [1mup/down[m  move                                                [2m|* sleeping[m
+[2m     441      zest|[m [1m/[m        filter                                              [2m|* sleeping[m
+[2m     367          |[m [1ms[m        sort                                                [2m|* sleeping[m
+[2m     357      node|[m [1mS[m        reverse                                             [2m|* sleeping[m
+[2m     316          |[m [1mx[m        stop it                                             [2m|* sleeping[m
+[2m     344          |[m [1mtab[m      pane                                                [2m|* sleeping[m
+[2m     353          |[m [1mz[m        zoom                                                [2m|* sleeping[m
+[2m-- Details        |[m [1m- +[m      height                                              [2m|  went - 5 lines -[m
+[2m go  326, ana,    |[m [1mq[m        quit                                                [2m|after 1d02h[m
+[2m CPU     66.5 %   +--------------------------------------------------------------+ by init (1)[m
+[2m memory  180 MiB     ::::                         | 12:00:06 ended    zest (471), after 2h28m[m
+[2m parent  init (1)                                 | 12:00:06 started  zest (498), by init (1)[m
+[2m started Dec 22 21:56:31, 14h03m ago              | 12:00:08 ended    go (426), after 4d17h[m
+[2m command go test ./... # demo 326                 |[m
+[2m                                                  |[m
+[2m                                                  |[m
+[2m                                                  |[m
+[2m                                                  | * following[m
+[2m--------------------------------------------------+-------------------------------------------------[m
+ esc [2mclose[m

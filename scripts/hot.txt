@@ -1,0 +1,6 @@
+# The hot packages, held by scripts/escape, scripts/bce and scripts/hotcheck: one pattern a line.
+.
+./draw
+./term
+./ui
+./layout

@@ -1,0 +1,17 @@
+$schema: 'https://moonrepo.dev/schemas/workspace.json'
+
+# One project: the repository, its two Go modules run by its tasks (moon.yml).
+projects:
+  iskra: '.'
+
+# So that a task runs unscoped: moon run check is moon run iskra:check.
+defaultProject: 'iskra'
+
+# moon's own hook sync is not used: our hooks stand in .git/hooks beside any
+# other (see .githooks/install).
+vcs:
+  client: 'git'
+  defaultBranch: 'trunk'
+  provider: 'github'
+
+telemetry: false

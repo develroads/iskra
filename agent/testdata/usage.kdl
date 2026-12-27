@@ -1,0 +1,28 @@
+// demo's command line as a usage spec (iskra/agent.AppendUsageSpec, from the command table)
+name "demo"
+bin "demo"
+version "0.1.0"
+about "a demo of the agent layer"
+flag "--json" help="one JSON value on stdout" global=#true
+flag "--plain" help="plain text: no colour, nothing redrawn" global=#true
+flag "--no-input" help="never ask: refuse instead" global=#true
+flag "-y --yes" help="answer yes where one asks" global=#true
+cmd "ls" help="list" {
+    flag "--dir <folder>" help="the folder" default="."
+}
+cmd "write" help="write a file" {
+    flag "--dir <folder>" help="the folder" default="."
+    flag "--dry-run" help="what would be written"
+    arg "[name]" help="names" required=#false var=#true var_max=8
+}
+cmd "rm" help="remove an app" {
+    flag "--app <app>" help="the app" required=#true
+    flag "--lanes <0-3>" help="lanes"
+    flag "--plan" help="what would be removed, and its token"
+    flag "--plan-token <token>" help="what --plan printed"
+    flag "--choice <choice>" help="a choice" {
+        choices "a" "b"
+    }
+}
+cmd "approve" help="a person signs" {
+}
