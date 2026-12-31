@@ -35,28 +35,15 @@ if [ ! -x "$bin" ]; then
   { go version || (cd / && go version); } >/dev/null 2>&1 || without "no go on PATH to build it with"
   # a hook asks once a day, not at each commit
   [ "${0##*/}" = roads ] || [ -z "$(find "$bin.none" -mtime -1 2>/dev/null)" ] || without "asked for today already; .githooks/roads --help asks again"
-  # roads and what it needs are private today: no proxy on the network is told their names, which it would keep, and git asks GitHub itself.
-  # A list that ends before such a proxy (GOPROXY=off, file:///…) stays as it is. The checksum log is not asked: go.sum has the sums.
-  says="as GOPROXY says"
-  for p in $(GOTOOLCHAIN=local go env GOPROXY | tr ',|' '  '); do
-    case $p in
-    off) break ;;
-    file:*) ;;
-    *)
-      says="from github.com, by git"
-      GONOPROXY="$(GOTOOLCHAIN=local go env GONOPROXY),github.com/develroads/*"
-      export GONOPROXY
-      break ;;
-    esac
-  done
-  echo "roads: building the one that tools/roads pins, once; what Go does not have yet it gets $says" >&2
+  # GOPROXY, GOPRIVATE and their like hold as this machine has them. The checksum log is not asked: go.sum has the sums.
+  echo "roads: building the one that tools/roads pins, once; what Go does not have yet it gets as GOPROXY says" >&2
   mkdir -p "${bin%/*}"
   # by another name first: a build that was stopped leaves nothing that a hook would run, and no word that it is not to be had
   if ! LC_ALL=C GOWORK=off GOFLAGS= GOOS= GOARCH= go -C tools/roads build -trimpath -o "$bin.$$" github.com/develroads/roads 2>"$bin.$$.said"; then
     said=$(grep -v '^go: downloading \|^# ' "$bin.$$.said") || said="go build failed, and does not say why"
     rm -f "$bin.$$" "$bin.$$.said"
-    # what is wrong in itself comes first: Go, or the git that it runs, may name the network beside it. A 404 or 410 by itself is wrong too: roads is
-    # asked of GitHub, and a stranger to a private repository gets other words there
+    # what is wrong in itself comes first: Go, or the git that it runs, may name the network beside it. A 404 or 410 by itself is wrong too: a
+    # version that is out stays with Go's proxy
     if printf '%s\n' "$said" | grep -q 'requires go >= \|invalid go version\|golang.org/toolchain@\|toolchain not available'; then
       printf '%s\n' "✗ roads needs Go $(sed -n 's/^go //p' tools/roads/go.mod) or newer, and $(GOTOOLCHAIN=local go env GOVERSION) is what is here: https://go.dev/dl" >&2
       exit 1

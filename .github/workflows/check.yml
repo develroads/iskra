@@ -11,7 +11,7 @@ on:
 permissions:
   contents: read
 
-# These are private today, or may be. Go asks GitHub for them itself, and tells no proxy and no checksum log their names.
+# Modules of this repository's owner may be private: Go asks GitHub for them itself, and tells no proxy and no checksum log their names.
 env:
   GOPRIVATE: 'github.com/develroads/*'
 
@@ -28,12 +28,10 @@ jobs:
         with:
           fetch-depth: 0 # what differs from trunk is asked
           persist-credentials: false
-      - uses: moonrepo/setup-toolchain@966619d7b96f9e64b8b672ae3e1f70dc3aeb6dfc # v0.6.5
+      - uses: titon/setup-toolchain@966619d7b96f9e64b8b672ae3e1f70dc3aeb6dfc # v0.6.5
         with:
           auto-install: true
-      # Left out while roads is private: GitHub's machine may not read it. So nothing here asks whether a change of the library has its changeset
-      # (.changes/README.md): whoever reviews it does. The roads that is public puts the step back, by roads sync:
-      #   run: go tool -modfile=tools/roads/go.mod roads changes
+      - run: go tool -modfile=tools/roads/go.mod roads changes
       - run: moon run iskra:check-full
   systems:
     strategy:
@@ -46,7 +44,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: moonrepo/setup-toolchain@966619d7b96f9e64b8b672ae3e1f70dc3aeb6dfc # v0.6.5
+      - uses: titon/setup-toolchain@966619d7b96f9e64b8b672ae3e1f70dc3aeb6dfc # v0.6.5
         with:
           auto-install: true
       - run: go vet ./...

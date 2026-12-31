@@ -34,12 +34,6 @@ Vulnerabilities: [SECURITY.md](SECURITY.md), never an issue. Your contribution i
 
 ## What is iskra's own
 
-**roads is not public yet.** It is the tool behind the hooks and `.githooks/roads`, and you do not need it. The hooks are not needed for a pull request either. If you did install them, they say
-that they checked nothing and let you go on; `moon run iskra:check` leaves its question about changesets out; and a changeset can be written by hand ([how](.changes/README.md)).
-
-Being without roads, without Go or without a network is all that the hooks let pass. Anything else stops the commit and says why. A Go older than `tools/roads/go.mod` asks for is one: take a newer
-[Go](https://go.dev/dl), which iskra needs as well, or commit with `git commit --no-verify`.
-
 **To run what we run**, with the versions pinned by [proto](https://moonrepo.dev/proto) and the tasks of [moon](https://moonrepo.dev):
 
     proto install                # the pinned toolchain

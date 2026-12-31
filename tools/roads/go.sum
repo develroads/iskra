@@ -1,8 +1,4 @@
-github.com/develroads/iskra v0.0.0-20261224002911-73c0cc191933 h1:IeN9NktTkVrf/ca4J0sqNt8QD52hMITrgAisP6egA5w=
-github.com/develroads/iskra v0.0.0-20261224002911-73c0cc191933/go.mod h1:D4DmZaA50hh5gfkQmTOG0Eeir/Td3mJoPzi2Icp42Io=
-github.com/develroads/iskra v0.0.0-20261225164110-829dbbd89299 h1:p066QqK7LSAgMCSBNjXb0oofu4CV/fO76iphbluO8vk=
-github.com/develroads/iskra v0.0.0-20261225164110-829dbbd89299/go.mod h1:HfEU5N81NEhGujQeq6WjD6YLMt/M5/iMvR1bpp4Heog=
-github.com/develroads/roads v0.0.0-20261225193204-db3aaef85ef6 h1:XmTqiedHMx3F6uNwXbz9q5elM490mV9bCrOidc472z0=
-github.com/develroads/roads v0.0.0-20261225193204-db3aaef85ef6/go.mod h1:zgKVmTC80kJECgwnSIFH6uLLrLI7ISXv38sjti5nHHw=
-github.com/develroads/roads v0.0.0-20261226180454-b314ee869b06 h1:np6O3LiNV2g3B/4VharAzpc9kUITSY4nThqoiOwk5mw=
-github.com/develroads/roads v0.0.0-20261226180454-b314ee869b06/go.mod h1:VM+8FDefKzDZqh3n0/iprjL6H0rYO/Kq4lh+rBD49qw=
+github.com/develroads/iskra v0.1.0 h1:o4KhdN8qZ66gFRCtxWpZ9jiB7r7/PbvZOjFJgctLGdw=
+github.com/develroads/iskra v0.1.0/go.mod h1:HfEU5N81NEhGujQeq6WjD6YLMt/M5/iMvR1bpp4Heog=
+github.com/develroads/roads v0.1.0 h1:jFA5cxnA4jAicPkkSpTZR6WzgWg9uWCIgxogYm1MfVE=
+github.com/develroads/roads v0.1.0/go.mod h1:oD5sbfiOTzywzMZTcsRUecN/GR/6yMx8qtpRc49/pQ8=
